@@ -1,0 +1,23 @@
+{
+  "id": "nominal-ep487",
+  "episode": 487,
+  "settings": "8cde6dc55588d217ba19ee7a1cd02d22be56ac76f4b938b1bd7174078b03c455",
+  "solver": {
+    "request": "9df2dfa34c3a83b7b7bb363f9f8d00a81bd440b59c3e9103ffe25ef7f386a73c",
+    "measurement": "1791aba8491346c8e4101ab7a49ce036ab9dfad28bcab48e6a19160820ca379c",
+    "model": "8cde6dc55588d217ba19ee7a1cd02d22be56ac76f4b938b1bd7174078b03c455",
+    "traces": {
+      "shapes.json": "3c76adf20a1e9f9df34cdf970228617b99661b40638e390ec410185818ebbe37",
+      "recipe.json": "df0c50681d80ce0c309746b95240566fa259ce76eb18264690098d23b4ac2976",
+      "substeps.npz": "58303ad7da80af7a0b7e0a52ff369947fcc78eeeebb58aed018f2bb939fe4b6f",
+      "inertia.json": "a7269af4273bd403051c2e49823ebc5b3b5ffbea44976f81e0f4e76e0eddc8ca",
+      "pad_points.csv": "2eff980b499c13d66ff1a47f420315b621e3eca479b7f7b23d309ddb2c772920",
+      "construction.usdc": "c8426b93361eb296ae31b43e022f2c7d669f90a234a2be2d10e6cf25eacb3e60",
+      "cooked.json": "3cf6cb057c331c5492a86a0e2266abeb8e5aa95a644b51027e9f0af4db16a9ea",
+      "contacts.csv": "c486c3dd15a37bc5789675a92dd1b58a594200945e623e3841eaab0a354c85b7",
+      "states.npz": "632a9f438333d8a168c525be551eab48defeec223c3be94f8366ae8230658bd9",
+      "hits.npz": "6b96d924c9a9c4b6f0fc4a0d56cda50c1cdc091faa73a640bd706902724946ca"
+    },
+    "seconds": 56.7726
+  }
+}

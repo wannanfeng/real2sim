@@ -1,0 +1,150 @@
+{
+  "case": "17-170",
+  "values": {
+    "sequence": [
+      1,
+      1,
+      2,
+      0,
+      2
+    ],
+    "max_base_drift_mm": 1.3001307135901796,
+    "max_digit_drift_mm": 0.0001999234456966497,
+    "max_tilt_deg": 0.7748596701553775,
+    "reset_after_each": true,
+    "outside_pad_events": 0,
+    "press_1_triggers": [
+      1
+    ],
+    "press_1_other_stroke_mm": 0.0007110402281631072,
+    "press_2_triggers": [
+      1
+    ],
+    "press_2_other_stroke_mm": 0.0007110402281631072,
+    "press_3_triggers": [
+      2
+    ],
+    "press_3_other_stroke_mm": 0.0007110402281631072,
+    "press_4_triggers": [
+      0
+    ],
+    "press_4_other_stroke_mm": 0.0007094283390405158,
+    "press_5_triggers": [
+      2
+    ],
+    "press_5_other_stroke_mm": 0.0007222038447541381,
+    "dynamic_bodies": true,
+    "active_colliders": true,
+    "static_table": true,
+    "joint_topology": true,
+    "slider_0_mm": 5.499999970197678,
+    "slider_1_mm": 5.499999970197678,
+    "slider_2_mm": 5.499999970197678,
+    "body_0_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_1_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_2_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_3_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_4_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_5_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ]
+  },
+  "events": {
+    "press_1": [
+      [
+        "R-middle",
+        107.94417458583382
+      ]
+    ],
+    "press_2": [
+      [
+        "R-middle",
+        140.79997308799236
+      ]
+    ],
+    "press_3": [
+      [
+        "R-confirm",
+        188.50659918973273
+      ]
+    ],
+    "press_4": [
+      [
+        "L-left",
+        231.90381847866422
+      ]
+    ],
+    "press_5": [
+      [
+        "R-confirm",
+        278.3093674375143
+      ]
+    ]
+  },
+  "diagnostics": {
+    "hit_frames": [
+      [
+        105.125,
+        1
+      ],
+      [
+        139.5,
+        1
+      ],
+      [
+        184.75,
+        2
+      ],
+      [
+        228.0,
+        0
+      ],
+      [
+        275.25,
+        2
+      ]
+    ],
+    "peak_stroke_mm": [
+      5.565882164052201,
+      3.7056371235054595,
+      5.551333148365078
+    ],
+    "command_sha256": "9a64e60d4f5e7844bd61816217a2caf99cc51a276a095b82be9b8058d2640635",
+    "action_source": "replay",
+    "frames": 310,
+    "tcp_peak_mm": 11.00000000000015,
+    "tcp_rms_mm": 2.8910708287429623,
+    "tcp_peak_deg": 2.4148365394514667e-06,
+    "edited_fraction_vs_follower": 0.3592233009708738,
+    "max_gap_change_mm": 0.0,
+    "params_sha256": "6a2d0c6b996197ee55fefb435d128561d3fa19f8cc23481d2628c44098bc0e12",
+    "obs_sha256": "0e90496381bcaecde46251fc37392d405710510def6482b1445dc078c56940df",
+    "source": {
+      "states.npz": "dcae431a9ee72ec0894e4da1de95fba97777813143ab15ab572ebfe9dbf62b77",
+      "substeps.npz": "5e1c1cab3d42313d117cb9d16db9047ec3f6ba65e820a946cb07fb416a4fa5da",
+      "construction.usdc": "f5404c6fd762c1df96cad95fa83cae8e08c4f468e048afe5b6358cbf246e72ef"
+    }
+  }
+}

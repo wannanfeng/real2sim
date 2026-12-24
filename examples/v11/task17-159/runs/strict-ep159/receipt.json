@@ -1,0 +1,20 @@
+{
+  "id": "strict-ep159",
+  "episode": 159,
+  "settings": "955697f2cd9243d474219a98f75243f35be06106b614ffc2fabb9c3805d4ce53",
+  "solver": {
+    "request": "05df20c5fc623fb9bf30b350d30db2e5421bee90ab572c3ff800eb4f2fbd3f01",
+    "measurement": "8ce3336e1b210a23e27946248c8ae8cce57c462cfd0a90da601895d59a95867c",
+    "model": "955697f2cd9243d474219a98f75243f35be06106b614ffc2fabb9c3805d4ce53",
+    "traces": {
+      "config.json": "49d3c9f8edab2a8419f5772b74606b69563f2f6a21de13b93f52723576a43dd2",
+      "environment.json": "504eec75ff1c4f602572b635c2940dbbe1b502fd7842a9cbed4508bc0acc5269",
+      "substeps.npz": "fae5e30ba60e1e47f929278d1adb2038c00aff0f345411f717f7f826e12bb5cc",
+      "construction.usdc": "0699cc3aae85053edd29242db876571684051fda28e4ce091f4c83e03fa38782",
+      "states.npz": "1fcc36d3f0f63e1406a01e3e09508c43efefc53c2d7ee7b31ffffc70d5f20e50",
+      "robot.npz": "a60fa2a4f4de8f5a06d62d3edbac813aaf96d1752a3daf4b46de43b150dbf3c9",
+      "switches.json": "1626b743534a5b0f4065245290121eaa44208640d17d6c5c6aee1c35ad3a074a"
+    },
+    "seconds": 6.697
+  }
+}

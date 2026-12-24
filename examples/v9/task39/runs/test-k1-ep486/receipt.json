@@ -1,0 +1,23 @@
+{
+  "id": "test-k1-ep486",
+  "episode": 486,
+  "settings": "744e5950d6f2a5e00168a7ced9778a67d05dc5361432c1f4717adac4a4e850f4",
+  "solver": {
+    "request": "332c0ab07b1623b1162c7c16c6423e7533cb82b300d2a0af23399f29e697fb8c",
+    "measurement": "4e59d9e10edde2f9cbe5d71afd7939384ecda2a1c0ecf0c7d78fe4ee7744b32c",
+    "model": "744e5950d6f2a5e00168a7ced9778a67d05dc5361432c1f4717adac4a4e850f4",
+    "traces": {
+      "shapes.json": "3c76adf20a1e9f9df34cdf970228617b99661b40638e390ec410185818ebbe37",
+      "recipe.json": "4fc83e2dc3e0a366fdeea7ff92ab589cfb5c7b05e2c0788210f7869bd5e467c9",
+      "substeps.npz": "0ea259f186725add4e4ca1ea29f792901594b76bc35a36383887ddd10eb2df5a",
+      "inertia.json": "a7269af4273bd403051c2e49823ebc5b3b5ffbea44976f81e0f4e76e0eddc8ca",
+      "pad_points.csv": "09c7bc14d11f5e40d96d7f451485f1c66e4ecdb4b1e57dddc3988320a4d428fa",
+      "construction.usdc": "6ac30b06331c8c60b7165e748cde55a52de429e3d9360b0cb30f47bbf5a3272f",
+      "cooked.json": "3cf6cb057c331c5492a86a0e2266abeb8e5aa95a644b51027e9f0af4db16a9ea",
+      "contacts.csv": "6c666a251aa72f016edca4f05520a0da02510dca1b19777b41701c6b5bd399b0",
+      "states.npz": "da76ab48bd918e3b69b5169abd535c8350fd8a4ceec95706166170dc1050cecc",
+      "hits.npz": "84f40a9dd1abc67b427fde3bd67f1047ca8fef1a74c83fd6448bb3311026d72b"
+    },
+    "seconds": 28.0394
+  }
+}

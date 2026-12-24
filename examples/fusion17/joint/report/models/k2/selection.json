@@ -1,0 +1,94 @@
+{
+  "calibration": [
+    161,
+    159
+  ],
+  "selected": 5,
+  "model": {
+    "stiffness": 1350,
+    "damping": 9,
+    "base_mu": 2,
+    "cap_mu": 0.5,
+    "base_mass": 0.4,
+    "cap_mass": 0.045
+  },
+  "models": [
+    {
+      "stiffness": 1050.0,
+      "damping": 6.5,
+      "base_mu": 1.12,
+      "cap_mu": 0.5,
+      "base_mass": 0.132,
+      "cap_mass": 0.023
+    },
+    {
+      "stiffness": 1450,
+      "damping": 6.5,
+      "base_mu": 2,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.045
+    },
+    {
+      "stiffness": 1050.0,
+      "damping": 9.0,
+      "base_mu": 2.0,
+      "cap_mu": 0.5,
+      "base_mass": 0.39,
+      "cap_mass": 0.016
+    },
+    {
+      "stiffness": 1450,
+      "damping": 9,
+      "base_mu": 2,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.045
+    },
+    {
+      "stiffness": 1650,
+      "damping": 6.5,
+      "base_mu": 2,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.045
+    },
+    {
+      "stiffness": 1350,
+      "damping": 9,
+      "base_mu": 2,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.045
+    }
+  ],
+  "calibration_ids": [
+    [
+      "nominal-ep161",
+      "nominal-ep159"
+    ],
+    [
+      "expert-1-r2-m1-ep161",
+      "transfer-master-2-m1-ep159"
+    ],
+    [
+      "transfer-master-2-m2-ep161",
+      "expert-2-r1-m2-ep159"
+    ],
+    [
+      "master-2-r1-m1-ep161",
+      "master-2-r1-m1-ep159"
+    ],
+    [
+      "master-2-r1-m2-ep161",
+      "master-2-r1-m2-ep159"
+    ],
+    [
+      "master-2-r2-m1-ep161",
+      "master-2-r2-m1-ep159"
+    ]
+  ],
+  "owner": "master-2",
+  "control": "direct",
+  "freeze": "56022194fd5511a3aeabb2afe5ed9c6163c86a85895bbcfd70ada4045654d463"
+}

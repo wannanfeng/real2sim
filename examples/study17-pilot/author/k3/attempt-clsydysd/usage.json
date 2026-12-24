@@ -1,0 +1,16 @@
+{
+  "seconds": 31.551576847210526,
+  "cli_exit": 0,
+  "model": "cli-default",
+  "thread_digest": "bc096969cdcfd9efa824fdfc5d252b9bd8cba48ce4b512cced1f58916b7bd889",
+  "usage": [
+    {
+      "input_tokens": 15501,
+      "cached_input_tokens": 9472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 216,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "tools": []
+}

@@ -1,0 +1,13 @@
+id,episode,split,owner,stage,status,weight,reasons,available,n_probes,probe_coverage,contact,interaction,response,observed,gates,optional_issues,dynamics
+strict-ep99,99,replay,registered,rack_approach,no probes,1.0,[],0,0,,1.0,1.0,1.0,[],[],0,
+strict-ep99,99,replay,registered,rack_grasp,failed,1.0,[],1,1,1.0,0.0,0.0,0.0,[],"[""contact/rack_grasp"", ""rack_grasp_valid"", ""dynamics/rack_pinch_fraction""]",0,0.04305376840137675
+strict-ep99,99,replay,registered,rack_carry,failed,1.0,[],0,0,,0.0,0.0,0.0,[],"[""contact/rack_carry"", ""rack_carry_valid""]",0,
+strict-ep99,99,replay,registered,rack_place,failed,1.0,[],0,0,,1.0,0.0,0.0,[],"[""rack_place_valid""]",0,
+strict-ep99,99,replay,registered,white_grasp,clear,1.0,[],1,1,1.0,1.0,1.0,1.0,"[[""white_mug_bilateral"", 415.5]]",[],0,1.0
+strict-ep99,99,replay,registered,white_carry,no probes,1.0,[],0,0,,1.0,1.0,1.0,"[[""white_mug_bilateral"", 485.0]]",[],0,
+strict-ep99,99,replay,registered,white_thread,failed,2.0,"[""threading or free support""]",3,4,0.75,1.0,0.0,0.0,"[[""white_mug_bilateral"", 551.5]]","[""white_thread_valid"", ""dynamics/rack_turn_deg"", ""dynamics/rack_onset""]",0,0.2985655704425923
+strict-ep99,99,replay,registered,white_release,failed,2.0,"[""threading or free support""]",8,11,0.7272727272727273,0.0,0.0,0.0,[],"[""contact/white_release"", ""white_release_valid"", ""dynamics/rack_recovery_deg"", ""dynamics/swing_peak_1"", ""dynamics/swing_span_1"", ""dynamics/swing_peak_2"", ""dynamics/swing_span_2"", ""dynamics/swing_peak_3"", ""dynamics/swing_span_3"", ""dynamics/swing_cycles"", ""dynamics/white_suspension_fraction""]",1,0.09033927447207606
+strict-ep99,99,replay,registered,pink_grasp,clear,1.0,[],1,1,1.0,1.0,1.0,1.0,"[[""pink_mug_bilateral"", 697.5]]",[],0,1.0
+strict-ep99,99,replay,registered,pink_carry,no probes,1.0,[],0,0,,1.0,1.0,1.0,"[[""pink_mug_bilateral"", 794.0]]",[],0,
+strict-ep99,99,replay,registered,pink_thread,failed,2.0,"[""threading or free support""]",0,0,,1.0,0.0,0.0,"[[""pink_mug_bilateral"", 878.0]]","[""pink_thread_valid""]",0,
+strict-ep99,99,replay,registered,pink_release,failed,2.0,"[""threading or free support""]",3,3,1.0,0.0,0.0,0.0,[],"[""contact/pink_release"", ""pink_release_valid"", ""dynamics/pink_suspension_fraction""]",0,0.4000037499765626

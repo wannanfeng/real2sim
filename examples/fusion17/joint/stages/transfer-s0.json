@@ -1,0 +1,268 @@
+{
+  "jobs": [
+    {
+      "id": "transfer-master-2-m1-ep159",
+      "episode": 159,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "transfer-master-3-m1-ep173",
+      "episode": 173,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "transfer-master-3-m3-ep161",
+      "episode": 161,
+      "model": {
+        "stiffness": 480.0,
+        "damping": 2.5,
+        "base_mu": 1.85,
+        "cap_mu": 0.5,
+        "base_mass": 0.24,
+        "cap_mass": 0.023
+      },
+      "control": "direct",
+      "visual": false
+    }
+  ],
+  "records": [
+    {
+      "id": "transfer-master-2-m1-ep159",
+      "episode": 159,
+      "control": "direct",
+      "model_sha256": "7fad21386b19f27996e02d140b6ce7b3c19727613c7dc5aa36a305cd8ffd6285",
+      "score_sha256": "f9db131596cc040eb58b83bacaeba5d9371bfca71625e7a60f443b143481d6ff",
+      "observation_sha256": "414259819d76df5bf1577a53c3e7e67fe14ba98fae6171b07ae4954f0aacdaf0",
+      "elapsed_s": 6.832428162917495
+    },
+    {
+      "id": "transfer-master-3-m1-ep173",
+      "episode": 173,
+      "control": "direct",
+      "model_sha256": "7fad21386b19f27996e02d140b6ce7b3c19727613c7dc5aa36a305cd8ffd6285",
+      "score_sha256": "3e331f8ae06f520882eccd1fe85adecdad430bb46ce08f5d6c96bc9921de156f",
+      "observation_sha256": "24fc392561c765405494f735f0263c8bbb68e9fa221bdac500be8c033ab026a6",
+      "elapsed_s": 11.524467708542943
+    },
+    {
+      "id": "transfer-master-3-m3-ep161",
+      "episode": 161,
+      "control": "direct",
+      "model_sha256": "db293968aa41734a8ecd73556055dfd04b20746f9858908a1139f4a4a315b1ef",
+      "score_sha256": "52f3ffa30a8684ec019b04eba8560bcee8d929c0a8f229a79e753d4195f65844",
+      "observation_sha256": "a25e36bbca9500adb5bef19953dcf174d9cc45772a488370ac70bf0b218cdb40",
+      "elapsed_s": 8.501085802912712
+    }
+  ],
+  "rows": [
+    {
+      "id": "transfer-master-2-m1-ep159",
+      "episode": 159,
+      "control": "direct",
+      "error": null,
+      "score": 98.80755314445655,
+      "physical_pass": true,
+      "accepted": true,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [],
+      "contact_f1": 1.0,
+      "response": 1.0,
+      "base_drift_mm": 2.2766920468900347,
+      "issued": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "command_sha256": "69500d9a945bc5235b287fec4da1ec8363a920c7a62a832d37aedde9af7bee91",
+      "tcp_peak_mm": 53.41556816961133,
+      "tcp_rms_mm": 18.51680291952062,
+      "outcome_sha256": "f9db131596cc040eb58b83bacaeba5d9371bfca71625e7a60f443b143481d6ff",
+      "seconds": 6.832428162917495
+    },
+    {
+      "id": "transfer-master-3-m1-ep173",
+      "episode": 173,
+      "control": "direct",
+      "error": null,
+      "score": 81.89954167975895,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "sequence",
+        "press_7_triggers",
+        "press_8_triggers"
+      ],
+      "contact_f1": 1.0,
+      "response": 0.8333333333333334,
+      "base_drift_mm": 1.08513915668627,
+      "issued": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "command_sha256": "6e7511e65f6434a29f7110f68cc49a86eea29df600c27762356c67f285ac39bc",
+      "tcp_peak_mm": 46.74787736881472,
+      "tcp_rms_mm": 17.139729071462714,
+      "outcome_sha256": "3e331f8ae06f520882eccd1fe85adecdad430bb46ce08f5d6c96bc9921de156f",
+      "seconds": 11.524467708542943
+    },
+    {
+      "id": "transfer-master-3-m3-ep161",
+      "episode": 161,
+      "control": "direct",
+      "error": null,
+      "score": 94.90917212849465,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "max_base_drift_mm",
+        "max_tilt_deg"
+      ],
+      "contact_f1": 1.0,
+      "response": 1.0,
+      "base_drift_mm": 24.524543856323884,
+      "issued": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "observed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "simulated": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "command_sha256": "41ebd697042911075cb41b696d90db05ff9bfae44655fd93746274cdb93f5c59",
+      "tcp_peak_mm": 72.46133738121051,
+      "tcp_rms_mm": 20.664260610177642,
+      "outcome_sha256": "52f3ffa30a8684ec019b04eba8560bcee8d929c0a8f229a79e753d4195f65844",
+      "seconds": 8.501085802912712
+    }
+  ]
+}

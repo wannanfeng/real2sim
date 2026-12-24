@@ -1,0 +1,88 @@
+{
+  "case": "17-170",
+  "values": {
+    "sequence": [],
+    "max_base_drift_mm": 0.00012288165240034867,
+    "max_digit_drift_mm": 0.0001999234456966497,
+    "max_tilt_deg": 0.49387942120226763,
+    "reset_after_each": true,
+    "outside_pad_events": 0,
+    "press_1_triggers": [],
+    "press_1_other_stroke_mm": 0.0007110402281631072,
+    "press_2_triggers": [],
+    "press_2_other_stroke_mm": 0.0007110402281631072,
+    "press_3_triggers": [],
+    "press_3_other_stroke_mm": 0.0007110402281631072,
+    "press_4_triggers": [],
+    "press_4_other_stroke_mm": 0.0007038347053888138,
+    "press_5_triggers": [],
+    "press_5_other_stroke_mm": 0.0007110402281631072,
+    "dynamic_bodies": true,
+    "active_colliders": true,
+    "static_table": true,
+    "joint_topology": true,
+    "slider_0_mm": 5.499999970197678,
+    "slider_1_mm": 5.499999970197678,
+    "slider_2_mm": 5.499999970197678,
+    "body_0_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_1_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_2_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_3_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_4_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_5_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ]
+  },
+  "events": {
+    "press_1": [],
+    "press_2": [],
+    "press_3": [],
+    "press_4": [],
+    "press_5": []
+  },
+  "diagnostics": {
+    "hit_frames": [],
+    "peak_stroke_mm": [
+      0.0007129028047154751,
+      0.0007175611417622512,
+      0.0007019279605336586
+    ],
+    "command_sha256": "5fa2b77a3901b0c77d1abc9cc0b3b6da4e65c557533218a8c47abb8aa3e94ef7",
+    "action_source": "measured",
+    "frames": 310,
+    "tcp_peak_mm": 0.0,
+    "tcp_rms_mm": 0.0,
+    "tcp_peak_deg": 2.4148365394514667e-06,
+    "edited_fraction_vs_follower": 0.0,
+    "max_gap_change_mm": 0.0,
+    "params_sha256": "ed7708f83943bc90e7491f22f00dd209d6a3c303e1570a75acee3a2cbdfba5e3",
+    "obs_sha256": "0e90496381bcaecde46251fc37392d405710510def6482b1445dc078c56940df",
+    "source": {
+      "states.npz": "4451db5820bb25bb0e544aed4540c4479ad052262a8a0ff3cf768e101622c828",
+      "substeps.npz": "b9217a23faa49c353a24619aca4eca4c333416d79efc467773649b73616f6568",
+      "construction.usdc": "f5404c6fd762c1df96cad95fa83cae8e08c4f468e048afe5b6358cbf246e72ef"
+    }
+  }
+}

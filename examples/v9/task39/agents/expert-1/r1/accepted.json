@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "thread_digest": "e649432cad232c0fed19cba0a2a3753074926ef20efe3d59d203098a15c0901a",
+    "model": "cli-default",
+    "transport": "codex-exec",
+    "sandbox": "readOnly",
+    "turn_digest": "4677be11642aeb876408c8142c4c5c46a930f91568f7edba816ddfd5b2316579",
+    "usage": {
+      "input_tokens": 22078,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 677,
+      "reasoning_output_tokens": 0
+    },
+    "seconds": 21.505,
+    "tools": [],
+    "resumed": false
+  },
+  "request": "1c51704edfb9ec0294ca9c3900cccaca7f9ba049593fde0caa9d27485422b90e",
+  "response": "1c31b1b4ce88bd9c34079087e1f1736bc952fc85bc8f036767faf956eefef58a",
+  "correction": null,
+  "attempt": 0
+}

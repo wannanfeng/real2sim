@@ -1,0 +1,2987 @@
+{
+  "spec": {
+    "version": "CRF-v1",
+    "case": "39-487",
+    "weights": {
+      "assets": 0.2,
+      "interaction": 0.55,
+      "protection": 0.15,
+      "goal": 0.1
+    },
+    "pass_at": 80.0,
+    "assets": [
+      {
+        "id": "dynamic_bodies",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "gate": true
+      },
+      {
+        "id": "active_colliders",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "gate": true
+      },
+      {
+        "id": "joint_topology",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "gate": true
+      },
+      {
+        "id": "static_table",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "gate": true
+      },
+      {
+        "id": "passive_band_axes",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "gate": true
+      },
+      {
+        "id": "case_5_extent_ok",
+        "target": true,
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "case_5_section_ok",
+        "target": true,
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "case_6_extent_ok",
+        "target": true,
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "case_6_section_ok",
+        "target": true,
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "case_7_extent_ok",
+        "target": true,
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "case_7_section_ok",
+        "target": true,
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      }
+    ],
+    "stages": [
+      {
+        "id": "green_transfer",
+        "events": [
+          [
+            "R-2-body",
+            94.0
+          ]
+        ],
+        "window": [
+          72,
+          216
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "green_transfer_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "green_transfer_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "green_transfer_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "green_transfer_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "green_transfer_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "green_transfer_peak_lift_mm",
+            "target": 157.9493878368677,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "green_transfer_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "green_transfer_carry_width_mm",
+            "target": 72.40684824585915,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          }
+        ]
+      },
+      {
+        "id": "bear_first",
+        "events": [
+          [
+            "L-0-body",
+            241.0
+          ]
+        ],
+        "window": [
+          198,
+          405
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "bear_first_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "bear_first_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "bear_first_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "bear_first_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "bear_first_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "bear_first_peak_lift_mm",
+            "target": 231.77650788505366,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "bear_first_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "bear_first_carry_width_mm",
+            "target": 20.07893728762865,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          }
+        ]
+      },
+      {
+        "id": "bear_second",
+        "events": [
+          [
+            "R-1-body",
+            292.0
+          ]
+        ],
+        "window": [
+          245,
+          457
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "bear_second_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "bear_second_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "bear_second_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "bear_second_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "bear_second_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "bear_second_peak_lift_mm",
+            "target": 250.946768002777,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "bear_second_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "bear_second_carry_width_mm",
+            "target": 19.41361143440008,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          }
+        ]
+      },
+      {
+        "id": "green_place",
+        "events": [
+          [
+            "L-2-body",
+            474.0
+          ]
+        ],
+        "window": [
+          456,
+          580
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "green_place_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "green_place_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "green_place_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "green_place_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "green_place_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "green_place_peak_lift_mm",
+            "target": 255.70945200985074,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "green_place_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "green_place_carry_width_mm",
+            "target": 63.16921536326409,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          }
+        ]
+      },
+      {
+        "id": "yellow_transfer",
+        "events": [
+          [
+            "R-3-body",
+            505.0
+          ]
+        ],
+        "window": [
+          477,
+          608
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "yellow_transfer_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "yellow_transfer_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "yellow_transfer_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "yellow_transfer_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "yellow_transfer_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "yellow_transfer_peak_lift_mm",
+            "target": 103.66061936021914,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "yellow_transfer_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "yellow_transfer_carry_width_mm",
+            "target": 70.63038296699524,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          }
+        ]
+      },
+      {
+        "id": "yellow_place",
+        "events": [
+          [
+            "L-3-body",
+            626.0
+          ]
+        ],
+        "window": [
+          604,
+          767
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "yellow_place_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "yellow_place_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "yellow_place_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "yellow_place_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "yellow_place_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "yellow_place_peak_lift_mm",
+            "target": 272.69763603456107,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "yellow_place_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "yellow_place_carry_width_mm",
+            "target": 69.35596867203712,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          }
+        ]
+      },
+      {
+        "id": "red_transfer",
+        "events": [
+          [
+            "R-4-body",
+            679.0
+          ]
+        ],
+        "window": [
+          651,
+          797
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "red_transfer_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "red_transfer_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "red_transfer_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "red_transfer_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "red_transfer_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "red_transfer_peak_lift_mm",
+            "target": 162.949312878857,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "red_transfer_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "red_transfer_carry_width_mm",
+            "target": 63.31035178899766,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          }
+        ]
+      },
+      {
+        "id": "red_place",
+        "events": [
+          [
+            "L-4-body",
+            835.0
+          ]
+        ],
+        "window": [
+          803,
+          953
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "red_place_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "red_place_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "red_place_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "red_place_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "red_place_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "red_place_peak_lift_mm",
+            "target": 210.76879022551083,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "red_place_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "red_place_carry_width_mm",
+            "target": 64.82088149785996,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          }
+        ]
+      },
+      {
+        "id": "black_right",
+        "events": [
+          [
+            "R-5-case",
+            864.0
+          ]
+        ],
+        "window": [
+          832,
+          1022
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "black_right_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "black_right_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "black_right_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "black_right_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "black_right_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "black_right_peak_lift_mm",
+            "target": 301.7687301265657,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "black_right_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "black_right_carry_width_mm",
+            "target": 37.460292211174966,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          },
+          {
+            "id": "black_right_surface_p95_mm",
+            "target": 1.0,
+            "source": "P95 contact witness distance to SDK case and vendor finger triangles",
+            "kind": "max",
+            "tol": 1.0,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "yellow_left_miss",
+        "events": [
+          [
+            "L-7-case",
+            1046.0
+          ]
+        ],
+        "window": [
+          1014,
+          1128
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "yellow_left_miss_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "yellow_left_miss_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "yellow_left_miss_peak_lift_mm",
+            "target": 20.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 20.0,
+            "require": true
+          },
+          {
+            "id": "yellow_left_miss_surface_p95_mm",
+            "target": 1.0,
+            "source": "P95 contact witness distance to SDK case and vendor finger triangles",
+            "kind": "max",
+            "tol": 1.0,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "red_right",
+        "events": [
+          [
+            "R-6-case",
+            1137.0
+          ]
+        ],
+        "window": [
+          1086,
+          1277
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "red_right_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "red_right_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "red_right_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "red_right_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "red_right_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "red_right_peak_lift_mm",
+            "target": 299.7249224905001,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "red_right_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "red_right_carry_width_mm",
+            "target": 36.77919715940953,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          },
+          {
+            "id": "red_right_surface_p95_mm",
+            "target": 1.0,
+            "source": "P95 contact witness distance to SDK case and vendor finger triangles",
+            "kind": "max",
+            "tol": 1.0,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "yellow_left",
+        "events": [
+          [
+            "L-7-case",
+            1171.0
+          ]
+        ],
+        "window": [
+          1140,
+          1397
+        ],
+        "tol_frames": 0,
+        "source": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+        "response": [
+          {
+            "id": "yellow_left_post_release_clear",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "yellow_left_other_pinch_ms",
+            "target": 50.0,
+            "source": "Sustained two-finger contact with a different item during the declared window",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "yellow_left_dual_part_fraction",
+            "target": 0.85,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "yellow_left_opposed_fraction",
+            "target": 0.8,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "min",
+            "tol": 0.2,
+            "require": true
+          },
+          {
+            "id": "yellow_left_longest_dropout_ms",
+            "target": 50.0,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "max",
+            "tol": 50.0,
+            "require": true
+          },
+          {
+            "id": "yellow_left_peak_lift_mm",
+            "target": 310.36129752567086,
+            "source": "Follower FK lift proxy, not measured object height",
+            "kind": "abs",
+            "tol": 35.0,
+            "require": false
+          },
+          {
+            "id": "yellow_left_leaves_table",
+            "target": true,
+            "source": "Engineering guard, not a real measurement",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          },
+          {
+            "id": "yellow_left_carry_width_mm",
+            "target": 37.434303116798404,
+            "source": "Nominal follower aperture proxy",
+            "kind": "abs",
+            "tol": 6.0,
+            "require": false
+          },
+          {
+            "id": "yellow_left_surface_p95_mm",
+            "target": 1.0,
+            "source": "P95 contact witness distance to SDK case and vendor finger triangles",
+            "kind": "max",
+            "tol": 1.0,
+            "require": true
+          }
+        ]
+      }
+    ],
+    "protection": [
+      {
+        "id": "no_fall",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "quiet_end",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "body_0_final_tilt_deg",
+        "target": 90.0,
+        "source": "Observed wrist and overhead behavior. Force and hidden contact normals are unknown.",
+        "kind": "abs",
+        "tol": 30.0,
+        "require": true
+      },
+      {
+        "id": "body_1_final_tilt_deg",
+        "target": 90.0,
+        "source": "Observed wrist and overhead behavior. Force and hidden contact normals are unknown.",
+        "kind": "abs",
+        "tol": 30.0,
+        "require": true
+      },
+      {
+        "id": "body_2_final_tilt_deg",
+        "target": 35.0,
+        "source": "Observed wrist and overhead behavior. Force and hidden contact normals are unknown.",
+        "kind": "max",
+        "tol": 20.0,
+        "require": true
+      },
+      {
+        "id": "body_3_final_tilt_deg",
+        "target": 35.0,
+        "source": "Observed wrist and overhead behavior. Force and hidden contact normals are unknown.",
+        "kind": "max",
+        "tol": 20.0,
+        "require": true
+      },
+      {
+        "id": "body_4_final_tilt_deg",
+        "target": 35.0,
+        "source": "Observed wrist and overhead behavior. Force and hidden contact normals are unknown.",
+        "kind": "max",
+        "tol": 20.0,
+        "require": true
+      },
+      {
+        "id": "body_5_end_span_mm",
+        "target": 155,
+        "source": "Observed wrist and overhead behavior. Force and hidden contact normals are unknown.",
+        "kind": "min",
+        "tol": 30.0,
+        "require": true
+      },
+      {
+        "id": "body_6_end_span_mm",
+        "target": 50,
+        "source": "Observed wrist and overhead behavior. Force and hidden contact normals are unknown.",
+        "kind": "max",
+        "tol": 30.0,
+        "require": true
+      },
+      {
+        "id": "body_7_end_span_mm",
+        "target": 50,
+        "source": "Observed wrist and overhead behavior. Force and hidden contact normals are unknown.",
+        "kind": "max",
+        "tol": 30.0,
+        "require": true
+      }
+    ],
+    "goal": [
+      {
+        "id": "body_0_in_bin_9",
+        "target": true,
+        "source": "Task instruction and final center positions, including each band link",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "body_1_in_bin_9",
+        "target": true,
+        "source": "Task instruction and final center positions, including each band link",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "body_2_in_bin_8",
+        "target": true,
+        "source": "Task instruction and final center positions, including each band link",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "body_3_in_bin_8",
+        "target": true,
+        "source": "Task instruction and final center positions, including each band link",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "body_4_in_bin_8",
+        "target": true,
+        "source": "Task instruction and final center positions, including each band link",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "body_5_in_bin_10",
+        "target": true,
+        "source": "Task instruction and final center positions, including each band link",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "body_6_in_bin_10",
+        "target": true,
+        "source": "Task instruction and final center positions, including each band link",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "body_7_in_bin_10",
+        "target": true,
+        "source": "Task instruction and final center positions, including each band link",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      }
+    ],
+    "profile": "39-grasp-v2"
+  },
+  "data": {
+    "case": "39-487",
+    "values": {
+      "dynamic_bodies": true,
+      "active_colliders": true,
+      "static_table": true,
+      "joint_topology": true,
+      "passive_band_axes": true,
+      "case_5_extent_ok": true,
+      "case_5_section_ok": true,
+      "case_6_extent_ok": true,
+      "case_6_section_ok": true,
+      "case_7_extent_ok": true,
+      "case_7_section_ok": true,
+      "green_transfer_post_release_clear": true,
+      "green_transfer_other_pinch_ms": 0.0,
+      "green_transfer_dual_part_fraction": 1.0,
+      "green_transfer_opposed_fraction": 1.0,
+      "green_transfer_longest_dropout_ms": 0.0,
+      "green_transfer_peak_lift_mm": 157.53168240189552,
+      "green_transfer_leaves_table": true,
+      "green_transfer_carry_width_mm": 67.49435411402382,
+      "bear_first_post_release_clear": true,
+      "bear_first_other_pinch_ms": 0.0,
+      "bear_first_dual_part_fraction": 1.0,
+      "bear_first_opposed_fraction": 1.0,
+      "bear_first_longest_dropout_ms": 0.0,
+      "bear_first_peak_lift_mm": 234.44923013448715,
+      "bear_first_leaves_table": true,
+      "bear_first_carry_width_mm": 18.75339947746386,
+      "bear_second_post_release_clear": true,
+      "bear_second_other_pinch_ms": 0.0,
+      "bear_second_dual_part_fraction": 1.0,
+      "bear_second_opposed_fraction": 1.0,
+      "bear_second_longest_dropout_ms": 0.0,
+      "bear_second_peak_lift_mm": 250.55912509560585,
+      "bear_second_leaves_table": true,
+      "bear_second_carry_width_mm": 19.728186576919054,
+      "green_place_post_release_clear": true,
+      "green_place_other_pinch_ms": 0.0,
+      "green_place_dual_part_fraction": 1.0,
+      "green_place_opposed_fraction": 1.0,
+      "green_place_longest_dropout_ms": 0.0,
+      "green_place_peak_lift_mm": 270.7502692937851,
+      "green_place_leaves_table": true,
+      "green_place_carry_width_mm": 67.90525785999054,
+      "yellow_transfer_post_release_clear": true,
+      "yellow_transfer_other_pinch_ms": 0.0,
+      "yellow_transfer_dual_part_fraction": 1.0,
+      "yellow_transfer_opposed_fraction": 1.0,
+      "yellow_transfer_longest_dropout_ms": 0.0,
+      "yellow_transfer_peak_lift_mm": 105.6007519364357,
+      "yellow_transfer_leaves_table": true,
+      "yellow_transfer_carry_width_mm": 72.65693325974499,
+      "yellow_place_post_release_clear": false,
+      "yellow_place_other_pinch_ms": 0.0,
+      "yellow_place_dual_part_fraction": 1.0,
+      "yellow_place_opposed_fraction": 1.0,
+      "yellow_place_longest_dropout_ms": 0.0,
+      "yellow_place_peak_lift_mm": 301.6526736319065,
+      "yellow_place_leaves_table": true,
+      "yellow_place_carry_width_mm": 70.49672713386067,
+      "red_transfer_post_release_clear": true,
+      "red_transfer_other_pinch_ms": 0.0,
+      "red_transfer_dual_part_fraction": 1.0,
+      "red_transfer_opposed_fraction": 1.0,
+      "red_transfer_longest_dropout_ms": 0.0,
+      "red_transfer_peak_lift_mm": 177.59919911623,
+      "red_transfer_leaves_table": true,
+      "red_transfer_carry_width_mm": 72.6789207004416,
+      "red_place_post_release_clear": false,
+      "red_place_other_pinch_ms": 0.0,
+      "red_place_dual_part_fraction": 1.0,
+      "red_place_opposed_fraction": 1.0,
+      "red_place_longest_dropout_ms": 0.0,
+      "red_place_peak_lift_mm": 223.5068939626217,
+      "red_place_leaves_table": true,
+      "red_place_carry_width_mm": 71.70861517994857,
+      "black_right_post_release_clear": true,
+      "black_right_other_pinch_ms": 0.0,
+      "black_right_dual_part_fraction": 1.0,
+      "black_right_opposed_fraction": 1.0,
+      "black_right_longest_dropout_ms": 0.0,
+      "black_right_peak_lift_mm": 299.8929084278643,
+      "black_right_leaves_table": true,
+      "black_right_carry_width_mm": 41.06228961789705,
+      "black_right_surface_p95_mm": 0.16415874308806677,
+      "yellow_left_miss_post_release_clear": true,
+      "yellow_left_miss_other_pinch_ms": 0.0,
+      "yellow_left_miss_peak_lift_mm": 0.026352237910032272,
+      "yellow_left_miss_surface_p95_mm": 0.13175901338995813,
+      "red_right_post_release_clear": true,
+      "red_right_other_pinch_ms": 0.0,
+      "red_right_dual_part_fraction": 1.0,
+      "red_right_opposed_fraction": 1.0,
+      "red_right_longest_dropout_ms": 0.0,
+      "red_right_peak_lift_mm": 301.483859308064,
+      "red_right_leaves_table": true,
+      "red_right_carry_width_mm": 34.81136421972252,
+      "red_right_surface_p95_mm": 0.08997700467923869,
+      "yellow_left_post_release_clear": true,
+      "yellow_left_other_pinch_ms": 0.0,
+      "yellow_left_dual_part_fraction": 1.0,
+      "yellow_left_opposed_fraction": 1.0,
+      "yellow_left_longest_dropout_ms": 0.0,
+      "yellow_left_peak_lift_mm": 312.91802739724517,
+      "yellow_left_leaves_table": true,
+      "yellow_left_carry_width_mm": 34.56411075421342,
+      "yellow_left_surface_p95_mm": 0.1803401963933507,
+      "body_0_in_bin_9": true,
+      "body_1_in_bin_9": true,
+      "body_2_in_bin_8": true,
+      "body_3_in_bin_8": true,
+      "body_4_in_bin_8": true,
+      "body_5_in_bin_10": true,
+      "body_6_in_bin_10": true,
+      "body_7_in_bin_10": true,
+      "no_fall": true,
+      "quiet_end": true,
+      "body_0_final_tilt_deg": 101.18515750833554,
+      "body_1_final_tilt_deg": 94.68820716150033,
+      "body_2_final_tilt_deg": 8.351071552161503,
+      "body_3_final_tilt_deg": 11.48831536115433,
+      "body_4_final_tilt_deg": 15.79795723983132,
+      "body_5_end_span_mm": 201.72308722793522,
+      "body_6_end_span_mm": 29.187357035786423,
+      "body_7_end_span_mm": 78.64910724578687
+    },
+    "events": {
+      "green_transfer": [
+        [
+          "R-2-body",
+          94.0
+        ]
+      ],
+      "bear_first": [
+        [
+          "L-0-body",
+          241.0
+        ]
+      ],
+      "bear_second": [
+        [
+          "R-1-body",
+          292.0
+        ]
+      ],
+      "green_place": [
+        [
+          "L-2-body",
+          474.0
+        ]
+      ],
+      "yellow_transfer": [
+        [
+          "R-3-body",
+          505.0
+        ]
+      ],
+      "yellow_place": [
+        [
+          "L-3-body",
+          626.0
+        ]
+      ],
+      "red_transfer": [
+        [
+          "R-4-body",
+          679.0
+        ]
+      ],
+      "red_place": [
+        [
+          "L-4-body",
+          835.0
+        ]
+      ],
+      "black_right": [
+        [
+          "R-5-case",
+          864.0
+        ]
+      ],
+      "yellow_left_miss": [
+        [
+          "L-7-case",
+          1046.0
+        ]
+      ],
+      "red_right": [
+        [
+          "R-6-case",
+          1137.0
+        ]
+      ],
+      "yellow_left": [
+        [
+          "L-7-case",
+          1171.0
+        ]
+      ]
+    },
+    "diagnostics": {
+      "cooked_contact": {
+        "status": "sampled",
+        "source": "3cf6cb057c331c5492a86a0e2266abeb8e5aa95a644b51027e9f0af4db16a9ea",
+        "missing_pairs": [],
+        "pairs": {
+          "D14-D05": {
+            "samples": 124,
+            "first_frame": 853.875,
+            "last_frame": 977.0,
+            "median_signed_projection_mm": 0.025642596933033168,
+            "p95_signed_projection_mm": 0.026593333986636037,
+            "maximum_signed_projection_mm": 0.10508277330597338,
+            "median_reported_separation_mm": 0.025660850951680914,
+            "p95_pad_witness_mm": 0.05494869372718345
+          },
+          "D13-D05": {
+            "samples": 120,
+            "first_frame": 858.0,
+            "last_frame": 976.0,
+            "median_signed_projection_mm": -0.038205732277115656,
+            "p95_signed_projection_mm": 0.02481531785490488,
+            "maximum_signed_projection_mm": 0.0477363349409452,
+            "median_reported_separation_mm": -0.03819071571342647,
+            "p95_pad_witness_mm": 0.04486858046518143
+          },
+          "D11-D07": {
+            "samples": 273,
+            "first_frame": 1042.0,
+            "last_frame": 1305.0,
+            "median_signed_projection_mm": -0.010955793811669778,
+            "p95_signed_projection_mm": -0.002259946396121932,
+            "maximum_signed_projection_mm": 0.12633560590507997,
+            "median_reported_separation_mm": -0.013738289453613106,
+            "p95_pad_witness_mm": 0.04489366188335187
+          },
+          "D13-D06": {
+            "samples": 114,
+            "first_frame": 1119.75,
+            "last_frame": 1232.0,
+            "median_signed_projection_mm": -0.07700828153366857,
+            "p95_signed_projection_mm": -0.07468332501482147,
+            "maximum_signed_projection_mm": 0.08858735932306505,
+            "median_reported_separation_mm": -0.08354591045645066,
+            "p95_pad_witness_mm": 0.07885756993590494
+          },
+          "D14-D06": {
+            "samples": 114,
+            "first_frame": 1120.0,
+            "last_frame": 1233.0,
+            "median_signed_projection_mm": -0.057141959884466464,
+            "p95_signed_projection_mm": -0.05088179715707415,
+            "maximum_signed_projection_mm": 0.1945054454356181,
+            "median_reported_separation_mm": -0.07505090616177768,
+            "p95_pad_witness_mm": 0.05614409929691123
+          },
+          "D12-D07": {
+            "samples": 140,
+            "first_frame": 1166.375,
+            "last_frame": 1305.0,
+            "median_signed_projection_mm": -0.06064756558224338,
+            "p95_signed_projection_mm": -0.023402131854881325,
+            "maximum_signed_projection_mm": 0.2380432304540241,
+            "median_reported_separation_mm": -0.061522889154730365,
+            "p95_pad_witness_mm": 0.061959843002096414
+          }
+        }
+      },
+      "asset_audit": {
+        "case_5": {
+          "sections": {
+            "negative_y": {
+              "samples": 3277,
+              "total": 3277,
+              "coverage": 1.0,
+              "phantom_rays": 0,
+              "over_1mm": 0.0183094293561184,
+              "excess_p95_mm": 0.6865545078099526,
+              "deficit_p95_mm": 4.231694745726597e-07,
+              "excess_max_mm": 1.8729707565899218
+            },
+            "positive_y": {
+              "samples": 3277,
+              "total": 3277,
+              "coverage": 1.0,
+              "phantom_rays": 0,
+              "over_1mm": 0.0,
+              "excess_p95_mm": 0.0034730503195767423,
+              "deficit_p95_mm": 1.2395175659207763e-07,
+              "excess_max_mm": 0.005080940699524916
+            }
+          },
+          "collider_count": 14,
+          "total_mass_g": 51.94940068759024,
+          "case_material": {
+            "static": 0.6899999976158142,
+            "dynamic": 0.572700023651123,
+            "mode": "multiply"
+          },
+          "effective_pairs": {
+            "11": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            },
+            "12": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            },
+            "13": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            },
+            "14": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            }
+          },
+          "mass_prior": {
+            "parameter": "digital_watch_total_g",
+            "unit": "g",
+            "catalog_id": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+            "sources": [
+              {
+                "url": "https://www.casio.com/europe/watches/gshock/product.DW-H5600-1/",
+                "label": "Casio DW-H5600-1, complete digital training watch",
+                "mass_g": 59,
+                "case_mm": [
+                  51.1,
+                  44.5,
+                  17.4
+                ]
+              }
+            ],
+            "observed": [
+              59
+            ],
+            "condition": "Complete digital watch. Device identity and internals are unknown.",
+            "policy": "The centers and search intervals are engineering proposals. The source numbers are analogue measurements. A measured value or supplied official value locks that parameter. Do not assign pair friction to both material fields, split assembled mass without evidence, or edit geometry to fit the prior.",
+            "proposed_interval": [
+              30,
+              85
+            ],
+            "current": 51.94940068759024,
+            "outside_proposal": false,
+            "origin": "analogue",
+            "locked": false,
+            "search_interval": [
+              30,
+              85
+            ],
+            "candidates": [
+              59,
+              44.5,
+              72.0,
+              30,
+              85
+            ]
+          },
+          "mu_prior": {
+            "parameter": "pad_pair_static_mu",
+            "unit": "1",
+            "catalog_id": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+            "sources": [
+              {
+                "url": "https://www.eng.yale.edu/grablab/pubs/Spiers_RAL2018.pdf",
+                "label": "Spiers et al., Section III-A. High-friction urethane surface against printed ABS and aluminum, respectively.",
+                "pair_static_mu": [
+                  0.688,
+                  0.692
+                ],
+                "isolated_stiffness_N_m": [
+                  942,
+                  1255,
+                  1962
+                ]
+              }
+            ],
+            "observed": [
+              0.688,
+              0.692
+            ],
+            "condition": "Effective pair, dry analogue only. YAM tip composition, finish, normal force and humidity are not identified. The prior is a weak starting proposal.",
+            "policy": "The centers and search intervals are engineering proposals. The source numbers are analogue measurements. A measured value or supplied official value locks that parameter. Do not assign pair friction to both material fields, split assembled mass without evidence, or edit geometry to fit the prior.",
+            "proposed_interval": [
+              0.35,
+              1.4
+            ],
+            "current": 1.3200000524520874,
+            "outside_proposal": false,
+            "origin": "analogue",
+            "locked": false,
+            "search_interval": [
+              0.35,
+              1.4
+            ],
+            "candidates": [
+              0.7,
+              0.525,
+              1.05,
+              0.35,
+              1.4
+            ]
+          }
+        },
+        "case_6": {
+          "sections": {
+            "negative_y": {
+              "samples": 3277,
+              "total": 3277,
+              "coverage": 1.0,
+              "phantom_rays": 0,
+              "over_1mm": 0.0091547146780592,
+              "excess_p95_mm": 0.5405236415528804,
+              "deficit_p95_mm": 6.24116998793056e-07,
+              "excess_max_mm": 3.4783625730919123
+            },
+            "positive_y": {
+              "samples": 3277,
+              "total": 3277,
+              "coverage": 1.0,
+              "phantom_rays": 0,
+              "over_1mm": 0.0003051571559353067,
+              "excess_p95_mm": 0.27458004947804493,
+              "deficit_p95_mm": 4.80250206180699e-07,
+              "excess_max_mm": 1.2262239217510942
+            }
+          },
+          "collider_count": 11,
+          "total_mass_g": 47.26800066418946,
+          "case_material": {
+            "static": 0.6200000047683716,
+            "dynamic": 0.5145999789237976,
+            "mode": "multiply"
+          },
+          "effective_pairs": {
+            "11": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            },
+            "12": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            },
+            "13": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            },
+            "14": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            }
+          },
+          "mass_prior": {
+            "parameter": "analog_watch_total_g",
+            "unit": "g",
+            "catalog_id": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+            "sources": [
+              {
+                "url": "https://www.casio.com/us/watches/casio/product.LRW-200H-1BV/",
+                "label": "Casio LRW-200H-1BV, complete watch",
+                "mass_g": 25,
+                "case_mm": [
+                  38.9,
+                  34.2,
+                  11.5
+                ]
+              },
+              {
+                "url": "https://www.casio.com/us/watches/casio/product.MRW-200H-1BV/",
+                "label": "Casio MRW-200H-1BV, complete watch",
+                "mass_g": 39,
+                "case_mm": [
+                  47.9,
+                  44.6,
+                  11.6
+                ]
+              }
+            ],
+            "observed": [
+              25,
+              39
+            ],
+            "condition": "Complete watch including the entire strap. Unknown case and band materials.",
+            "policy": "The centers and search intervals are engineering proposals. The source numbers are analogue measurements. A measured value or supplied official value locks that parameter. Do not assign pair friction to both material fields, split assembled mass without evidence, or edit geometry to fit the prior.",
+            "proposed_interval": [
+              18,
+              55
+            ],
+            "current": 47.26800066418946,
+            "outside_proposal": false,
+            "origin": "analogue",
+            "locked": false,
+            "search_interval": [
+              18,
+              55
+            ],
+            "candidates": [
+              32,
+              25.0,
+              43.5,
+              18,
+              55
+            ]
+          },
+          "mu_prior": {
+            "parameter": "pad_pair_static_mu",
+            "unit": "1",
+            "catalog_id": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+            "sources": [
+              {
+                "url": "https://www.eng.yale.edu/grablab/pubs/Spiers_RAL2018.pdf",
+                "label": "Spiers et al., Section III-A. High-friction urethane surface against printed ABS and aluminum, respectively.",
+                "pair_static_mu": [
+                  0.688,
+                  0.692
+                ],
+                "isolated_stiffness_N_m": [
+                  942,
+                  1255,
+                  1962
+                ]
+              }
+            ],
+            "observed": [
+              0.688,
+              0.692
+            ],
+            "condition": "Effective pair, dry analogue only. YAM tip composition, finish, normal force and humidity are not identified. The prior is a weak starting proposal.",
+            "policy": "The centers and search intervals are engineering proposals. The source numbers are analogue measurements. A measured value or supplied official value locks that parameter. Do not assign pair friction to both material fields, split assembled mass without evidence, or edit geometry to fit the prior.",
+            "proposed_interval": [
+              0.35,
+              1.4
+            ],
+            "current": 1.3200000524520874,
+            "outside_proposal": false,
+            "origin": "analogue",
+            "locked": false,
+            "search_interval": [
+              0.35,
+              1.4
+            ],
+            "candidates": [
+              0.7,
+              0.525,
+              1.05,
+              0.35,
+              1.4
+            ]
+          }
+        },
+        "case_7": {
+          "sections": {
+            "negative_y": {
+              "samples": 3277,
+              "total": 3277,
+              "coverage": 1.0,
+              "phantom_rays": 0,
+              "over_1mm": 0.0091547146780592,
+              "excess_p95_mm": 0.5405236415528804,
+              "deficit_p95_mm": 6.24116998793056e-07,
+              "excess_max_mm": 3.4783625730919123
+            },
+            "positive_y": {
+              "samples": 3277,
+              "total": 3277,
+              "coverage": 1.0,
+              "phantom_rays": 0,
+              "over_1mm": 0.0003051571559353067,
+              "excess_p95_mm": 0.27458004947804493,
+              "deficit_p95_mm": 4.80250206180699e-07,
+              "excess_max_mm": 1.2262239217510942
+            }
+          },
+          "collider_count": 11,
+          "total_mass_g": 47.26800066418946,
+          "case_material": {
+            "static": 0.6200000047683716,
+            "dynamic": 0.5145999789237976,
+            "mode": "multiply"
+          },
+          "effective_pairs": {
+            "11": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            },
+            "12": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            },
+            "13": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            },
+            "14": {
+              "mode": "max",
+              "static": 1.3200000524520874,
+              "dynamic": 1.0956000089645386
+            }
+          },
+          "mass_prior": {
+            "parameter": "analog_watch_total_g",
+            "unit": "g",
+            "catalog_id": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+            "sources": [
+              {
+                "url": "https://www.casio.com/us/watches/casio/product.LRW-200H-1BV/",
+                "label": "Casio LRW-200H-1BV, complete watch",
+                "mass_g": 25,
+                "case_mm": [
+                  38.9,
+                  34.2,
+                  11.5
+                ]
+              },
+              {
+                "url": "https://www.casio.com/us/watches/casio/product.MRW-200H-1BV/",
+                "label": "Casio MRW-200H-1BV, complete watch",
+                "mass_g": 39,
+                "case_mm": [
+                  47.9,
+                  44.6,
+                  11.6
+                ]
+              }
+            ],
+            "observed": [
+              25,
+              39
+            ],
+            "condition": "Complete watch including the entire strap. Unknown case and band materials.",
+            "policy": "The centers and search intervals are engineering proposals. The source numbers are analogue measurements. A measured value or supplied official value locks that parameter. Do not assign pair friction to both material fields, split assembled mass without evidence, or edit geometry to fit the prior.",
+            "proposed_interval": [
+              18,
+              55
+            ],
+            "current": 47.26800066418946,
+            "outside_proposal": false,
+            "origin": "analogue",
+            "locked": false,
+            "search_interval": [
+              18,
+              55
+            ],
+            "candidates": [
+              32,
+              25.0,
+              43.5,
+              18,
+              55
+            ]
+          },
+          "mu_prior": {
+            "parameter": "pad_pair_static_mu",
+            "unit": "1",
+            "catalog_id": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+            "sources": [
+              {
+                "url": "https://www.eng.yale.edu/grablab/pubs/Spiers_RAL2018.pdf",
+                "label": "Spiers et al., Section III-A. High-friction urethane surface against printed ABS and aluminum, respectively.",
+                "pair_static_mu": [
+                  0.688,
+                  0.692
+                ],
+                "isolated_stiffness_N_m": [
+                  942,
+                  1255,
+                  1962
+                ]
+              }
+            ],
+            "observed": [
+              0.688,
+              0.692
+            ],
+            "condition": "Effective pair, dry analogue only. YAM tip composition, finish, normal force and humidity are not identified. The prior is a weak starting proposal.",
+            "policy": "The centers and search intervals are engineering proposals. The source numbers are analogue measurements. A measured value or supplied official value locks that parameter. Do not assign pair friction to both material fields, split assembled mass without evidence, or edit geometry to fit the prior.",
+            "proposed_interval": [
+              0.35,
+              1.4
+            ],
+            "current": 1.3200000524520874,
+            "outside_proposal": false,
+            "origin": "analogue",
+            "locked": false,
+            "search_interval": [
+              0.35,
+              1.4
+            ],
+            "candidates": [
+              0.7,
+              0.525,
+              1.05,
+              0.35,
+              1.4
+            ]
+          }
+        }
+      },
+      "contact_granularity": "individual_points",
+      "grasps": [
+        {
+          "id": "green_transfer",
+          "expected_part": "body",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": null,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 157.53168240189552,
+          "carry_width_mm": 67.49435411402382,
+          "post_release_clear": true,
+          "parts_per_finger": {
+            "13": {
+              "2": 546
+            },
+            "14": {
+              "2": 564
+            }
+          },
+          "contact_surface_mm": {},
+          "max_penetration_mm": 0.032,
+          "leaves_table": true
+        },
+        {
+          "id": "bear_first",
+          "expected_part": "body",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": null,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 234.44923013448715,
+          "carry_width_mm": 18.75339947746386,
+          "post_release_clear": true,
+          "parts_per_finger": {
+            "11": {
+              "0": 1113
+            },
+            "12": {
+              "0": 1137
+            }
+          },
+          "contact_surface_mm": {},
+          "max_penetration_mm": 2.7865,
+          "leaves_table": true
+        },
+        {
+          "id": "bear_second",
+          "expected_part": "body",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": null,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 250.55912509560585,
+          "carry_width_mm": 19.728186576919054,
+          "post_release_clear": true,
+          "parts_per_finger": {
+            "13": {
+              "1": 1043
+            },
+            "14": {
+              "1": 1085
+            }
+          },
+          "contact_surface_mm": {},
+          "max_penetration_mm": 0.4435,
+          "leaves_table": true
+        },
+        {
+          "id": "green_place",
+          "expected_part": "body",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": null,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 270.7502692937851,
+          "carry_width_mm": 67.90525785999054,
+          "post_release_clear": true,
+          "parts_per_finger": {
+            "11": {
+              "2": 597
+            },
+            "12": {
+              "2": 613
+            }
+          },
+          "contact_surface_mm": {},
+          "max_penetration_mm": 0.0615,
+          "leaves_table": true
+        },
+        {
+          "id": "yellow_transfer",
+          "expected_part": "body",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": null,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 105.6007519364357,
+          "carry_width_mm": 72.65693325974499,
+          "post_release_clear": true,
+          "parts_per_finger": {
+            "13": {
+              "3": 532
+            },
+            "14": {
+              "3": 585
+            }
+          },
+          "contact_surface_mm": {},
+          "max_penetration_mm": 2.0156,
+          "leaves_table": true
+        },
+        {
+          "id": "yellow_place",
+          "expected_part": "body",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": null,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 301.6526736319065,
+          "carry_width_mm": 70.49672713386067,
+          "post_release_clear": false,
+          "parts_per_finger": {
+            "11": {
+              "3": 879
+            },
+            "12": {
+              "3": 876
+            }
+          },
+          "contact_surface_mm": {},
+          "max_penetration_mm": 2.7254,
+          "leaves_table": true
+        },
+        {
+          "id": "red_transfer",
+          "expected_part": "body",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": null,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 177.59919911623,
+          "carry_width_mm": 72.6789207004416,
+          "post_release_clear": true,
+          "parts_per_finger": {
+            "13": {
+              "4": 692
+            },
+            "14": {
+              "4": 692
+            }
+          },
+          "contact_surface_mm": {},
+          "max_penetration_mm": 0.3208,
+          "leaves_table": true
+        },
+        {
+          "id": "red_place",
+          "expected_part": "body",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": null,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 223.5068939626217,
+          "carry_width_mm": 71.70861517994857,
+          "post_release_clear": false,
+          "parts_per_finger": {
+            "11": {
+              "4": 785
+            },
+            "12": {
+              "4": 780
+            }
+          },
+          "contact_surface_mm": {},
+          "max_penetration_mm": 0.1312,
+          "leaves_table": true
+        },
+        {
+          "id": "black_right",
+          "expected_part": "case",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": 1.0,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 299.8929084278643,
+          "carry_width_mm": 41.06228961789705,
+          "post_release_clear": true,
+          "parts_per_finger": {
+            "13": {
+              "5": 1850
+            },
+            "14": {
+              "5": 981
+            }
+          },
+          "contact_surface_mm": {
+            "13": {
+              "watch": {
+                "median": 2.8277991474557617e-05,
+                "p95": 0.013181452892843252,
+                "maximum": 0.027560759032569243,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 860.25,
+                "samples": 1850
+              },
+              "pad": {
+                "median": 0.1424988444509427,
+                "p95": 0.16415874308806677,
+                "maximum": 0.19969445611646877,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 975.0,
+                "samples": 1850
+              }
+            },
+            "14": {
+              "watch": {
+                "median": 1.4053544490118914e-05,
+                "p95": 3.485159621554187e-05,
+                "maximum": 0.6889991419199437,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 855.625,
+                "samples": 981
+              },
+              "pad": {
+                "median": 0.03661391767674051,
+                "p95": 0.11713932154936649,
+                "maximum": 0.14991492924497316,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 975.0,
+                "samples": 981
+              }
+            }
+          },
+          "max_penetration_mm": 0.0867443741299212,
+          "leaves_table": true,
+          "surface_p95_mm": 0.16415874308806677
+        },
+        {
+          "id": "yellow_left_miss",
+          "expected_part": "case",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": null,
+          "dual_any_fraction": 0.0,
+          "dual_part_fraction": 0.0,
+          "opposed_fraction": 0.0,
+          "longest_dropout_ms": 433.3333333333333,
+          "peak_lift_mm": 0.026352237910032272,
+          "carry_width_mm": 33.565801732128385,
+          "post_release_clear": true,
+          "parts_per_finger": {
+            "11": {
+              "7": 63
+            },
+            "12": {}
+          },
+          "contact_surface_mm": {
+            "11": {
+              "watch": {
+                "median": 0.1010772016109826,
+                "p95": 0.13175901338995813,
+                "maximum": 0.2778969280196837,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 1049.875,
+                "samples": 63
+              },
+              "pad": {
+                "median": 0.003021727463370194,
+                "p95": 0.12410494422515678,
+                "maximum": 0.24440104594434015,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 1051.125,
+                "samples": 63
+              }
+            }
+          },
+          "max_penetration_mm": 0.08566584438085556,
+          "surface_p95_mm": 0.13175901338995813
+        },
+        {
+          "id": "red_right",
+          "expected_part": "case",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": 1.0,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 301.483859308064,
+          "carry_width_mm": 34.81136421972252,
+          "post_release_clear": true,
+          "parts_per_finger": {
+            "13": {
+              "6": 900
+            },
+            "14": {
+              "6": 903
+            }
+          },
+          "contact_surface_mm": {
+            "13": {
+              "watch": {
+                "median": 0.03101786052082827,
+                "p95": 0.0320443972379842,
+                "maximum": 0.034178074406883016,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 1219.875,
+                "samples": 900
+              },
+              "pad": {
+                "median": 0.08562477231718185,
+                "p95": 0.08997700467923869,
+                "maximum": 0.09685108747875543,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 1122.125,
+                "samples": 900
+              }
+            },
+            "14": {
+              "watch": {
+                "median": 0.007563847551411992,
+                "p95": 0.0086868050373562,
+                "maximum": 0.3641374896590988,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 1232.875,
+                "samples": 903
+              },
+              "pad": {
+                "median": 0.06146361785140105,
+                "p95": 0.06382644684808865,
+                "maximum": 0.19020005298720652,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 1120.125,
+                "samples": 903
+              }
+            }
+          },
+          "max_penetration_mm": 0.1368415541946888,
+          "leaves_table": true,
+          "surface_p95_mm": 0.08997700467923869
+        },
+        {
+          "id": "yellow_left",
+          "expected_part": "case",
+          "contact": true,
+          "other_pinches": {},
+          "other_pinch_ms": 0.0,
+          "opposed_normal_fraction": 1.0,
+          "dual_any_fraction": 1.0,
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 312.91802739724517,
+          "carry_width_mm": 34.56411075421342,
+          "post_release_clear": true,
+          "parts_per_finger": {
+            "11": {
+              "7": 2121
+            },
+            "12": {
+              "7": 1111
+            }
+          },
+          "contact_surface_mm": {
+            "11": {
+              "watch": {
+                "median": 9.42559799232967e-06,
+                "p95": 2.6905584279567922e-05,
+                "maximum": 3.432278123374583e-05,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 1299.0,
+                "samples": 2121
+              },
+              "pad": {
+                "median": 0.16854692102579025,
+                "p95": 0.1803401963933507,
+                "maximum": 0.2680664254744343,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 1176.0,
+                "samples": 2121
+              }
+            },
+            "12": {
+              "watch": {
+                "median": 8.20465188314558e-06,
+                "p95": 2.3747820776949354e-05,
+                "maximum": 3.2653759399069344e-05,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 1171.5,
+                "samples": 1111
+              },
+              "pad": {
+                "median": 0.1539693869360455,
+                "p95": 0.15556661998782595,
+                "maximum": 0.1637696018664015,
+                "impulse_fraction_over_1mm": 0.0,
+                "frame": 1167.375,
+                "samples": 1111
+              }
+            }
+          },
+          "max_penetration_mm": 0.11566136527108029,
+          "leaves_table": true,
+          "surface_p95_mm": 0.1803401963933507
+        }
+      ],
+      "thresholds": {
+        "surface_p95_mm": 1.0,
+        "minimum_section_coverage": 0.95,
+        "min_bilateral": 0.85,
+        "max_dropout_ms": 50.0,
+        "min_opposed": 0.8,
+        "min_lift_mm": 25.0,
+        "max_failed_lift_mm": 20.0,
+        "min_impulse_ns": 1e-06
+      },
+      "frames": 1398,
+      "command_sha256": "5a3ac0cf893a29f6e78768defb46d0dbfdbe86639f98a72e907423bbcfd8e90a",
+      "obs_sha256": "b12f70dc7390e39e3a385c4b1990e8bb262707aec9ca5e5218bd8182d623bbd2",
+      "action_source": "replay",
+      "tcp_peak_mm": 47.51645399227533,
+      "tcp_rms_mm": 9.27684702225368,
+      "tcp_peak_deg": 21.999999999999964,
+      "edited_fraction_vs_follower": 1.0,
+      "max_gap_change_mm": 73.87093647569418,
+      "source": {
+        "construction.usdc": "b4e7b269058e68d72fe6c458693e9b2211bc7a0652e23f68cb941cbab51b0038",
+        "recipe.json": "11a853e7e70199f0f51a585ecdc5e43937f2f6ecaaa340510f31e9ac10730bef",
+        "contacts.csv": "b34339d848d2c9cb5f4fc745a4fe1716659977188c9d808f4fd506a4138deba2",
+        "substeps.npz": "291f5ff4c0f159876edfde81a9c208e3b5c0d9b32ad5fb8c55bf21d04fdc1eda",
+        "states.npz": "cb9f5616ab221819356ff165edf04287d524c68001b6c34f83dbb5703e27a0b2",
+        "hits.npz": "3937cda2db475ce8e0ebf73fad1c6e73e44eb27de35e10cc3a5101fe80592af6",
+        "pad_points.csv": "34080a4da0653722d75049ec80ea5b43024516d89a5ba15cf9c62e6218dfc9ae",
+        "cooked.json": "3cf6cb057c331c5492a86a0e2266abeb8e5aa95a644b51027e9f0af4db16a9ea"
+      }
+    }
+  },
+  "probes": [
+    {
+      "id": "black_right_wrong_pinch_ms",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "max",
+      "value": 0.0,
+      "target": 0.0,
+      "tol": 50.0,
+      "unit": "ms",
+      "source": "Longest bilateral pinch of a different object during the annotated event.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "black_right_released",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "min",
+      "value": 1,
+      "target": 1.0,
+      "tol": 0.5,
+      "unit": "binary",
+      "source": "No contact with the target after the annotated release.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "black_right_surface_error",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "max",
+      "value": 0.16415874308806677,
+      "target": 1.0,
+      "tol": 1.0,
+      "unit": "mm",
+      "source": "Worst P95 case and fingertip witness distance to the original mesh triangles.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "black_right_two_pad_duty",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 0.85,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "Simultaneous positive pad impulses on the intended case or band over the carry.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "black_right_opposed",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 0.8,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "Paired contact witnesses across the closure axis, with opposing measured solver normals.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "black_right_opposed_normals",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 0.8,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "Fraction with normal dot product below -0.5 among dual contacts with valid normals.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "black_right_dropout",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "max",
+      "value": 0.0,
+      "target": 50.0,
+      "tol": 50.0,
+      "unit": "ms",
+      "source": "Longest gap in bilateral support of the correct part during carry.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "black_right_lift",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "min",
+      "value": 299.8929084278643,
+      "target": 25.0,
+      "tol": 20.0,
+      "unit": "mm",
+      "source": "Minimum case lift for transport.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "black_right_carry_width",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "abs",
+      "value": 41.06228961789705,
+      "target": 37.460292211174966,
+      "tol": 6.0,
+      "unit": "mm",
+      "source": "Recorded follower opening as a proxy for inter-pad clearance.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "black_right_carry_height",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "abs",
+      "value": 299.8929084278643,
+      "target": 301.7687301265657,
+      "tol": 35.0,
+      "unit": "mm",
+      "source": "Follower TCP rise is a proxy for object lift under a case grasp.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "black_right_bin_retention",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 1.0,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "All nine body centers in the correct bin over the last 80 intervals at 240 Hz.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "black_right_end_span",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "kind": "min",
+      "value": 201.72308722793522,
+      "target": 155.0,
+      "tol": 30.0,
+      "unit": "mm",
+      "source": "Existing visual shape class. Black stays extended, red and yellow fold. Limits approximate the class.",
+      "origin": "proxy",
+      "required": true
+    },
+    {
+      "id": "yellow_left_miss_wrong_pinch_ms",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "kind": "max",
+      "value": 0.0,
+      "target": 0.0,
+      "tol": 50.0,
+      "unit": "ms",
+      "source": "Longest bilateral pinch of a different object during the annotated event.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "yellow_left_miss_released",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "kind": "min",
+      "value": 1,
+      "target": 1.0,
+      "tol": 0.5,
+      "unit": "binary",
+      "source": "No contact with the target after the annotated release.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "yellow_left_miss_surface_error",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "kind": "max",
+      "value": 0.13175901338995813,
+      "target": 1.0,
+      "tol": 1.0,
+      "unit": "mm",
+      "source": "Worst P95 case and fingertip witness distance to the original mesh triangles.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "yellow_left_miss_false_lift",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "kind": "max",
+      "value": 0.026352237910032272,
+      "target": 20.0,
+      "tol": 20.0,
+      "unit": "mm",
+      "source": "Wrist annotation of an unsuccessful pinch. Height cutoff is an engineering guard.",
+      "origin": "proxy",
+      "required": true
+    },
+    {
+      "id": "red_right_wrong_pinch_ms",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "max",
+      "value": 0.0,
+      "target": 0.0,
+      "tol": 50.0,
+      "unit": "ms",
+      "source": "Longest bilateral pinch of a different object during the annotated event.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "red_right_released",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "min",
+      "value": 1,
+      "target": 1.0,
+      "tol": 0.5,
+      "unit": "binary",
+      "source": "No contact with the target after the annotated release.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "red_right_surface_error",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "max",
+      "value": 0.08997700467923869,
+      "target": 1.0,
+      "tol": 1.0,
+      "unit": "mm",
+      "source": "Worst P95 case and fingertip witness distance to the original mesh triangles.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "red_right_two_pad_duty",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 0.85,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "Simultaneous positive pad impulses on the intended case or band over the carry.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "red_right_opposed",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 0.8,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "Paired contact witnesses across the closure axis, with opposing measured solver normals.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "red_right_opposed_normals",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 0.8,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "Fraction with normal dot product below -0.5 among dual contacts with valid normals.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "red_right_dropout",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "max",
+      "value": 0.0,
+      "target": 50.0,
+      "tol": 50.0,
+      "unit": "ms",
+      "source": "Longest gap in bilateral support of the correct part during carry.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "red_right_lift",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "min",
+      "value": 301.483859308064,
+      "target": 25.0,
+      "tol": 20.0,
+      "unit": "mm",
+      "source": "Minimum case lift for transport.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "red_right_carry_width",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "abs",
+      "value": 34.81136421972252,
+      "target": 36.77919715940953,
+      "tol": 6.0,
+      "unit": "mm",
+      "source": "Recorded follower opening as a proxy for inter-pad clearance.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "red_right_carry_height",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "abs",
+      "value": 301.483859308064,
+      "target": 299.7249224905001,
+      "tol": 35.0,
+      "unit": "mm",
+      "source": "Follower TCP rise is a proxy for object lift under a case grasp.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "red_right_bin_retention",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 1.0,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "All nine body centers in the correct bin over the last 80 intervals at 240 Hz.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "red_right_end_span",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "kind": "max",
+      "value": 29.187357035786423,
+      "target": 50.0,
+      "tol": 30.0,
+      "unit": "mm",
+      "source": "Existing visual shape class. Black stays extended, red and yellow fold. Limits approximate the class.",
+      "origin": "proxy",
+      "required": true
+    },
+    {
+      "id": "yellow_left_wrong_pinch_ms",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "max",
+      "value": 0.0,
+      "target": 0.0,
+      "tol": 50.0,
+      "unit": "ms",
+      "source": "Longest bilateral pinch of a different object during the annotated event.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "yellow_left_released",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "min",
+      "value": 1,
+      "target": 1.0,
+      "tol": 0.5,
+      "unit": "binary",
+      "source": "No contact with the target after the annotated release.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "yellow_left_surface_error",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "max",
+      "value": 0.1803401963933507,
+      "target": 1.0,
+      "tol": 1.0,
+      "unit": "mm",
+      "source": "Worst P95 case and fingertip witness distance to the original mesh triangles.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "yellow_left_two_pad_duty",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 0.85,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "Simultaneous positive pad impulses on the intended case or band over the carry.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "yellow_left_opposed",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 0.8,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "Paired contact witnesses across the closure axis, with opposing measured solver normals.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "yellow_left_opposed_normals",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 0.8,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "Fraction with normal dot product below -0.5 among dual contacts with valid normals.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "yellow_left_dropout",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "max",
+      "value": 0.0,
+      "target": 50.0,
+      "tol": 50.0,
+      "unit": "ms",
+      "source": "Longest gap in bilateral support of the correct part during carry.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "yellow_left_lift",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "min",
+      "value": 312.91802739724517,
+      "target": 25.0,
+      "tol": 20.0,
+      "unit": "mm",
+      "source": "Minimum case lift for transport.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "yellow_left_carry_width",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "abs",
+      "value": 34.56411075421342,
+      "target": 37.434303116798404,
+      "tol": 6.0,
+      "unit": "mm",
+      "source": "Recorded follower opening as a proxy for inter-pad clearance.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "yellow_left_carry_height",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "abs",
+      "value": 312.91802739724517,
+      "target": 310.36129752567086,
+      "tol": 35.0,
+      "unit": "mm",
+      "source": "Follower TCP rise is a proxy for object lift under a case grasp.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "yellow_left_bin_retention",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "min",
+      "value": 1.0,
+      "target": 1.0,
+      "tol": 0.2,
+      "unit": "fraction",
+      "source": "All nine body centers in the correct bin over the last 80 intervals at 240 Hz.",
+      "origin": "guard",
+      "required": true
+    },
+    {
+      "id": "yellow_left_end_span",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "kind": "max",
+      "value": 78.64910724578687,
+      "target": 50.0,
+      "tol": 30.0,
+      "unit": "mm",
+      "source": "Existing visual shape class. Black stays extended, red and yellow fold. Limits approximate the class.",
+      "origin": "proxy",
+      "required": true
+    }
+  ],
+  "command_sha256": "5a3ac0cf893a29f6e78768defb46d0dbfdbe86639f98a72e907423bbcfd8e90a",
+  "diagnostics": {
+    "black_right": {
+      "dual_part_fraction": 1.0,
+      "opposed_fraction": 1.0,
+      "opposed_normal_fraction": 1.0,
+      "longest_dropout_ms": 0.0,
+      "peak_lift_mm": 299.8929084278643,
+      "other_pinch_ms": 0.0,
+      "post_release_clear": true,
+      "carry_width_mm": 41.06228961789705,
+      "surface_p95_mm": 0.16415874308806677,
+      "retained_fraction": 1.0,
+      "initial_span_mm": 224.75970617744053,
+      "end_span_mm": 201.72308722793522,
+      "minimum_span_after_release_mm": 199.42895686703156
+    },
+    "yellow_left_miss": {
+      "dual_part_fraction": 0.0,
+      "opposed_fraction": 0.0,
+      "opposed_normal_fraction": null,
+      "longest_dropout_ms": 433.3333333333333,
+      "peak_lift_mm": 0.026352237910032272,
+      "other_pinch_ms": 0.0,
+      "post_release_clear": true,
+      "carry_width_mm": 33.565801732128385,
+      "surface_p95_mm": 0.13175901338995813
+    },
+    "red_right": {
+      "dual_part_fraction": 1.0,
+      "opposed_fraction": 1.0,
+      "opposed_normal_fraction": 1.0,
+      "longest_dropout_ms": 0.0,
+      "peak_lift_mm": 301.483859308064,
+      "other_pinch_ms": 0.0,
+      "post_release_clear": true,
+      "carry_width_mm": 34.81136421972252,
+      "surface_p95_mm": 0.08997700467923869,
+      "retained_fraction": 1.0,
+      "initial_span_mm": 214.7861781873943,
+      "end_span_mm": 29.187357035786423,
+      "minimum_span_after_release_mm": 29.11237667158531
+    },
+    "yellow_left": {
+      "dual_part_fraction": 1.0,
+      "opposed_fraction": 1.0,
+      "opposed_normal_fraction": 1.0,
+      "longest_dropout_ms": 0.0,
+      "peak_lift_mm": 312.91802739724517,
+      "other_pinch_ms": 0.0,
+      "post_release_clear": true,
+      "carry_width_mm": 34.56411075421342,
+      "surface_p95_mm": 0.1803401963933507,
+      "retained_fraction": 1.0,
+      "initial_span_mm": 214.79173728727451,
+      "end_span_mm": 78.64910724578687,
+      "minimum_span_after_release_mm": 35.71094096869606
+    }
+  }
+}

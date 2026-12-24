@@ -1,0 +1,816 @@
+trial,episode,split,owner,stage,object,id,check,value,target,tol,unit,kind,source,origin,required,credit,within
+nominal-ep161,161,nominal,original,press_1,middle,press_1.travel,outside,0.0007193928649190096,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888256944486813,False
+nominal-ep161,161,nominal,original,press_1,middle,press_1.reset,within,0.0007193928649190096,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993461,True
+nominal-ep161,161,nominal,original,press_1,middle,press_1.drift,within,6.006850114687197e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_1,middle,press_1.tilt,within,0.4941323442677832,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997671736997905,True
+nominal-ep161,161,nominal,original,press_1,middle,press_1.duration,outside,0.0,287.45775780485496,186.84754257315572,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+nominal-ep161,161,nominal,original,press_2,middle,press_2.travel,outside,0.0007193928649190096,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888256944486813,False
+nominal-ep161,161,nominal,original,press_2,middle,press_2.reset,within,0.0007193928649190096,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993461,True
+nominal-ep161,161,nominal,original,press_2,middle,press_2.drift,within,6.006850114687197e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_2,middle,press_2.tilt,within,0.4941323442677832,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997671736997905,True
+nominal-ep161,161,nominal,original,press_2,middle,press_2.duration,outside,0.0,346.02250774108825,224.91463003170736,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+nominal-ep161,161,nominal,original,press_3,middle,press_3.travel,outside,0.0007193928649190096,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888256944486813,False
+nominal-ep161,161,nominal,original,press_3,middle,press_3.reset,within,0.0007193928649190096,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993461,True
+nominal-ep161,161,nominal,original,press_3,middle,press_3.drift,within,6.006850114687197e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_3,middle,press_3.tilt,within,0.4941323442677832,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997671736997905,True
+nominal-ep161,161,nominal,original,press_3,middle,press_3.duration,outside,0.0,368.1667658735269,239.3083978177925,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+nominal-ep161,161,nominal,original,press_4,middle,press_4.travel,outside,0.0007193928649190096,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888256944486813,False
+nominal-ep161,161,nominal,original,press_4,middle,press_4.reset,within,0.0007193928649190096,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993461,True
+nominal-ep161,161,nominal,original,press_4,middle,press_4.drift,within,6.006850114687197e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_4,middle,press_4.tilt,within,0.4941323442677832,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997671736997905,True
+nominal-ep161,161,nominal,original,press_4,middle,press_4.duration,outside,0.0,365.6591490879075,237.6784469071399,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+nominal-ep161,161,nominal,original,press_5,middle,press_5.travel,outside,0.0007920503879999949,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.058888536356245545,False
+nominal-ep161,161,nominal,original,press_5,middle,press_5.reset,within,0.0006756769487206594,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999994911,True
+nominal-ep161,161,nominal,original,press_5,middle,press_5.drift,within,0.2678868657646976,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.999936424021388,True
+nominal-ep161,161,nominal,original,press_5,middle,press_5.tilt,within,0.5517102873310711,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9996382177842934,True
+nominal-ep161,161,nominal,original,press_5,middle,press_5.duration,outside,4.166666666666667,402.2824508246013,261.48359303599085,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1568988838844829,False
+nominal-ep161,161,nominal,original,press_6,middle,press_6.travel,outside,0.0007201487080254711,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888263151382674,False
+nominal-ep161,161,nominal,original,press_6,middle,press_6.reset,within,0.0006910366804564129,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999994433,True
+nominal-ep161,161,nominal,original,press_6,middle,press_6.drift,within,0.26771722361077316,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.999936584898887,True
+nominal-ep161,161,nominal,original,press_6,middle,press_6.tilt,within,0.493999248013518,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997674243904132,True
+nominal-ep161,161,nominal,original,press_6,middle,press_6.duration,outside,0.0,468.7715120764684,304.70148284970446,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+nominal-ep161,161,nominal,original,press_7,confirm,press_7.travel,outside,0.0006989034596499537,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.058880886908677536,False
+nominal-ep161,161,nominal,original,press_7,confirm,press_7.reset,within,0.0006989034596499537,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999994176,True
+nominal-ep161,161,nominal,original,press_7,confirm,press_7.drift,within,2.9816870751943667e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_7,confirm,press_7.tilt,within,0.49371040937316335,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997679677301505,True
+nominal-ep161,161,nominal,original,press_7,confirm,press_7.duration,outside,0.0,288.4151908584121,187.46987405796784,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+nominal-ep161,161,nominal,original,press_8,left,press_8.travel,outside,0.0007049850200402973,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888138630442083,False
+nominal-ep161,161,nominal,original,press_8,left,press_8.reset,within,0.0007049850200402973,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993969,True
+nominal-ep161,161,nominal,original,press_8,left,press_8.drift,within,9.313225746154785e-07,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_8,left,press_8.tilt,within,0.49366696310130453,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680493753281,True
+nominal-ep161,161,nominal,original,press_8,left,press_8.duration,outside,0.0,312.4779106039492,203.110641892567,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+nominal-ep161,161,nominal,original,press_9,left,press_9.travel,outside,0.0007049850200402973,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888138630442083,False
+nominal-ep161,161,nominal,original,press_9,left,press_9.reset,within,0.0007049850200402973,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993969,True
+nominal-ep161,161,nominal,original,press_9,left,press_9.drift,within,9.313225746154785e-07,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_9,left,press_9.tilt,within,0.49366696310130453,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680493753281,True
+nominal-ep161,161,nominal,original,press_9,left,press_9.duration,outside,0.0,278.3892002530346,180.95298016447248,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+nominal-ep161,161,nominal,original,press_10,left,press_10.travel,outside,0.0007049850200402973,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888138630442083,False
+nominal-ep161,161,nominal,original,press_10,left,press_10.reset,within,0.0007049850200402973,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993969,True
+nominal-ep161,161,nominal,original,press_10,left,press_10.drift,within,9.313225746154785e-07,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_10,left,press_10.tilt,within,0.49366696310130453,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680493753281,True
+nominal-ep161,161,nominal,original,press_10,left,press_10.duration,outside,0.0,349.5416806121644,227.20209239790685,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+nominal-ep161,161,nominal,original,press_11,left,press_11.travel,outside,0.0007049850200402973,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888138630442083,False
+nominal-ep161,161,nominal,original,press_11,left,press_11.reset,within,0.0007049850200402973,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993969,True
+nominal-ep161,161,nominal,original,press_11,left,press_11.drift,within,9.313225746154785e-07,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_11,left,press_11.tilt,within,0.49366696310130453,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680493753281,True
+nominal-ep161,161,nominal,original,press_11,left,press_11.duration,outside,0.0,378.57566201912886,246.07418031243375,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+nominal-ep161,161,nominal,original,press_12,left,press_12.travel,outside,0.0007049850200402973,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888138630442083,False
+nominal-ep161,161,nominal,original,press_12,left,press_12.reset,within,0.0007049850200402973,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993969,True
+nominal-ep161,161,nominal,original,press_12,left,press_12.drift,within,9.313225746154785e-07,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_12,left,press_12.tilt,within,0.49366696310130453,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680493753281,True
+nominal-ep161,161,nominal,original,press_12,left,press_12.duration,outside,0.0,287.676811142785,186.98992724281027,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+nominal-ep161,161,nominal,original,press_13,confirm,press_13.travel,outside,0.0006989034596499537,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.058880886908677536,False
+nominal-ep161,161,nominal,original,press_13,confirm,press_13.reset,within,0.0006989034596499537,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999994176,True
+nominal-ep161,161,nominal,original,press_13,confirm,press_13.drift,within,2.9816870751943667e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+nominal-ep161,161,nominal,original,press_13,confirm,press_13.tilt,within,0.49371040937316335,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997679677301505,True
+nominal-ep161,161,nominal,original,press_13,confirm,press_13.duration,outside,0.0,255.73983460144518,166.23089249093937,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_1,middle,press_1.travel,outside,0.002217162808440707,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900571918680899,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_1,middle,press_1.reset,within,0.002217162808440707,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999941003,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_1,middle,press_1.drift,within,6.999804610056263e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_1,middle,press_1.tilt,within,0.4940837370026766,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997672652764427,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_1,middle,press_1.duration,outside,0.0,287.45775780485496,186.84754257315572,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_2,middle,press_2.travel,outside,0.002217162808440707,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900571918680899,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_2,middle,press_2.reset,within,0.002217162808440707,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999941003,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_2,middle,press_2.drift,within,6.999804610056263e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_2,middle,press_2.tilt,within,0.4940837370026766,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997672652764427,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_2,middle,press_2.duration,outside,0.0,346.02250774108825,224.91463003170736,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_3,middle,press_3.travel,outside,0.002217162808440707,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900571918680899,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_3,middle,press_3.reset,within,0.002217162808440707,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999941003,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_3,middle,press_3.drift,within,6.999804610056263e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_3,middle,press_3.tilt,within,0.4940837370026766,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997672652764427,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_3,middle,press_3.duration,outside,0.0,368.1667658735269,239.3083978177925,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_4,middle,press_4.travel,outside,0.002217162808440707,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900571918680899,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_4,middle,press_4.reset,within,0.002217162808440707,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999941003,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_4,middle,press_4.drift,within,6.999804610056263e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_4,middle,press_4.tilt,within,0.4940837370026766,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997672652764427,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_4,middle,press_4.duration,outside,0.0,365.6591490879075,237.6784469071399,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_5,middle,press_5.travel,outside,0.020157014608448338,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.060505115925039744,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_5,middle,press_5.reset,within,0.012653679258665023,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999374096596,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_5,middle,press_5.drift,within,0.24193799174878222,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999577026755335,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_5,middle,press_5.tilt,within,0.537089512117862,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9996750582022799,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_5,middle,press_5.duration,outside,4.166666666666667,402.2824508246013,261.48359303599085,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1568988838844829,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_6,middle,press_6.travel,outside,0.012703471135163022,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05987665706495832,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_6,middle,press_6.reset,within,0.012606854624628985,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999383309861,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_6,middle,press_6.drift,within,0.24191385760688047,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999577195495059,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_6,middle,press_6.tilt,within,0.4936783652676873,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680279502141,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_6,middle,press_6.duration,outside,0.0,468.7715120764684,304.70148284970446,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_7,confirm,press_7.travel,outside,0.013814745729091348,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05996985670474819,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_7,confirm,press_7.reset,within,0.013814745729091348,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999110775138,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_7,confirm,press_7.drift,within,0.0001445201392566474,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_7,confirm,press_7.tilt,within,0.4935696160175986,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768232233886,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_7,confirm,press_7.duration,outside,0.0,288.4151908584121,187.46987405796784,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_8,left,press_8.travel,outside,0.013588409418573573,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995086034644374,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_8,left,press_8.reset,within,0.013588409418573573,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999167633657,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_8,left,press_8.drift,within,0.00011985148202181712,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_8,left,press_8.tilt,within,0.493597451518676,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681799582047,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_8,left,press_8.duration,outside,0.0,312.4779106039492,203.110641892567,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_9,left,press_9.travel,outside,0.013588409418573573,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995086034644374,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_9,left,press_9.reset,within,0.013588409418573573,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999167633657,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_9,left,press_9.drift,within,0.00011985148202181712,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_9,left,press_9.tilt,within,0.493597451518676,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681799582047,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_9,left,press_9.duration,outside,0.0,278.3892002530346,180.95298016447248,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_10,left,press_10.travel,outside,0.013588409418573573,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995086034644374,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_10,left,press_10.reset,within,0.013588409418573573,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999167633657,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_10,left,press_10.drift,within,0.00011985148202181712,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_10,left,press_10.tilt,within,0.493597451518676,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681799582047,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_10,left,press_10.duration,outside,0.0,349.5416806121644,227.20209239790685,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_11,left,press_11.travel,outside,0.013588409418573573,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995086034644374,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_11,left,press_11.reset,within,0.013588409418573573,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999167633657,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_11,left,press_11.drift,within,0.00011985148202181712,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_11,left,press_11.tilt,within,0.493597451518676,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681799582047,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_11,left,press_11.duration,outside,0.0,378.57566201912886,246.07418031243375,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_12,left,press_12.travel,outside,0.013588409418573573,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995086034644374,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_12,left,press_12.reset,within,0.013588409418573573,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999167633657,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_12,left,press_12.drift,within,0.00011985148202181712,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_12,left,press_12.tilt,within,0.493597451518676,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681799582047,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_12,left,press_12.duration,outside,0.0,287.676811142785,186.98992724281027,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_13,confirm,press_13.travel,outside,0.013814745729091348,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05996985670474819,False
+expert-1-r1-m1-ep161,161,expert,expert-1,press_13,confirm,press_13.reset,within,0.013814745729091348,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999110775138,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_13,confirm,press_13.drift,within,0.0001445201392566474,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_13,confirm,press_13.tilt,within,0.4935696160175986,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768232233886,True
+expert-1-r1-m1-ep161,161,expert,expert-1,press_13,confirm,press_13.duration,outside,0.0,255.73983460144518,166.23089249093937,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_1,middle,press_1.travel,outside,0.0007459475943736235,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.058884750135625476,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_1,middle,press_1.reset,within,0.0007459475943736235,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999992442,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_1,middle,press_1.drift,within,8.429369702178807e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_1,middle,press_1.tilt,within,0.493558074014859,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682539074279,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_1,middle,press_1.duration,outside,0.0,287.45775780485496,186.84754257315572,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_2,middle,press_2.travel,outside,0.0007459475943736235,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.058884750135625476,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_2,middle,press_2.reset,within,0.0007459475943736235,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999992442,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_2,middle,press_2.drift,within,8.429369702178807e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_2,middle,press_2.tilt,within,0.493558074014859,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682539074279,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_2,middle,press_2.duration,outside,0.0,346.02250774108825,224.91463003170736,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_3,middle,press_3.travel,outside,0.0007459475943736235,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.058884750135625476,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_3,middle,press_3.reset,within,0.0007459475943736235,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999992442,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_3,middle,press_3.drift,within,8.429369702178807e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_3,middle,press_3.tilt,within,0.493558074014859,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682539074279,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_3,middle,press_3.duration,outside,0.0,368.1667658735269,239.3083978177925,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_4,middle,press_4.travel,outside,0.0007459475943736235,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.058884750135625476,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_4,middle,press_4.reset,within,0.0007459475943736235,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999992442,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_4,middle,press_4.drift,within,8.429369702178807e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_4,middle,press_4.tilt,within,0.493558074014859,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682539074279,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_4,middle,press_4.duration,outside,0.0,365.6591490879075,237.6784469071399,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_5,middle,press_5.travel,outside,0.0007969441578711883,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888893827733666,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_5,middle,press_5.reset,within,0.0007157244518266145,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993594,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_5,middle,press_5.drift,within,0.0823819695814013,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999994313521291,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_5,middle,press_5.tilt,within,0.49646884422359605,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997627397518838,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_5,middle,press_5.duration,outside,4.166666666666667,402.2824508246013,261.48359303599085,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1568988838844829,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_6,middle,press_6.travel,outside,0.000731312978411471,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.058883548319920494,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_6,middle,press_6.reset,within,0.0007189337729099287,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993479,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_6,middle,press_6.drift,within,0.08231850313571108,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999994331024323,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_6,middle,press_6.tilt,within,0.4939476188899821,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997675215808567,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_6,middle,press_6.duration,outside,0.0,468.7715120764684,304.70148284970446,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_7,confirm,press_7.travel,outside,0.0007201038326822821,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888262782871348,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_7,confirm,press_7.reset,within,0.0007201038326822821,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993434,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_7,confirm,press_7.drift,within,8.442222101467547e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_7,confirm,press_7.tilt,within,0.4936573435979172,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680674495949,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_7,confirm,press_7.duration,outside,0.0,288.4151908584121,187.46987405796784,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_8,left,press_8.travel,outside,0.0007275667591755111,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.0588832406797542,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_8,left,press_8.reset,within,0.0007275667591755111,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993159,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_8,left,press_8.drift,within,8.429369702178807e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_8,left,press_8.tilt,within,0.49366028561719427,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680619218915,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_8,left,press_8.duration,outside,0.0,312.4779106039492,203.110641892567,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_9,left,press_9.travel,outside,0.0007275667591755111,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.0588832406797542,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_9,left,press_9.reset,within,0.0007275667591755111,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993159,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_9,left,press_9.drift,within,8.429369702178807e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_9,left,press_9.tilt,within,0.49366028561719427,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680619218915,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_9,left,press_9.duration,outside,0.0,278.3892002530346,180.95298016447248,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_10,left,press_10.travel,outside,0.0007275667591755111,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.0588832406797542,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_10,left,press_10.reset,within,0.0007275667591755111,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993159,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_10,left,press_10.drift,within,8.429369702178807e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_10,left,press_10.tilt,within,0.49366028561719427,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680619218915,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_10,left,press_10.duration,outside,0.0,349.5416806121644,227.20209239790685,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_11,left,press_11.travel,outside,0.0007275667591755111,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.0588832406797542,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_11,left,press_11.reset,within,0.0007275667591755111,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993159,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_11,left,press_11.drift,within,8.429369702178807e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_11,left,press_11.tilt,within,0.49366028561719427,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680619218915,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_11,left,press_11.duration,outside,0.0,378.57566201912886,246.07418031243375,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_12,left,press_12.travel,outside,0.0007275667591755111,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.0588832406797542,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_12,left,press_12.reset,within,0.0007275667591755111,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993159,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_12,left,press_12.drift,within,8.429369702178807e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_12,left,press_12.tilt,within,0.49366028561719427,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680619218915,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_12,left,press_12.duration,outside,0.0,287.676811142785,186.98992724281027,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_13,confirm,press_13.travel,outside,0.0007201038326822821,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05888262782871348,False
+expert-1-r1-m2-ep161,161,expert,expert-1,press_13,confirm,press_13.reset,within,0.0007201038326822821,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999993434,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_13,confirm,press_13.drift,within,8.442222101467547e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_13,confirm,press_13.tilt,within,0.4936573435979172,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680674495949,True
+expert-1-r1-m2-ep161,161,expert,expert-1,press_13,confirm,press_13.duration,outside,0.0,255.73983460144518,166.23089249093937,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_1,middle,press_1.travel,outside,0.002225004334991205,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900636474823321,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_1,middle,press_1.reset,within,0.002225004334991205,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999401639,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_1,middle,press_1.drift,within,0.0006587821996544955,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999978,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_1,middle,press_1.tilt,within,0.49367159123236515,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680406790687,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_1,middle,press_1.duration,outside,0.0,287.45775780485496,186.84754257315572,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_2,middle,press_2.travel,outside,0.002225004334991205,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900636474823321,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_2,middle,press_2.reset,within,0.002225004334991205,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999401639,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_2,middle,press_2.drift,within,0.0006587821996544955,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999978,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_2,middle,press_2.tilt,within,0.49367159123236515,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680406790687,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_2,middle,press_2.duration,outside,0.0,346.02250774108825,224.91463003170736,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_3,middle,press_3.travel,outside,0.002225004334991205,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900636474823321,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_3,middle,press_3.reset,within,0.002225004334991205,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999401639,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_3,middle,press_3.drift,within,0.0006587821996544955,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999978,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_3,middle,press_3.tilt,within,0.49367159123236515,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680406790687,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_3,middle,press_3.duration,outside,0.0,368.1667658735269,239.3083978177925,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_4,middle,press_4.travel,outside,0.002225004334991205,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900636474823321,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_4,middle,press_4.reset,within,0.002225004334991205,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999401639,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_4,middle,press_4.drift,within,0.0006587821996544955,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999978,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_4,middle,press_4.tilt,within,0.49367159123236515,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680406790687,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_4,middle,press_4.duration,outside,0.0,365.6591490879075,237.6784469071399,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_5,middle,press_5.travel,outside,0.04657527918632095,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.06279737450791095,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_5,middle,press_5.reset,within,0.0022397255217637855,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999385645,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_5,middle,press_5.drift,within,0.2118732650366821,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999751223809146,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_5,middle,press_5.tilt,within,0.5229011858888192,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997080478149181,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_5,middle,press_5.duration,outside,4.166666666666667,402.2824508246013,261.48359303599085,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1568988838844829,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_6,middle,press_6.travel,outside,0.02156188958843398,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.06062445676070876,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_6,middle,press_6.reset,within,0.0022464600095873513,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999378222,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_6,middle,press_6.drift,within,0.2107847037502268,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999756297062458,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_6,middle,press_6.tilt,within,0.49370506473012615,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997679777750818,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_6,middle,press_6.duration,outside,0.0,468.7715120764684,304.70148284970446,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_7,confirm,press_7.travel,outside,0.02185488688490355,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.06064938182882304,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_7,confirm,press_7.reset,within,0.02185488688490355,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999994430271031,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_7,confirm,press_7.drift,within,8.284584137240829e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_7,confirm,press_7.tilt,within,0.5823023788800775,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9995510899905069,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_7,confirm,press_7.duration,outside,0.0,288.4151908584121,187.46987405796784,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_8,left,press_8.travel,outside,0.0022347284896248615,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900716531067635,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_8,left,press_8.reset,within,0.0022347284896248615,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999391109,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_8,left,press_8.drift,within,8.940696716308594e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_8,left,press_8.tilt,within,0.49364494377215795,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680907463045,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_8,left,press_8.duration,outside,0.0,312.4779106039492,203.110641892567,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_9,left,press_9.travel,outside,0.0022347284896248615,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900716531067635,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_9,left,press_9.reset,within,0.0022347284896248615,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999391109,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_9,left,press_9.drift,within,8.940696716308594e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_9,left,press_9.tilt,within,0.49364494377215795,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680907463045,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_9,left,press_9.duration,outside,0.0,278.3892002530346,180.95298016447248,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_10,left,press_10.travel,outside,0.0022347284896248615,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900716531067635,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_10,left,press_10.reset,within,0.0022347284896248615,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999391109,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_10,left,press_10.drift,within,8.940696716308594e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_10,left,press_10.tilt,within,0.49364494377215795,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680907463045,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_10,left,press_10.duration,outside,0.0,349.5416806121644,227.20209239790685,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_11,left,press_11.travel,outside,0.0022347284896248615,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900716531067635,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_11,left,press_11.reset,within,0.0022347284896248615,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999391109,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_11,left,press_11.drift,within,8.940696716308594e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_11,left,press_11.tilt,within,0.49364494377215795,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680907463045,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_11,left,press_11.duration,outside,0.0,378.57566201912886,246.07418031243375,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_12,left,press_12.travel,outside,0.0022347284896248615,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05900716531067635,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_12,left,press_12.reset,within,0.0022347284896248615,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999391109,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_12,left,press_12.drift,within,8.940696716308594e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_12,left,press_12.tilt,within,0.49364494377215795,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680907463045,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_12,left,press_12.duration,outside,0.0,287.676811142785,186.98992724281027,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_13,confirm,press_13.travel,outside,0.02185488688490355,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.06064938182882304,False
+expert-1-r2-m1-ep161,161,expert,expert-1,press_13,confirm,press_13.reset,within,0.02185488688490355,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999994430271031,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_13,confirm,press_13.drift,within,8.284584137240829e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_13,confirm,press_13.tilt,within,0.5823023788800775,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9995510899905069,True
+expert-1-r2-m1-ep161,161,expert,expert-1,press_13,confirm,press_13.duration,outside,0.0,255.73983460144518,166.23089249093937,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep159,159,test,k1,press_1,left,press_1.travel,outside,0.013610872714077618,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995274536267111,False
+test-k1-ep159,159,test,k1,press_1,left,press_1.reset,within,0.013610872714077618,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162115983,True
+test-k1-ep159,159,test,k1,press_1,left,press_1.drift,within,0.00013900125925843146,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep159,159,test,k1,press_1,left,press_1.tilt,within,0.49359760564946725,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768179668719,True
+test-k1-ep159,159,test,k1,press_1,left,press_1.duration,outside,0.0,242.19303083184656,157.42547004070028,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep159,159,test,k1,press_2,left,press_2.travel,outside,0.013610872714077618,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995274536267111,False
+test-k1-ep159,159,test,k1,press_2,left,press_2.reset,within,0.013610872714077618,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162115983,True
+test-k1-ep159,159,test,k1,press_2,left,press_2.drift,within,0.00013900125925843146,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep159,159,test,k1,press_2,left,press_2.tilt,within,0.49359760564946725,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768179668719,True
+test-k1-ep159,159,test,k1,press_2,left,press_2.duration,outside,0.0,255.60928814624805,166.14603729506123,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep159,159,test,k1,press_3,left,press_3.travel,outside,0.013610872714077618,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995274536267111,False
+test-k1-ep159,159,test,k1,press_3,left,press_3.reset,within,0.013610872714077618,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162115983,True
+test-k1-ep159,159,test,k1,press_3,left,press_3.drift,within,0.00013900125925843146,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep159,159,test,k1,press_3,left,press_3.tilt,within,0.49359760564946725,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768179668719,True
+test-k1-ep159,159,test,k1,press_3,left,press_3.duration,outside,0.0,277.9312711799605,180.65532626697433,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep159,159,test,k1,press_4,left,press_4.travel,outside,0.013610872714077618,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995274536267111,False
+test-k1-ep159,159,test,k1,press_4,left,press_4.reset,within,0.013610872714077618,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162115983,True
+test-k1-ep159,159,test,k1,press_4,left,press_4.drift,within,0.00013900125925843146,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep159,159,test,k1,press_4,left,press_4.tilt,within,0.49359760564946725,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768179668719,True
+test-k1-ep159,159,test,k1,press_4,left,press_4.duration,outside,0.0,246.36422364303505,160.1367453679728,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep159,159,test,k1,press_5,left,press_5.travel,outside,0.013610872714077618,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995274536267111,False
+test-k1-ep159,159,test,k1,press_5,left,press_5.reset,within,0.013610872714077618,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162115983,True
+test-k1-ep159,159,test,k1,press_5,left,press_5.drift,within,0.00013900125925843146,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep159,159,test,k1,press_5,left,press_5.tilt,within,0.49359760564946725,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768179668719,True
+test-k1-ep159,159,test,k1,press_5,left,press_5.duration,outside,0.0,276.07411778096116,179.44817655762475,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep159,159,test,k1,press_6,left,press_6.travel,outside,0.013610872714077618,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995274536267111,False
+test-k1-ep159,159,test,k1,press_6,left,press_6.reset,within,0.013610872714077618,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162115983,True
+test-k1-ep159,159,test,k1,press_6,left,press_6.drift,within,0.00013900125925843146,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep159,159,test,k1,press_6,left,press_6.tilt,within,0.49359760564946725,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768179668719,True
+test-k1-ep159,159,test,k1,press_6,left,press_6.duration,outside,0.0,364.88076128935535,237.17249483808098,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep159,159,test,k1,press_7,left,press_7.travel,outside,0.013610872714077618,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995274536267111,False
+test-k1-ep159,159,test,k1,press_7,left,press_7.reset,within,0.013610872714077618,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162115983,True
+test-k1-ep159,159,test,k1,press_7,left,press_7.drift,within,0.00013900125925843146,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep159,159,test,k1,press_7,left,press_7.tilt,within,0.49359760564946725,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768179668719,True
+test-k1-ep159,159,test,k1,press_7,left,press_7.duration,outside,0.0,250.94530187073667,163.11444621597883,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep159,159,test,k1,press_8,confirm,press_8.travel,outside,0.013597905705249536,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995165722236023,False
+test-k1-ep159,159,test,k1,press_8,confirm,press_8.reset,within,0.013597905705249536,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999165304415,True
+test-k1-ep159,159,test,k1,press_8,confirm,press_8.drift,within,0.00019854652761968654,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep159,159,test,k1,press_8,confirm,press_8.tilt,within,0.4935894265778772,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681950301261,True
+test-k1-ep159,159,test,k1,press_8,confirm,press_8.duration,outside,0.0,241.2074451944894,156.78483937641812,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep159,159,test,k1,press_9,middle,press_9.travel,outside,0.02906293370417898,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.06126646015865011,False
+test-k1-ep159,159,test,k1,press_9,middle,press_9.reset,within,0.012975868847054251,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999307872968,True
+test-k1-ep159,159,test,k1,press_9,middle,press_9.drift,within,0.0006645239464506858,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999976,True
+test-k1-ep159,159,test,k1,press_9,middle,press_9.tilt,within,0.4940825114199159,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997672675851058,True
+test-k1-ep159,159,test,k1,press_9,middle,press_9.duration,outside,0.0,317.86141328431654,206.60991863480575,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep159,159,test,k1,press_10,confirm,press_10.travel,outside,0.013597905705249536,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995165722236023,False
+test-k1-ep159,159,test,k1,press_10,confirm,press_10.reset,within,0.013597905705249536,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999165304415,True
+test-k1-ep159,159,test,k1,press_10,confirm,press_10.drift,within,0.00019854652761968654,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep159,159,test,k1,press_10,confirm,press_10.tilt,within,0.4935894265778772,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681950301261,True
+test-k1-ep159,159,test,k1,press_10,confirm,press_10.duration,outside,0.0,218.28026258700675,141.88217068155438,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_1,left,press_1.travel,outside,0.013614941086471393,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.0599530867693525,False
+test-k1-ep173,173,test,k1,press_1,left,press_1.reset,within,0.013614941086471393,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161113738,True
+test-k1-ep173,173,test,k1,press_1,left,press_1.drift,within,0.00010771179418862582,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep173,173,test,k1,press_1,left,press_1.tilt,within,0.49359726051687475,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681803169405,True
+test-k1-ep173,173,test,k1,press_1,left,press_1.duration,outside,0.0,317.6002540931014,206.4401651605159,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_2,left,press_2.travel,outside,0.013614941086471393,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.0599530867693525,False
+test-k1-ep173,173,test,k1,press_2,left,press_2.reset,within,0.013614941086471393,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161113738,True
+test-k1-ep173,173,test,k1,press_2,left,press_2.drift,within,0.00010771179418862582,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep173,173,test,k1,press_2,left,press_2.tilt,within,0.49359726051687475,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681803169405,True
+test-k1-ep173,173,test,k1,press_2,left,press_2.duration,outside,0.0,362.3617498165866,235.5351373807813,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_3,left,press_3.travel,outside,0.013614941086471393,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.0599530867693525,False
+test-k1-ep173,173,test,k1,press_3,left,press_3.reset,within,0.013614941086471393,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161113738,True
+test-k1-ep173,173,test,k1,press_3,left,press_3.drift,within,0.00010771179418862582,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep173,173,test,k1,press_3,left,press_3.tilt,within,0.49359726051687475,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681803169405,True
+test-k1-ep173,173,test,k1,press_3,left,press_3.duration,outside,0.0,416.903980360604,270.9875872343926,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_4,confirm,press_4.travel,outside,0.01357904899562409,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995007488392201,False
+test-k1-ep173,173,test,k1,press_4,confirm,press_4.reset,within,0.01357904899562409,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999169924803,True
+test-k1-ep173,173,test,k1,press_4,confirm,press_4.drift,within,0.0001622774467603737,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep173,173,test,k1,press_4,confirm,press_4.tilt,within,0.4935844346349926,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682044052979,True
+test-k1-ep173,173,test,k1,press_4,confirm,press_4.duration,outside,0.0,388.27338690553006,252.37770148859454,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_5,middle,press_5.travel,outside,0.0022628021404874675,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.0590094766091164,False
+test-k1-ep173,173,test,k1,press_5,middle,press_5.reset,within,0.0022628021404874675,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999359932,True
+test-k1-ep173,173,test,k1,press_5,middle,press_5.drift,within,0.00019910491765589314,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep173,173,test,k1,press_5,middle,press_5.tilt,within,0.4936834554769887,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680183850342,True
+test-k1-ep173,173,test,k1,press_5,middle,press_5.duration,outside,0.0,361.259342176434,234.8185724146821,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_6,middle,press_6.travel,outside,1.655637785089226,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.7362936518225565,False
+test-k1-ep173,173,test,k1,press_6,middle,press_6.reset,within,0.01237724749140712,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999427024138,True
+test-k1-ep173,173,test,k1,press_6,middle,press_6.drift,within,0.015854593295604222,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999992199267,True
+test-k1-ep173,173,test,k1,press_6,middle,press_6.tilt,within,0.4946373523957178,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997662206594232,True
+test-k1-ep173,173,test,k1,press_6,middle,press_6.duration,within,187.5,287.6870001336253,186.99655008685644,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.9238754819372765,True
+test-k1-ep173,173,test,k1,press_7,middle,press_7.travel,outside,0.01237724749140712,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05984933062546166,False
+test-k1-ep173,173,test,k1,press_7,middle,press_7.reset,within,0.01237724749140712,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999427024138,True
+test-k1-ep173,173,test,k1,press_7,middle,press_7.drift,within,0.0005211754687532659,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999991,True
+test-k1-ep173,173,test,k1,press_7,middle,press_7.tilt,within,0.4936196673633481,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681382300188,True
+test-k1-ep173,173,test,k1,press_7,middle,press_7.duration,outside,0.0,368.1326666849486,239.2862333452166,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_8,middle,press_8.travel,outside,0.01237724749140712,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05984933062546166,False
+test-k1-ep173,173,test,k1,press_8,middle,press_8.reset,within,0.01237724749140712,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999427024138,True
+test-k1-ep173,173,test,k1,press_8,middle,press_8.drift,within,0.0005211754687532659,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999991,True
+test-k1-ep173,173,test,k1,press_8,middle,press_8.tilt,within,0.4936196673633481,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681382300188,True
+test-k1-ep173,173,test,k1,press_8,middle,press_8.duration,outside,0.0,382.2138467155469,248.43900036510547,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_9,middle,press_9.travel,outside,0.01237724749140712,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05984933062546166,False
+test-k1-ep173,173,test,k1,press_9,middle,press_9.reset,within,0.01237724749140712,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999427024138,True
+test-k1-ep173,173,test,k1,press_9,middle,press_9.drift,within,0.0005211754687532659,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999991,True
+test-k1-ep173,173,test,k1,press_9,middle,press_9.tilt,within,0.4936196673633481,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681382300188,True
+test-k1-ep173,173,test,k1,press_9,middle,press_9.duration,outside,0.0,430.7261618526468,279.9720052042204,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_10,middle,press_10.travel,outside,0.01237724749140712,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05984933062546166,False
+test-k1-ep173,173,test,k1,press_10,middle,press_10.reset,within,0.01237724749140712,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999427024138,True
+test-k1-ep173,173,test,k1,press_10,middle,press_10.drift,within,0.0005211754687532659,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999991,True
+test-k1-ep173,173,test,k1,press_10,middle,press_10.tilt,within,0.4936196673633481,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681382300188,True
+test-k1-ep173,173,test,k1,press_10,middle,press_10.duration,outside,0.0,439.5104861163835,285.6818159756493,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_11,middle,press_11.travel,outside,0.01237724749140712,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05984933062546166,False
+test-k1-ep173,173,test,k1,press_11,middle,press_11.reset,within,0.01237724749140712,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999427024138,True
+test-k1-ep173,173,test,k1,press_11,middle,press_11.drift,within,0.0005211754687532659,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999991,True
+test-k1-ep173,173,test,k1,press_11,middle,press_11.tilt,within,0.4936196673633481,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681382300188,True
+test-k1-ep173,173,test,k1,press_11,middle,press_11.duration,outside,0.0,560.2161335836438,364.14048682936846,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep173,173,test,k1,press_12,confirm,press_12.travel,outside,0.01357904899562409,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995007488392201,False
+test-k1-ep173,173,test,k1,press_12,confirm,press_12.reset,within,0.01357904899562409,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999169924803,True
+test-k1-ep173,173,test,k1,press_12,confirm,press_12.drift,within,0.0001622774467603737,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep173,173,test,k1,press_12,confirm,press_12.tilt,within,0.4935844346349926,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682044052979,True
+test-k1-ep173,173,test,k1,press_12,confirm,press_12.duration,outside,0.0,299.17791204979187,194.46564283236472,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep171,171,test,k1,press_1,middle,press_1.travel,outside,0.0023493813556192894,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05901660534563734,False
+test-k1-ep171,171,test,k1,press_1,middle,press_1.reset,within,0.0023493813556192894,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999256204,True
+test-k1-ep171,171,test,k1,press_1,middle,press_1.drift,within,0.0004841166676123727,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999999999993,True
+test-k1-ep171,171,test,k1,press_1,middle,press_1.tilt,within,0.4936912174628479,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680037986614,True
+test-k1-ep171,171,test,k1,press_1,middle,press_1.duration,outside,0.0,256.68117358338617,166.842762829201,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_2,confirm,press_2.travel,outside,0.0020138254210634136,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.058988982201690646,False
+test-k1-ep171,171,test,k1,press_2,confirm,press_2.reset,within,0.0020138254210634136,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999598461,True
+test-k1-ep171,171,test,k1,press_2,confirm,press_2.drift,within,0.0003074225143559828,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_2,confirm,press_2.tilt,within,0.5825284135347288,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9995503928773116,True
+test-k1-ep171,171,test,k1,press_2,confirm,press_2.duration,outside,0.0,263.4731290563195,171.2575338866077,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_3,left,press_3.travel,outside,0.013612259606996841,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995286174666819,False
+test-k1-ep171,171,test,k1,press_3,left,press_3.reset,within,0.013612259606996841,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161774423,True
+test-k1-ep171,171,test,k1,press_3,left,press_3.drift,within,0.00018170339720690028,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_3,left,press_3.tilt,within,0.49359876462673835,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681774919407,True
+test-k1-ep171,171,test,k1,press_3,left,press_3.duration,outside,0.0,282.0833712182349,183.3541912918527,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_4,left,press_4.travel,outside,0.013612259606996841,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995286174666819,False
+test-k1-ep171,171,test,k1,press_4,left,press_4.reset,within,0.013612259606996841,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161774423,True
+test-k1-ep171,171,test,k1,press_4,left,press_4.drift,within,0.00018170339720690028,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_4,left,press_4.tilt,within,0.49359876462673835,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681774919407,True
+test-k1-ep171,171,test,k1,press_4,left,press_4.duration,outside,0.0,277.4144931648342,180.31942055714222,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_5,left,press_5.travel,outside,0.013612259606996841,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995286174666819,False
+test-k1-ep171,171,test,k1,press_5,left,press_5.reset,within,0.013612259606996841,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161774423,True
+test-k1-ep171,171,test,k1,press_5,left,press_5.drift,within,0.00018170339720690028,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_5,left,press_5.tilt,within,0.49359876462673835,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681774919407,True
+test-k1-ep171,171,test,k1,press_5,left,press_5.duration,outside,0.0,304.25710281597844,197.767116830386,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_6,left,press_6.travel,outside,0.013612259606996841,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995286174666819,False
+test-k1-ep171,171,test,k1,press_6,left,press_6.reset,within,0.013612259606996841,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161774423,True
+test-k1-ep171,171,test,k1,press_6,left,press_6.drift,within,0.00018170339720690028,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_6,left,press_6.tilt,within,0.49359876462673835,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681774919407,True
+test-k1-ep171,171,test,k1,press_6,left,press_6.duration,outside,0.0,310.95410031986717,202.12016520791366,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_7,left,press_7.travel,outside,0.013612259606996841,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995286174666819,False
+test-k1-ep171,171,test,k1,press_7,left,press_7.reset,within,0.013612259606996841,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161774423,True
+test-k1-ep171,171,test,k1,press_7,left,press_7.drift,within,0.00018170339720690028,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_7,left,press_7.tilt,within,0.49359876462673835,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681774919407,True
+test-k1-ep171,171,test,k1,press_7,left,press_7.duration,outside,0.0,357.021015812569,232.06366027816983,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_8,left,press_8.travel,outside,0.013612259606996841,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995286174666819,False
+test-k1-ep171,171,test,k1,press_8,left,press_8.reset,within,0.013612259606996841,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161774423,True
+test-k1-ep171,171,test,k1,press_8,left,press_8.drift,within,0.00018170339720690028,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_8,left,press_8.tilt,within,0.49359876462673835,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681774919407,True
+test-k1-ep171,171,test,k1,press_8,left,press_8.duration,outside,0.0,354.1986576654021,230.22912748251136,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_9,left,press_9.travel,outside,0.013612259606996841,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995286174666819,False
+test-k1-ep171,171,test,k1,press_9,left,press_9.reset,within,0.013612259606996841,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161774423,True
+test-k1-ep171,171,test,k1,press_9,left,press_9.drift,within,0.00018170339720690028,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_9,left,press_9.tilt,within,0.49359876462673835,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681774919407,True
+test-k1-ep171,171,test,k1,press_9,left,press_9.duration,outside,0.0,335.3993326741962,218.00956623822753,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_10,left,press_10.travel,outside,0.013612259606996841,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995286174666819,False
+test-k1-ep171,171,test,k1,press_10,left,press_10.reset,within,0.013612259606996841,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161774423,True
+test-k1-ep171,171,test,k1,press_10,left,press_10.drift,within,0.00018170339720690028,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_10,left,press_10.tilt,within,0.49359876462673835,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681774919407,True
+test-k1-ep171,171,test,k1,press_10,left,press_10.duration,outside,0.0,273.82963961078417,177.9892657470097,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_11,left,press_11.travel,outside,0.013612259606996841,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995286174666819,False
+test-k1-ep171,171,test,k1,press_11,left,press_11.reset,within,0.013612259606996841,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161774423,True
+test-k1-ep171,171,test,k1,press_11,left,press_11.drift,within,0.00018170339720690028,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_11,left,press_11.tilt,within,0.49359876462673835,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681774919407,True
+test-k1-ep171,171,test,k1,press_11,left,press_11.duration,outside,0.0,320.18729470105615,208.1217415556865,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep171,171,test,k1,press_12,confirm,press_12.travel,outside,0.0020138254210634136,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.058988982201690646,False
+test-k1-ep171,171,test,k1,press_12,confirm,press_12.reset,within,0.0020138254210634136,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999598461,True
+test-k1-ep171,171,test,k1,press_12,confirm,press_12.drift,within,0.0003074225143559828,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep171,171,test,k1,press_12,confirm,press_12.tilt,within,0.5825284135347288,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9995503928773116,True
+test-k1-ep171,171,test,k1,press_12,confirm,press_12.duration,outside,0.0,273.12552336791975,177.53159018914783,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep196,196,test,k1,press_1,left,press_1.travel,outside,0.013614935016648042,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059953086259987805,False
+test-k1-ep196,196,test,k1,press_1,left,press_1.reset,within,0.013614935016648042,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161115235,True
+test-k1-ep196,196,test,k1,press_1,left,press_1.drift,within,0.00015787497237635471,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep196,196,test,k1,press_1,left,press_1.tilt,within,0.49359710591561856,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768180607309,True
+test-k1-ep196,196,test,k1,press_1,left,press_1.duration,outside,0.0,273.77997453048124,177.9569834448128,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep196,196,test,k1,press_2,left,press_2.travel,outside,0.013614935016648042,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059953086259987805,False
+test-k1-ep196,196,test,k1,press_2,left,press_2.reset,within,0.013614935016648042,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161115235,True
+test-k1-ep196,196,test,k1,press_2,left,press_2.drift,within,0.00015787497237635471,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep196,196,test,k1,press_2,left,press_2.tilt,within,0.49359710591561856,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768180607309,True
+test-k1-ep196,196,test,k1,press_2,left,press_2.duration,outside,0.0,304.39325999408123,197.8556189961528,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep196,196,test,k1,press_3,left,press_3.travel,outside,0.013614935016648042,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059953086259987805,False
+test-k1-ep196,196,test,k1,press_3,left,press_3.reset,within,0.013614935016648042,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161115235,True
+test-k1-ep196,196,test,k1,press_3,left,press_3.drift,within,0.00015787497237635471,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep196,196,test,k1,press_3,left,press_3.tilt,within,0.49359710591561856,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768180607309,True
+test-k1-ep196,196,test,k1,press_3,left,press_3.duration,outside,0.0,251.81193013602103,163.67775458841368,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep196,196,test,k1,press_4,confirm,press_4.travel,outside,0.002182206652032645,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059002841490036276,False
+test-k1-ep196,196,test,k1,press_4,confirm,press_4.reset,within,0.002182206652032645,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999446365,True
+test-k1-ep196,196,test,k1,press_4,confirm,press_4.drift,within,0.00022050328103322166,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep196,196,test,k1,press_4,confirm,press_4.tilt,within,0.4936468875539866,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680870944562,True
+test-k1-ep196,196,test,k1,press_4,confirm,press_4.duration,outside,0.0,451.1847152637273,293.2700649214228,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep196,196,test,k1,press_5,middle,press_5.travel,outside,0.002603431790800806,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05903752926395811,False
+test-k1-ep196,196,test,k1,press_5,middle,press_5.reset,within,0.002603431790800806,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999998878435,True
+test-k1-ep196,196,test,k1,press_5,middle,press_5.drift,within,0.00011920928955078125,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep196,196,test,k1,press_5,middle,press_5.tilt,within,0.49368515421377124,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768015192816,True
+test-k1-ep196,196,test,k1,press_5,middle,press_5.duration,outside,0.0,279.28897170267726,181.5378316067402,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep196,196,test,k1,press_6,middle,press_6.travel,outside,0.002603431790800806,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05903752926395811,False
+test-k1-ep196,196,test,k1,press_6,middle,press_6.reset,within,0.002603431790800806,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999998878435,True
+test-k1-ep196,196,test,k1,press_6,middle,press_6.drift,within,0.00011920928955078125,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep196,196,test,k1,press_6,middle,press_6.tilt,within,0.49368515421377124,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768015192816,True
+test-k1-ep196,196,test,k1,press_6,middle,press_6.duration,outside,0.0,255.03096562167494,165.77012765408872,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep196,196,test,k1,press_7,middle,press_7.travel,outside,0.002603431790800806,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05903752926395811,False
+test-k1-ep196,196,test,k1,press_7,middle,press_7.reset,within,0.002603431790800806,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999998878435,True
+test-k1-ep196,196,test,k1,press_7,middle,press_7.drift,within,0.00011920928955078125,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep196,196,test,k1,press_7,middle,press_7.tilt,within,0.49368515421377124,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768015192816,True
+test-k1-ep196,196,test,k1,press_7,middle,press_7.duration,outside,0.0,260.17646845545715,169.11470449604715,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep196,196,test,k1,press_8,middle,press_8.travel,outside,0.002603431790800806,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05903752926395811,False
+test-k1-ep196,196,test,k1,press_8,middle,press_8.reset,within,0.002603431790800806,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999998878435,True
+test-k1-ep196,196,test,k1,press_8,middle,press_8.drift,within,0.00011920928955078125,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep196,196,test,k1,press_8,middle,press_8.tilt,within,0.49368515421377124,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768015192816,True
+test-k1-ep196,196,test,k1,press_8,middle,press_8.duration,outside,0.0,231.26551872962483,150.32258717425614,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep157,157,test,k1,press_1,left,press_1.travel,outside,0.013608303616916272,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059952529772269544,False
+test-k1-ep157,157,test,k1,press_1,left,press_1.reset,within,0.013608303616916272,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162748417,True
+test-k1-ep157,157,test,k1,press_1,left,press_1.drift,within,0.00015726947358110318,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_1,left,press_1.tilt,within,0.49359735880817474,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681801323316,True
+test-k1-ep157,157,test,k1,press_1,left,press_1.duration,outside,0.0,278.1370598567392,180.7890889068805,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep157,157,test,k1,press_2,left,press_2.travel,outside,0.013608303616916272,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059952529772269544,False
+test-k1-ep157,157,test,k1,press_2,left,press_2.reset,within,0.013608303616916272,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162748417,True
+test-k1-ep157,157,test,k1,press_2,left,press_2.drift,within,0.00015726947358110318,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_2,left,press_2.tilt,within,0.49359735880817474,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681801323316,True
+test-k1-ep157,157,test,k1,press_2,left,press_2.duration,outside,0.0,239.09098372239345,155.40913941955574,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep157,157,test,k1,press_3,left,press_3.travel,outside,0.013608303616916272,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059952529772269544,False
+test-k1-ep157,157,test,k1,press_3,left,press_3.reset,within,0.013608303616916272,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162748417,True
+test-k1-ep157,157,test,k1,press_3,left,press_3.drift,within,0.00015726947358110318,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_3,left,press_3.tilt,within,0.49359735880817474,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681801323316,True
+test-k1-ep157,157,test,k1,press_3,left,press_3.duration,outside,0.0,241.2185721853291,156.7920719204639,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_4,left,press_4.travel,outside,0.013608303616916272,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059952529772269544,False
+test-k1-ep157,157,test,k1,press_4,left,press_4.reset,within,0.013608303616916272,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162748417,True
+test-k1-ep157,157,test,k1,press_4,left,press_4.drift,within,0.00015726947358110318,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_4,left,press_4.tilt,within,0.49359735880817474,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681801323316,True
+test-k1-ep157,157,test,k1,press_4,left,press_4.duration,outside,0.0,242.8711010953151,157.86621571195482,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_5,left,press_5.travel,outside,0.013608303616916272,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059952529772269544,False
+test-k1-ep157,157,test,k1,press_5,left,press_5.reset,within,0.013608303616916272,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162748417,True
+test-k1-ep157,157,test,k1,press_5,left,press_5.drift,within,0.00015726947358110318,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_5,left,press_5.tilt,within,0.49359735880817474,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681801323316,True
+test-k1-ep157,157,test,k1,press_5,left,press_5.duration,outside,0.0,208.97238602752947,135.83205091789415,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_6,left,press_6.travel,outside,0.013608303616916272,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059952529772269544,False
+test-k1-ep157,157,test,k1,press_6,left,press_6.reset,within,0.013608303616916272,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162748417,True
+test-k1-ep157,157,test,k1,press_6,left,press_6.drift,within,0.00015726947358110318,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_6,left,press_6.tilt,within,0.49359735880817474,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681801323316,True
+test-k1-ep157,157,test,k1,press_6,left,press_6.duration,outside,0.0,454.6499316760958,295.52245558946225,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_7,left,press_7.travel,outside,0.013608303616916272,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059952529772269544,False
+test-k1-ep157,157,test,k1,press_7,left,press_7.reset,within,0.013608303616916272,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162748417,True
+test-k1-ep157,157,test,k1,press_7,left,press_7.drift,within,0.00015726947358110318,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_7,left,press_7.tilt,within,0.49359735880817474,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681801323316,True
+test-k1-ep157,157,test,k1,press_7,left,press_7.duration,outside,0.0,287.40845804330394,186.81549772814756,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_8,left,press_8.travel,outside,0.013608303616916272,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059952529772269544,False
+test-k1-ep157,157,test,k1,press_8,left,press_8.reset,within,0.013608303616916272,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162748417,True
+test-k1-ep157,157,test,k1,press_8,left,press_8.drift,within,0.00015726947358110318,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_8,left,press_8.tilt,within,0.49359735880817474,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681801323316,True
+test-k1-ep157,157,test,k1,press_8,left,press_8.duration,outside,0.0,319.2868338224154,207.53644198457002,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_9,left,press_9.travel,outside,0.013608303616916272,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059952529772269544,False
+test-k1-ep157,157,test,k1,press_9,left,press_9.reset,within,0.013608303616916272,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999162748417,True
+test-k1-ep157,157,test,k1,press_9,left,press_9.drift,within,0.00015726947358110318,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_9,left,press_9.tilt,within,0.49359735880817474,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681801323316,True
+test-k1-ep157,157,test,k1,press_9,left,press_9.duration,outside,0.0,269.54893622293713,175.20680854490914,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_10,confirm,press_10.travel,outside,0.013782375105211216,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05996713940178141,False
+test-k1-ep157,157,test,k1,press_10,confirm,press_10.reset,within,0.013782375105211216,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999119080394,True
+test-k1-ep157,157,test,k1,press_10,confirm,press_10.drift,within,0.00012242907413754955,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_10,confirm,press_10.tilt,within,0.4935724110987972,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682269850614,True
+test-k1-ep157,157,test,k1,press_10,confirm,press_10.duration,outside,0.0,253.7115965599488,164.91253776396672,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep157,157,test,k1,press_11,middle,press_11.travel,outside,0.0021202958507188143,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05899774521946646,False
+test-k1-ep157,157,test,k1,press_11,middle,press_11.reset,within,0.0021202958507188143,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999950657,True
+test-k1-ep157,157,test,k1,press_11,middle,press_11.drift,within,0.00021490962097157144,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_11,middle,press_11.tilt,within,0.4940089090009307,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997674062004802,True
+test-k1-ep157,157,test,k1,press_11,middle,press_11.duration,outside,0.0,204.7453976403972,133.08450846625817,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_12,middle,press_12.travel,outside,0.0021202958507188143,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05899774521946646,False
+test-k1-ep157,157,test,k1,press_12,middle,press_12.reset,within,0.0021202958507188143,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999950657,True
+test-k1-ep157,157,test,k1,press_12,middle,press_12.drift,within,0.00021490962097157144,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_12,middle,press_12.tilt,within,0.4940089090009307,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997674062004802,True
+test-k1-ep157,157,test,k1,press_12,middle,press_12.duration,outside,0.0,243.08150944389882,158.00298113853424,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep157,157,test,k1,press_13,middle,press_13.travel,outside,0.0021202958507188143,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05899774521946646,False
+test-k1-ep157,157,test,k1,press_13,middle,press_13.reset,within,0.0021202958507188143,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999950657,True
+test-k1-ep157,157,test,k1,press_13,middle,press_13.drift,within,0.00021490962097157144,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_13,middle,press_13.tilt,within,0.4940089090009307,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997674062004802,True
+test-k1-ep157,157,test,k1,press_13,middle,press_13.duration,outside,0.0,391.14083929446036,254.24154554139923,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_14,middle,press_14.travel,outside,0.0021202958507188143,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05899774521946646,False
+test-k1-ep157,157,test,k1,press_14,middle,press_14.reset,within,0.0021202958507188143,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999950657,True
+test-k1-ep157,157,test,k1,press_14,middle,press_14.drift,within,0.00021490962097157144,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_14,middle,press_14.tilt,within,0.4940089090009307,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997674062004802,True
+test-k1-ep157,157,test,k1,press_14,middle,press_14.duration,outside,0.0,313.4843691364021,203.76483993866137,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_15,middle,press_15.travel,outside,0.0021202958507188143,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05899774521946646,False
+test-k1-ep157,157,test,k1,press_15,middle,press_15.reset,within,0.0021202958507188143,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999950657,True
+test-k1-ep157,157,test,k1,press_15,middle,press_15.drift,within,0.00021490962097157144,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_15,middle,press_15.tilt,within,0.4940089090009307,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997674062004802,True
+test-k1-ep157,157,test,k1,press_15,middle,press_15.duration,outside,0.0,253.78096309686194,164.95762601296028,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep157,157,test,k1,press_16,middle,press_16.travel,outside,0.0021202958507188143,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05899774521946646,False
+test-k1-ep157,157,test,k1,press_16,middle,press_16.reset,within,0.0021202958507188143,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999950657,True
+test-k1-ep157,157,test,k1,press_16,middle,press_16.drift,within,0.00021490962097157144,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_16,middle,press_16.tilt,within,0.4940089090009307,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997674062004802,True
+test-k1-ep157,157,test,k1,press_16,middle,press_16.duration,outside,0.0,224.55202354668322,145.9588153053441,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep157,157,test,k1,press_17,middle,press_17.travel,outside,0.0021202958507188143,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05899774521946646,False
+test-k1-ep157,157,test,k1,press_17,middle,press_17.reset,within,0.0021202958507188143,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.999999999950657,True
+test-k1-ep157,157,test,k1,press_17,middle,press_17.drift,within,0.00021490962097157144,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_17,middle,press_17.tilt,within,0.4940089090009307,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997674062004802,True
+test-k1-ep157,157,test,k1,press_17,middle,press_17.duration,outside,0.0,272.6609193305383,177.2295975648499,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep157,157,test,k1,press_18,confirm,press_18.travel,outside,0.013782375105211216,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05996713940178141,False
+test-k1-ep157,157,test,k1,press_18,confirm,press_18.reset,within,0.013782375105211216,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999119080394,True
+test-k1-ep157,157,test,k1,press_18,confirm,press_18.drift,within,0.00012242907413754955,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep157,157,test,k1,press_18,confirm,press_18.tilt,within,0.4935724110987972,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682269850614,True
+test-k1-ep157,157,test,k1,press_18,confirm,press_18.duration,outside,0.0,247.81664471054228,161.08081906185248,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep192,192,test,k1,press_1,middle,press_1.travel,outside,0.0026168729817310525,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05903863654615273,False
+test-k1-ep192,192,test,k1,press_1,middle,press_1.reset,within,0.0026168729817310525,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999998855091,True
+test-k1-ep192,192,test,k1,press_1,middle,press_1.drift,within,6.669856335890993e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep192,192,test,k1,press_1,middle,press_1.tilt,within,0.4936722289894018,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680394807041,True
+test-k1-ep192,192,test,k1,press_1,middle,press_1.duration,outside,0.0,252.833316634036,164.3416558121234,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep192,192,test,k1,press_2,middle,press_2.travel,within,2.8530362531252056,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,1.0,True
+test-k1-ep192,192,test,k1,press_2,middle,press_2.reset,within,0.002505699519517085,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999037599,True
+test-k1-ep192,192,test,k1,press_2,middle,press_2.drift,outside,7.5352053937419425,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.02450912743858756,False
+test-k1-ep192,192,test,k1,press_2,middle,press_2.tilt,within,0.5431233727228516,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9996602132711873,True
+test-k1-ep192,192,test,k1,press_2,middle,press_2.duration,within,83.33333333333333,191.5324602561526,124.49609916649919,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.636731156556721,True
+test-k1-ep192,192,test,k1,press_3,middle,press_3.travel,outside,0.01274694404808355,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059880299748174895,False
+test-k1-ep192,192,test,k1,press_3,middle,press_3.reset,within,0.01274694404808355,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999355438528,True
+test-k1-ep192,192,test,k1,press_3,middle,press_3.drift,outside,7.535173539226131,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.02450953172707529,False
+test-k1-ep192,192,test,k1,press_3,middle,press_3.tilt,within,0.4931127194384533,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997690890332509,True
+test-k1-ep192,192,test,k1,press_3,middle,press_3.duration,outside,0.0,216.13534437175778,140.48797384164257,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep192,192,test,k1,press_4,middle,press_4.travel,outside,0.01274694404808355,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059880299748174895,False
+test-k1-ep192,192,test,k1,press_4,middle,press_4.reset,within,0.01274694404808355,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999355438528,True
+test-k1-ep192,192,test,k1,press_4,middle,press_4.drift,outside,7.535173539226131,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.02450953172707529,False
+test-k1-ep192,192,test,k1,press_4,middle,press_4.tilt,within,0.4931127194384533,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997690890332509,True
+test-k1-ep192,192,test,k1,press_4,middle,press_4.duration,outside,0.0,243.63088180168023,158.36007317109215,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep192,192,test,k1,press_5,middle,press_5.travel,outside,0.01274694404808355,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059880299748174895,False
+test-k1-ep192,192,test,k1,press_5,middle,press_5.reset,within,0.01274694404808355,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999355438528,True
+test-k1-ep192,192,test,k1,press_5,middle,press_5.drift,outside,7.535173539226131,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.02450953172707529,False
+test-k1-ep192,192,test,k1,press_5,middle,press_5.tilt,within,0.4931127194384533,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997690890332509,True
+test-k1-ep192,192,test,k1,press_5,middle,press_5.duration,outside,0.0,209.28661846819332,136.03630200432568,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep192,192,test,k1,press_6,middle,press_6.travel,outside,0.01274694404808355,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059880299748174895,False
+test-k1-ep192,192,test,k1,press_6,middle,press_6.reset,within,0.01274694404808355,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999355438528,True
+test-k1-ep192,192,test,k1,press_6,middle,press_6.drift,outside,7.535173539226131,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.02450953172707529,False
+test-k1-ep192,192,test,k1,press_6,middle,press_6.tilt,within,0.4931127194384533,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997690890332509,True
+test-k1-ep192,192,test,k1,press_6,middle,press_6.duration,outside,0.0,213.05961584149222,138.48875029696995,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep192,192,test,k1,press_7,confirm,press_7.travel,outside,0.013836350897239112,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05997167040021369,False
+test-k1-ep192,192,test,k1,press_7,confirm,press_7.reset,within,0.013836350897239112,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999105199366,True
+test-k1-ep192,192,test,k1,press_7,confirm,press_7.drift,within,0.000129704850603295,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep192,192,test,k1,press_7,confirm,press_7.tilt,within,0.4935919346305799,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681903197437,True
+test-k1-ep192,192,test,k1,press_7,confirm,press_7.duration,outside,0.0,242.066190962665,157.34302412573226,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep192,192,test,k1,press_8,left,press_8.travel,outside,0.002493169567697243,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05902844683054086,False
+test-k1-ep192,192,test,k1,press_8,left,press_8.reset,within,0.002493169567697243,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999056706,True
+test-k1-ep192,192,test,k1,press_8,left,press_8.drift,within,9.856631689988274e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep192,192,test,k1,press_8,left,press_8.tilt,within,0.4980718312647898,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997596613778635,True
+test-k1-ep192,192,test,k1,press_8,left,press_8.duration,outside,0.0,297.3455245278008,193.27459094307054,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep192,192,test,k1,press_9,left,press_9.travel,outside,0.002493169567697243,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05902844683054086,False
+test-k1-ep192,192,test,k1,press_9,left,press_9.reset,within,0.002493169567697243,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999056706,True
+test-k1-ep192,192,test,k1,press_9,left,press_9.drift,within,9.856631689988274e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep192,192,test,k1,press_9,left,press_9.tilt,within,0.4980718312647898,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997596613778635,True
+test-k1-ep192,192,test,k1,press_9,left,press_9.duration,outside,0.0,287.2482101340798,186.71133658715186,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep192,192,test,k1,press_10,left,press_10.travel,outside,0.002493169567697243,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05902844683054086,False
+test-k1-ep192,192,test,k1,press_10,left,press_10.reset,within,0.002493169567697243,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999056706,True
+test-k1-ep192,192,test,k1,press_10,left,press_10.drift,within,9.856631689988274e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep192,192,test,k1,press_10,left,press_10.tilt,within,0.4980718312647898,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997596613778635,True
+test-k1-ep192,192,test,k1,press_10,left,press_10.duration,outside,0.0,267.4976524868896,173.87347411647823,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep192,192,test,k1,press_11,left,press_11.travel,outside,0.002493169567697243,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05902844683054086,False
+test-k1-ep192,192,test,k1,press_11,left,press_11.reset,within,0.002493169567697243,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999056706,True
+test-k1-ep192,192,test,k1,press_11,left,press_11.drift,within,9.856631689988274e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep192,192,test,k1,press_11,left,press_11.tilt,within,0.4980718312647898,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997596613778635,True
+test-k1-ep192,192,test,k1,press_11,left,press_11.duration,outside,0.0,308.0134276153274,200.2087279499628,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep192,192,test,k1,press_12,left,press_12.travel,outside,0.7117799919564798,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.17529713480896217,False
+test-k1-ep192,192,test,k1,press_12,left,press_12.reset,within,0.013628099432939224,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999157866024,True
+test-k1-ep192,192,test,k1,press_12,left,press_12.drift,within,0.01072274682078976,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999998367928,True
+test-k1-ep192,192,test,k1,press_12,left,press_12.tilt,within,0.4980718312647898,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997596613778635,True
+test-k1-ep192,192,test,k1,press_12,left,press_12.duration,outside,120.83333333333333,386.8322719970896,251.44097679810827,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.4439524954499298,False
+test-k1-ep192,192,test,k1,press_13,confirm,press_13.travel,outside,0.013836350897239112,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05997167040021369,False
+test-k1-ep192,192,test,k1,press_13,confirm,press_13.reset,within,0.013836350897239112,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999105199366,True
+test-k1-ep192,192,test,k1,press_13,confirm,press_13.drift,within,0.000129704850603295,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep192,192,test,k1,press_13,confirm,press_13.tilt,within,0.4935919346305799,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681903197437,True
+test-k1-ep192,192,test,k1,press_13,confirm,press_13.duration,outside,0.0,245.9671860368644,159.87867092396186,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep191,191,test,k1,press_1,middle,press_1.travel,outside,0.002513084470515469,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05903008712092461,False
+test-k1-ep191,191,test,k1,press_1,middle,press_1.reset,within,0.002513084470515469,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999026203,True
+test-k1-ep191,191,test,k1,press_1,middle,press_1.drift,within,0.0001885071432165023,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep191,191,test,k1,press_1,middle,press_1.tilt,within,0.49366051555835994,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680614898553,True
+test-k1-ep191,191,test,k1,press_1,middle,press_1.duration,outside,0.0,490.93311716068416,319.10652615444474,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep191,191,test,k1,press_2,confirm,press_2.travel,outside,0.0137488487428298,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059964325238131604,False
+test-k1-ep191,191,test,k1,press_2,confirm,press_2.reset,within,0.0137488487428298,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999127620703,True
+test-k1-ep191,191,test,k1,press_2,confirm,press_2.drift,within,0.0001228781230931777,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep191,191,test,k1,press_2,confirm,press_2.tilt,within,0.4935713279697987,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682290190573,True
+test-k1-ep191,191,test,k1,press_2,confirm,press_2.duration,outside,0.0,290.90902606922384,189.0908669449955,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep191,191,test,k1,press_3,left,press_3.travel,outside,0.013613072440625047,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995292995741491,False
+test-k1-ep191,191,test,k1,press_3,left,press_3.reset,within,0.013613072440625047,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161574192,True
+test-k1-ep191,191,test,k1,press_3,left,press_3.drift,within,0.00015668377909670094,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep191,191,test,k1,press_3,left,press_3.tilt,within,0.493597285529969,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681802699614,True
+test-k1-ep191,191,test,k1,press_3,left,press_3.duration,outside,0.0,332.46062706505006,216.09940759228255,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep191,191,test,k1,press_4,left,press_4.travel,outside,0.013613072440625047,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995292995741491,False
+test-k1-ep191,191,test,k1,press_4,left,press_4.reset,within,0.013613072440625047,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161574192,True
+test-k1-ep191,191,test,k1,press_4,left,press_4.drift,within,0.00015668377909670094,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep191,191,test,k1,press_4,left,press_4.tilt,within,0.493597285529969,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681802699614,True
+test-k1-ep191,191,test,k1,press_4,left,press_4.duration,outside,0.0,320.4511132172153,208.29322359118996,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep191,191,test,k1,press_5,left,press_5.travel,outside,0.013613072440625047,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995292995741491,False
+test-k1-ep191,191,test,k1,press_5,left,press_5.reset,within,0.013613072440625047,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161574192,True
+test-k1-ep191,191,test,k1,press_5,left,press_5.drift,within,0.00015668377909670094,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep191,191,test,k1,press_5,left,press_5.tilt,within,0.493597285529969,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681802699614,True
+test-k1-ep191,191,test,k1,press_5,left,press_5.duration,outside,0.0,287.02549464785534,186.56657152110597,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep191,191,test,k1,press_6,left,press_6.travel,outside,0.013613072440625047,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995292995741491,False
+test-k1-ep191,191,test,k1,press_6,left,press_6.reset,within,0.013613072440625047,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161574192,True
+test-k1-ep191,191,test,k1,press_6,left,press_6.drift,within,0.00015668377909670094,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep191,191,test,k1,press_6,left,press_6.tilt,within,0.493597285529969,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681802699614,True
+test-k1-ep191,191,test,k1,press_6,left,press_6.duration,outside,0.0,287.9802843649183,187.1871848371969,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep191,191,test,k1,press_7,left,press_7.travel,outside,0.013613072440625047,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995292995741491,False
+test-k1-ep191,191,test,k1,press_7,left,press_7.reset,within,0.013613072440625047,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999161574192,True
+test-k1-ep191,191,test,k1,press_7,left,press_7.drift,within,0.00015668377909670094,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep191,191,test,k1,press_7,left,press_7.tilt,within,0.493597285529969,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681802699614,True
+test-k1-ep191,191,test,k1,press_7,left,press_7.duration,outside,0.0,321.6945086196631,209.10143060278102,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep191,191,test,k1,press_8,confirm,press_8.travel,outside,0.0137488487428298,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059964325238131604,False
+test-k1-ep191,191,test,k1,press_8,confirm,press_8.reset,within,0.0137488487428298,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999127620703,True
+test-k1-ep191,191,test,k1,press_8,confirm,press_8.drift,within,0.0001228781230931777,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep191,191,test,k1,press_8,confirm,press_8.tilt,within,0.4935713279697987,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682290190573,True
+test-k1-ep191,191,test,k1,press_8,confirm,press_8.duration,outside,0.0,268.7291855957559,174.67397063724133,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_1,left,press_1.travel,outside,0.013637905650445726,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995501393656835,False
+test-k1-ep164,164,test,k1,press_1,left,press_1.reset,within,0.013637905650445726,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999155439547,True
+test-k1-ep164,164,test,k1,press_1,left,press_1.drift,within,0.000165725705409278,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_1,left,press_1.tilt,within,0.4936348447598902,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681097189647,True
+test-k1-ep164,164,test,k1,press_1,left,press_1.duration,outside,0.0,230.20026790262972,149.63017413670931,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_2,left,press_2.travel,outside,0.013637905650445726,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995501393656835,False
+test-k1-ep164,164,test,k1,press_2,left,press_2.reset,within,0.013637905650445726,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999155439547,True
+test-k1-ep164,164,test,k1,press_2,left,press_2.drift,within,0.000165725705409278,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_2,left,press_2.tilt,within,0.4936348447598902,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681097189647,True
+test-k1-ep164,164,test,k1,press_2,left,press_2.duration,outside,0.0,269.21917602746345,174.99246441785124,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_3,left,press_3.travel,outside,0.013637905650445726,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995501393656835,False
+test-k1-ep164,164,test,k1,press_3,left,press_3.reset,within,0.013637905650445726,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999155439547,True
+test-k1-ep164,164,test,k1,press_3,left,press_3.drift,within,0.000165725705409278,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_3,left,press_3.tilt,within,0.4936348447598902,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681097189647,True
+test-k1-ep164,164,test,k1,press_3,left,press_3.duration,outside,0.0,272.0555054786265,176.83607856110723,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_4,left,press_4.travel,outside,0.013637905650445726,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995501393656835,False
+test-k1-ep164,164,test,k1,press_4,left,press_4.reset,within,0.013637905650445726,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999155439547,True
+test-k1-ep164,164,test,k1,press_4,left,press_4.drift,within,0.000165725705409278,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_4,left,press_4.tilt,within,0.4936348447598902,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681097189647,True
+test-k1-ep164,164,test,k1,press_4,left,press_4.duration,outside,0.0,313.0058022070709,203.45377143459606,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_5,left,press_5.travel,outside,0.013637905650445726,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995501393656835,False
+test-k1-ep164,164,test,k1,press_5,left,press_5.reset,within,0.013637905650445726,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999155439547,True
+test-k1-ep164,164,test,k1,press_5,left,press_5.drift,within,0.000165725705409278,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_5,left,press_5.tilt,within,0.4936348447598902,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681097189647,True
+test-k1-ep164,164,test,k1,press_5,left,press_5.duration,outside,0.0,290.84778213712923,189.051058389134,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_6,left,press_6.travel,outside,0.013637905650445726,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995501393656835,False
+test-k1-ep164,164,test,k1,press_6,left,press_6.reset,within,0.013637905650445726,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999155439547,True
+test-k1-ep164,164,test,k1,press_6,left,press_6.drift,within,0.000165725705409278,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_6,left,press_6.tilt,within,0.4936348447598902,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681097189647,True
+test-k1-ep164,164,test,k1,press_6,left,press_6.duration,outside,0.0,264.8639092890278,172.16154103786806,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_7,left,press_7.travel,outside,0.013637905650445726,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995501393656835,False
+test-k1-ep164,164,test,k1,press_7,left,press_7.reset,within,0.013637905650445726,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999155439547,True
+test-k1-ep164,164,test,k1,press_7,left,press_7.drift,within,0.000165725705409278,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_7,left,press_7.tilt,within,0.4936348447598902,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681097189647,True
+test-k1-ep164,164,test,k1,press_7,left,press_7.duration,outside,0.0,301.42358350504236,195.92532927827753,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_8,left,press_8.travel,outside,0.013637905650445726,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995501393656835,False
+test-k1-ep164,164,test,k1,press_8,left,press_8.reset,within,0.013637905650445726,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999155439547,True
+test-k1-ep164,164,test,k1,press_8,left,press_8.drift,within,0.000165725705409278,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_8,left,press_8.tilt,within,0.4936348447598902,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681097189647,True
+test-k1-ep164,164,test,k1,press_8,left,press_8.duration,outside,0.0,271.19442264947037,176.27637472215574,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_9,left,press_9.travel,outside,0.013637905650445726,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995501393656835,False
+test-k1-ep164,164,test,k1,press_9,left,press_9.reset,within,0.013637905650445726,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999155439547,True
+test-k1-ep164,164,test,k1,press_9,left,press_9.drift,within,0.000165725705409278,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_9,left,press_9.tilt,within,0.4936348447598902,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681097189647,True
+test-k1-ep164,164,test,k1,press_9,left,press_9.duration,outside,0.0,394.26955647577415,256.2752117092532,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_10,confirm,press_10.travel,outside,0.013582549686557902,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995036863645732,False
+test-k1-ep164,164,test,k1,press_10,confirm,press_10.reset,within,0.013582549686557902,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999169068494,True
+test-k1-ep164,164,test,k1,press_10,confirm,press_10.drift,within,0.00016154890075247518,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_10,confirm,press_10.tilt,within,0.4935863296025115,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997682008464673,True
+test-k1-ep164,164,test,k1,press_10,confirm,press_10.duration,outside,0.0,232.48401752477434,151.11461139110332,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_11,middle,press_11.travel,outside,0.0021496129738537376,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059000158431733535,False
+test-k1-ep164,164,test,k1,press_11,middle,press_11.reset,within,0.0021496129738537376,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999478708,True
+test-k1-ep164,164,test,k1,press_11,middle,press_11.drift,within,7.727171671648152e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_11,middle,press_11.tilt,within,0.49367871248161643,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680272977625,True
+test-k1-ep164,164,test,k1,press_11,middle,press_11.duration,outside,0.0,201.4677336146235,130.95402684950528,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_12,middle,press_12.travel,outside,0.0021496129738537376,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059000158431733535,False
+test-k1-ep164,164,test,k1,press_12,middle,press_12.reset,within,0.0021496129738537376,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999478708,True
+test-k1-ep164,164,test,k1,press_12,middle,press_12.drift,within,7.727171671648152e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_12,middle,press_12.tilt,within,0.49367871248161643,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680272977625,True
+test-k1-ep164,164,test,k1,press_12,middle,press_12.duration,outside,0.0,299.39939033036467,194.60960371473703,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_13,middle,press_13.travel,outside,0.0021496129738537376,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059000158431733535,False
+test-k1-ep164,164,test,k1,press_13,middle,press_13.reset,within,0.0021496129738537376,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999478708,True
+test-k1-ep164,164,test,k1,press_13,middle,press_13.drift,within,7.727171671648152e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_13,middle,press_13.tilt,within,0.49367871248161643,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680272977625,True
+test-k1-ep164,164,test,k1,press_13,middle,press_13.duration,outside,0.0,376.5116349336836,244.73256270689433,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_14,middle,press_14.travel,outside,0.0021496129738537376,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059000158431733535,False
+test-k1-ep164,164,test,k1,press_14,middle,press_14.reset,within,0.0021496129738537376,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999478708,True
+test-k1-ep164,164,test,k1,press_14,middle,press_14.drift,within,7.727171671648152e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_14,middle,press_14.tilt,within,0.49367871248161643,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680272977625,True
+test-k1-ep164,164,test,k1,press_14,middle,press_14.duration,outside,0.0,348.59192791579216,226.5847531452649,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_15,middle,press_15.travel,outside,0.0021496129738537376,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059000158431733535,False
+test-k1-ep164,164,test,k1,press_15,middle,press_15.reset,within,0.0021496129738537376,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999478708,True
+test-k1-ep164,164,test,k1,press_15,middle,press_15.drift,within,7.727171671648152e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_15,middle,press_15.tilt,within,0.49367871248161643,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680272977625,True
+test-k1-ep164,164,test,k1,press_15,middle,press_15.duration,outside,0.0,249.67717276330933,162.29016229615107,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep164,164,test,k1,press_16,middle,press_16.travel,outside,0.0021496129738537376,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059000158431733535,False
+test-k1-ep164,164,test,k1,press_16,middle,press_16.reset,within,0.0021496129738537376,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999478708,True
+test-k1-ep164,164,test,k1,press_16,middle,press_16.drift,within,7.727171671648152e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_16,middle,press_16.tilt,within,0.49367871248161643,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680272977625,True
+test-k1-ep164,164,test,k1,press_16,middle,press_16.duration,outside,0.0,287.2709043755094,186.72608784408112,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_17,middle,press_17.travel,outside,0.0021496129738537376,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059000158431733535,False
+test-k1-ep164,164,test,k1,press_17,middle,press_17.reset,within,0.0021496129738537376,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999478708,True
+test-k1-ep164,164,test,k1,press_17,middle,press_17.drift,within,7.727171671648152e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_17,middle,press_17.tilt,within,0.49367871248161643,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680272977625,True
+test-k1-ep164,164,test,k1,press_17,middle,press_17.duration,outside,0.0,340.0254281739005,221.0165283130353,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep164,164,test,k1,press_18,confirm,press_18.travel,outside,0.029776512951479643,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.06132795877523768,False
+test-k1-ep164,164,test,k1,press_18,confirm,press_18.reset,within,0.013616830456872162,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999160647987,True
+test-k1-ep164,164,test,k1,press_18,confirm,press_18.drift,within,0.00023298891469768307,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep164,164,test,k1,press_18,confirm,press_18.tilt,within,0.4936900842521456,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680059282409,True
+test-k1-ep164,164,test,k1,press_18,confirm,press_18.duration,outside,0.0,317.90261707668225,206.63670109984346,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep167,167,test,k1,press_1,left,press_1.travel,outside,0.002482434202063508,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059027562635211514,False
+test-k1-ep167,167,test,k1,press_1,left,press_1.reset,within,0.002482434202063508,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999072848,True
+test-k1-ep167,167,test,k1,press_1,left,press_1.drift,within,7.22600696283237e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep167,167,test,k1,press_1,left,press_1.tilt,within,0.4982722972917937,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997592743074389,True
+test-k1-ep167,167,test,k1,press_1,left,press_1.duration,outside,0.0,287.61378543645526,186.94896053369592,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep167,167,test,k1,press_2,left,press_2.travel,outside,0.002482434202063508,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059027562635211514,False
+test-k1-ep167,167,test,k1,press_2,left,press_2.reset,within,0.002482434202063508,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999072848,True
+test-k1-ep167,167,test,k1,press_2,left,press_2.drift,within,7.22600696283237e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep167,167,test,k1,press_2,left,press_2.tilt,within,0.4982722972917937,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997592743074389,True
+test-k1-ep167,167,test,k1,press_2,left,press_2.duration,outside,0.0,291.90958607371726,189.74123094791622,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep167,167,test,k1,press_3,left,press_3.travel,outside,0.002482434202063508,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059027562635211514,False
+test-k1-ep167,167,test,k1,press_3,left,press_3.reset,within,0.002482434202063508,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999072848,True
+test-k1-ep167,167,test,k1,press_3,left,press_3.drift,within,7.22600696283237e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep167,167,test,k1,press_3,left,press_3.tilt,within,0.4982722972917937,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997592743074389,True
+test-k1-ep167,167,test,k1,press_3,left,press_3.duration,outside,0.0,328.7087729513805,213.66070241839734,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep167,167,test,k1,press_4,left,press_4.travel,outside,0.002482434202063508,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059027562635211514,False
+test-k1-ep167,167,test,k1,press_4,left,press_4.reset,within,0.002482434202063508,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999072848,True
+test-k1-ep167,167,test,k1,press_4,left,press_4.drift,within,7.22600696283237e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep167,167,test,k1,press_4,left,press_4.tilt,within,0.4982722972917937,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997592743074389,True
+test-k1-ep167,167,test,k1,press_4,left,press_4.duration,outside,0.0,335.87029668082005,218.31569284253302,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep167,167,test,k1,press_5,left,press_5.travel,outside,0.002482434202063508,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059027562635211514,False
+test-k1-ep167,167,test,k1,press_5,left,press_5.reset,within,0.002482434202063508,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999072848,True
+test-k1-ep167,167,test,k1,press_5,left,press_5.drift,within,7.22600696283237e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep167,167,test,k1,press_5,left,press_5.tilt,within,0.4982722972917937,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997592743074389,True
+test-k1-ep167,167,test,k1,press_5,left,press_5.duration,outside,0.0,291.3486951492833,189.37665184703414,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep167,167,test,k1,press_6,left,press_6.travel,outside,0.002482434202063508,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059027562635211514,False
+test-k1-ep167,167,test,k1,press_6,left,press_6.reset,within,0.002482434202063508,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999072848,True
+test-k1-ep167,167,test,k1,press_6,left,press_6.drift,within,7.22600696283237e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep167,167,test,k1,press_6,left,press_6.tilt,within,0.4982722972917937,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997592743074389,True
+test-k1-ep167,167,test,k1,press_6,left,press_6.duration,outside,0.0,282.17459868170823,183.41348914311035,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep167,167,test,k1,press_7,left,press_7.travel,outside,0.002482434202063508,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.059027562635211514,False
+test-k1-ep167,167,test,k1,press_7,left,press_7.reset,within,0.002482434202063508,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999072848,True
+test-k1-ep167,167,test,k1,press_7,left,press_7.drift,within,7.22600696283237e-05,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep167,167,test,k1,press_7,left,press_7.tilt,within,0.4982722972917937,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997592743074389,True
+test-k1-ep167,167,test,k1,press_7,left,press_7.duration,outside,0.0,318.00839751748526,206.70545838636542,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep167,167,test,k1,press_8,left,press_8.travel,outside,1.9928642065731292,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.9299908380641975,False
+test-k1-ep167,167,test,k1,press_8,left,press_8.reset,within,0.013632868255080963,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999156686668,True
+test-k1-ep167,167,test,k1,press_8,left,press_8.drift,within,0.011133133402583451,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999998103362,True
+test-k1-ep167,167,test,k1,press_8,left,press_8.tilt,within,0.4982722972917937,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997592743074389,True
+test-k1-ep167,167,test,k1,press_8,left,press_8.duration,within,195.83333333333334,324.7831673495341,211.10905877719716,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.8778049292389015,True
+test-k1-ep167,167,test,k1,press_9,left,press_9.travel,outside,0.013639387272305065,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995513827560673,False
+test-k1-ep167,167,test,k1,press_9,left,press_9.reset,within,0.013629849628892323,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999157433335,True
+test-k1-ep167,167,test,k1,press_9,left,press_9.drift,within,0.011050293367820164,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,0.9999999998159184,True
+test-k1-ep167,167,test,k1,press_9,left,press_9.tilt,within,0.49364714792310327,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997680866052887,True
+test-k1-ep167,167,test,k1,press_9,left,press_9.duration,outside,0.0,269.32344374917534,175.06023843696397,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep167,167,test,k1,press_10,confirm,press_10.travel,outside,0.013600720060581472,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995189338995814,False
+test-k1-ep167,167,test,k1,press_10,confirm,press_10.reset,within,0.013600720060581472,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999164613173,True
+test-k1-ep167,167,test,k1,press_10,confirm,press_10.drift,within,0.0001261692909439582,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep167,167,test,k1,press_10,confirm,press_10.tilt,within,0.4935869775851803,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681996295187,True
+test-k1-ep167,167,test,k1,press_10,confirm,press_10.duration,outside,0.0,212.29195063047732,137.98976790981027,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.1514682251366932,False
+test-k1-ep167,167,test,k1,press_11,middle,press_11.travel,outside,0.00239777778756413,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05902059064965849,False
+test-k1-ep167,167,test,k1,press_11,middle,press_11.reset,within,0.00239777778756413,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999999192997,True
+test-k1-ep167,167,test,k1,press_11,middle,press_11.drift,within,0.00014346298017511985,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep167,167,test,k1,press_11,middle,press_11.tilt,within,0.4936853950120493,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.999768014740312,True
+test-k1-ep167,167,test,k1,press_11,middle,press_11.duration,outside,0.0,307.17374606018853,199.66293493912255,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False
+test-k1-ep167,167,test,k1,press_12,confirm,press_12.travel,outside,0.013600720060581472,2.7,1.35,mm,min,Trigger threshold. No extra credit for pressing harder.,guard,False,0.05995189338995814,False
+test-k1-ep167,167,test,k1,press_12,confirm,press_12.reset,within,0.013600720060581472,0.0,0.8,mm,abs,Engineering end-of-window reset margin,guard,False,0.9999999164613173,True
+test-k1-ep167,167,test,k1,press_12,confirm,press_12.drift,within,0.0001261692909439582,0.0,3.0,mm,abs,Free base stability margin from initial state,guard,False,1.0,True
+test-k1-ep167,167,test,k1,press_12,confirm,press_12.tilt,within,0.4935869775851803,0.0,4.0,deg,abs,Base tilt margin,guard,False,0.9997681996295187,True
+test-k1-ep167,167,test,k1,press_12,confirm,press_12.duration,outside,0.0,263.7493818417056,171.43709819710864,ms,abs,Contact occupancy vs local follower effort half-prominence width. Weak proxy.,proxy,False,0.15146822513669314,False

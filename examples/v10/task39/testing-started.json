@@ -1,0 +1,29 @@
+{
+  "freeze": "4edcb6c4eeda1ad836ebdefe9049ebe810d01c378ca3cf1fe31d1d1ea756e7ec",
+  "jobs": [
+    [
+      "strict-ep487",
+      487,
+      {
+        "digital_k": 0.0193378,
+        "analog_k": 0.013,
+        "analog_d": 9.2e-05,
+        "analog_lug_k": 0.00016
+      },
+      "replay",
+      "registered"
+    ],
+    [
+      "strict-ep486",
+      486,
+      {
+        "digital_k": 0.0193378,
+        "analog_k": 0.013,
+        "analog_d": 9.2e-05,
+        "analog_lug_k": 0.00016
+      },
+      "replay",
+      "registered"
+    ]
+  ]
+}

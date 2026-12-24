@@ -1,0 +1,188 @@
+{
+  "version": "R2S-Nested-1",
+  "task": 17,
+  "split": {
+    "task": 17,
+    "excluded": [
+      170,
+      180,
+      197
+    ],
+    "order": [
+      161,
+      159,
+      173,
+      171,
+      196,
+      157,
+      192,
+      191,
+      164,
+      167
+    ],
+    "frame_counts": {
+      "196": 471,
+      "159": 488,
+      "191": 523,
+      "167": 599,
+      "171": 602,
+      "192": 612,
+      "161": 621,
+      "157": 671,
+      "164": 675,
+      "173": 901
+    },
+    "common_test": [
+      171,
+      196,
+      157,
+      192,
+      191,
+      164,
+      167
+    ],
+    "splits": {
+      "3": {
+        "calibration": [
+          161,
+          159,
+          173
+        ],
+        "test": [
+          171,
+          196,
+          157,
+          192,
+          191,
+          164,
+          167
+        ]
+      },
+      "2": {
+        "calibration": [
+          161,
+          159
+        ],
+        "test": [
+          173,
+          171,
+          196,
+          157,
+          192,
+          191,
+          164,
+          167
+        ]
+      },
+      "1": {
+        "calibration": [
+          161
+        ],
+        "test": [
+          159,
+          173,
+          171,
+          196,
+          157,
+          192,
+          191,
+          164,
+          167
+        ]
+      }
+    }
+  },
+  "allocation": "b9a8d78219560ad73424ef5059c077de9156deb02d015bbf38908219e123dcad",
+  "evidence": "8ec386495abf1cc0fbe08c0fec217ebde430845209284f6f325664ed96c73833",
+  "code": {
+    "assets/i2rt/LICENSE": "7cd0a0224a287ebd6c45703eb6623d264c7810f8958d65de8f99e87ccd9f4891",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/base.stl": "d95a5aa0c06a5ef6da02788b0df5a14e4202c1ae8eb2771a7f6f8947e3a490c7",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/gripper.stl": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_left.stl": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_right.stl": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/gripper.stl": "e0dad958755f0a9d58e6bea4f16fed2849146ae81c0dbd45487aff308cb49e58",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link1.stl": "41f7dfbd0471a0f96884c73782e82927f2bbc6aced9b55c0111da1b52d6e0c50",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link2.stl": "067b51567a95a631d50fc02515bd045a2eb7f2f34489d5aec31d9f3f6ce58b30",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link3.stl": "9650a114393881b54a68822ba3fb48fcd3318023ebecaf251e4f7804e91f801c",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link4.stl": "42740ce2bb8693760a35dc6e9e8fe0981999c02d6bf167a465c9936acf41c557",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link5.stl": "f70eb1191d6a1ccbb748a46fe8ba541f38094c9829fd1859300e70360c5a07c7",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_left.stl": "281354d77e4914ccd994b6c71fecce49a91527701f268d318f801769a6913685",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_right.stl": "070925233d4b742c05c4d5508e951deba5947c2fabfa336a4e33db599c70ac3a",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/yam.urdf": "c0967cf85c4904a142c3aa2bb7453af609354ee94997900040fd0b3e1b756bb8",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/yam.xml": "36203fe5c845afbd201d3cea4c94f6e4b8e1a2929038c1e4aa22ad30e076322e",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/gripper.stl": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_left.stl": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_right.stl": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.urdf": "f714394c9826415d774e73eded9b6ec1012583cbbeebba5ad7a15c8a393e8061",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.xml": "8ce9f8ab63302cffcb03696258e5775583a2fbf6669ddf28b6455d450b8e28cf",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/gripper.stl": "d949c401186197d842ca8f9b23bfcbf24bed8461b421df06093c65e4ead21f5d",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_left.stl": "03d94f53d7b5e9e1871ea6f3925c68d7a2f894b08e0c575fa0b9ed4024684ff7",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_right.stl": "8f620aae9c15e00e2ea4e5bf5e9a49e7edb2d23128b8955cfacc0da8da45c72f",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.urdf": "94cff3d4b9db42b86b9a6f8264848aabddff04604ac457d6a48c10dc69c2525d",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.xml": "92a2eb7ad827b5567298583185109b05a16f8924524cc7f7c834281ff4dbaa9f",
+    "assets/i2rt/i2rt/robot_models/station/assets/d405_top.stl": "480453e27beb82122615d2f898623573bf50f202f54305c2407e69770c2ea173",
+    "assets/i2rt/i2rt/robot_models/station/assets/d405_wrist_linear_4310.stl": "f01bcd92b447c3a44c1ad9345367628d4157fe4c07b545ccbf9bc4ae81115112",
+    "assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.urdf": "5f7b5beee13c2df1986ac6e434c63e9fb9e381d33740d764556298a2a18919be",
+    "assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.xml": "1c5180d39121a8ba92bb3ff526cc7681ef137b010297a7ff713695e2745edabd",
+    "assets/se3labs/0.0.4/se3labs-0.0.4-py3-none-any.whl": "99c0a1e212579daa097697104904c58ad17cc158e5f1eb1dba379c6dd8e7387f",
+    "experiments/candidate.py": "efd9c95d047af71ebc00441a6bb4954122d62c160568ee951b1e3032cec7b531",
+    "experiments/extract.py": "f309406ce0effd25b2458ea4d855f05780a9dc7a190cf24d463f59b9c291f39d",
+    "experiments/io.py": "5d58a0950dfd029ff948dd95e6e56e1e4e2db2f768eef5b71010e613c0344b42",
+    "experiments/metric.py": "df6e1924fe590e23c2a8bf459a9ba808ba681031045e3fbe45a345d1e9fe984b",
+    "experiments/protocols.py": "ea1e1ff1318d9816e16b84316a1e6479b3e0ded6a6b9c58af1c6b5299b0458cf",
+    "experiments/scene.py": "08cd7cf9d165c8b28681fa676ff4058a9605b7a8ee456b8851cdfd26993f9b80",
+    "multidemo/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "multidemo/author.py": "910fe5514c3a066b802e951eda3548d0d11cea7b312321df7a9c9e558b3a5f67",
+    "multidemo/cli.py": "4844f2905264f66b165f0c78ff689b8b4e99c76cba7e466dded0dc5f87a39b5e",
+    "multidemo/contract.py": "bb8bb15b6259ae3fef6bee826640578824b320bbd93203fee8af503259457700",
+    "multidemo/controller.py": "08705648a404cbe3c6626be103f3b83d95f0b696e961d352cad3516276a0c829",
+    "multidemo/physx.py": "a49e72a14b2647174b6a9f939bcf9d81d72ca1b15de2bf1deefbfc38c363366f",
+    "multidemo/press_data.py": "55ed112b8b590f0245d813aa8c51a1ffd251fcba6496e04d6e4abca858207ad7",
+    "multidemo/sampling.py": "6b992ec108930520032b7a93d32480755e9279b07d71a321f94bbea07faff0ba",
+    "scripts/real2sim/adapt.py": "02ce160a300aea63e29986a39b69caa3703c9d7d6e73a3fed2c38a3120e4a488",
+    "scripts/real2sim/arm21.py": "d5ab6a3205595ecef5edd747aeb3a35b155251000f47a33e3c683645b371a528",
+    "scripts/real2sim/audit_objects.py": "c5670d35a168023c1ff7c1d34a3eeac744f4dd07f8eab06288b6a187659a1fcf",
+    "scripts/real2sim/calibrate.py": "036c37b4fce291504547df562ff8f7b6f6e77a12963908a390cc2d275d79999e",
+    "scripts/real2sim/cameras.json": "075ef22bf2ad980cf57b68a97e91f5daed0552cfe3c02b7e3460f9d6a7fc8f5e",
+    "scripts/real2sim/common.py": "9ca056fd4f752b5d88d35e8b08e8ff0792c89295caa52720ad197b84b2acd718",
+    "scripts/real2sim/compare_runs.py": "2391f13002c1e22249b395ff2747e77955ea284c3a0330925a738f14afb3eeb3",
+    "scripts/real2sim/compose.py": "e01898682031c91c77be23599d9246538a33ecae0b9f49ba9bdf9c02ac66d1e5",
+    "scripts/real2sim/demo.json": "c8f4217289c520c9e43c29f1c037ce40b6d62a8c1e6701b349237beff834c118",
+    "scripts/real2sim/distribute.py": "ab6ba644e16daf6815921eb4f6a531a7eaf6e08e1e20b9828653e567317ca678",
+    "scripts/real2sim/evaluate.py": "762761242b1b055d7c37c10d5787cce59ce82067c2a055c5588a23f4c4d3cdcc",
+    "scripts/real2sim/geometry19.py": "5b4d4cc5133758015745d56159faa6670a6b63491e1b688f32a47516d3c6158d",
+    "scripts/real2sim/layout.json": "d7531ec08552ca7eb6509c5c65a882928a1a54f52dd9d6d02d1f739956f17985",
+    "scripts/real2sim/make_scene.py": "18c0081cbb97b46d763342ff2c58aa7554f44a700945613d2ee92ac5b9d58239",
+    "scripts/real2sim/model16.py": "53a97da68bb5c089d7e92afac8d47b1839e4841ce832dfcc92280fda597fa567",
+    "scripts/real2sim/physics17.py": "a96d63e6ef3d1b574eeedf6d536bc051aae29eefc5915a8fd1dfdc00f2416c29",
+    "scripts/real2sim/policy17.py": "835b6703bff470de0d9ac68dfdd57ad6f113f629f2bd682a6dbb717f29f396c3",
+    "scripts/real2sim/prepare.py": "fef009cce20f9719ecb1b95d36ce7eb06b9707f894bd6de30011b312d325cd12",
+    "scripts/real2sim/press_env.py": "bf258b221b0425362d231f09f3ffc89e20fecaabd64decbc3e82dfc44369c37f",
+    "scripts/real2sim/rays.npz": "8a43c02bd0427c6899446cd1092444c12ebc594d656f6c09ee196a6077f3766a",
+    "scripts/real2sim/replay.py": "df563e79ea9f3e089fc3b4b4fd62f8fbb3ca7a7417545593e6d3767eebfe7950",
+    "scripts/real2sim/review.py": "3b3d3edff36ccbf0fa9da90fc688c61a7326d6c03b2e65087bca13807ef47fc1",
+    "scripts/real2sim/run_press.py": "1703e2c949abcf4bd8d2af272c2bbb5b937f0294ce55521776d30e86eeba3617",
+    "scripts/real2sim/solve21.py": "3b8068e99836bc2da9aeb43433746071283f8370d229f35b0eed4bdcb2b0e72d",
+    "scripts/real2sim/station.json": "1ed47ad983146dd6c0e06c6b211aa28e60d7f60154a2b65dd00df7fdb99ebcb0",
+    "scripts/real2sim/station.py": "ae45af6830c821313cae936e0e8440954b9c1c792ac15b08ae18fa852b49c658",
+    "scripts/real2sim/studio.py": "8d4c5e3616fa8327459cabfd5388fef0496517eaa4423dd867ca6589bdfe66c5",
+    "scripts/real2sim/validations.py": "0ba345cd0b4854076fe460af32dc6ac156a58fc80aa1ff851ed533ac144cb1e1",
+    "scripts/real2sim/views.py": "65283e8ab7fb8ad1f62dbd29579e8b51448c9111a2039e9957502b062e1409f7",
+    "scripts/real2sim/world.json": "fb4413187eca8af1783a07a232970d020d58390e6406bc2a4cf04ba66db291dd",
+    "scripts/real2sim/yam.py": "757207c43818edd092d1530000e338d780c57ca9fc965f53d0fdb99ceb9f8d7c"
+  },
+  "controls": "replay",
+  "proposal_limit": 3,
+  "primary_k": 3,
+  "other_k": [
+    1,
+    2
+  ],
+  "extra_controls_k3": [
+    "direct",
+    "measured"
+  ],
+  "ranking": "Maximize mandatory-pass count, then mean CRF, then minimum CRF, then earlier proposal. One vote per calibration episode.",
+  "test_policy": "Run all intended test rows exactly once after all folds are frozen. No test-driven repair.",
+  "source_policy": "CRF uses recorded attempts. Unsupported instruction events block full acceptance. Never drop the episode."
+}

@@ -1,0 +1,9 @@
+{"time": 1798048309.0643864, "event": "physical_trials", "ids": ["nominal-ep487"]}
+{"time": 1798048366.445787, "event": "agent_round", "role": "expert", "round": 1, "scope": {"expert-1": [487]}}
+{"time": 1798048388.0976439, "event": "physical_trials", "ids": ["expert-1-r1-m1-ep487", "expert-1-r1-m2-ep487"]}
+{"time": 1798048488.174061, "event": "agent_round", "role": "expert", "round": 2, "scope": {"expert-1": [487]}}
+{"time": 1798048514.1604803, "event": "physical_trials", "ids": ["expert-1-r2-m1-ep487"]}
+{"time": 1798048567.1853044, "event": "selected", "agent": "expert-1", "passed": 0, "index": 3}
+{"time": 1798048569.2676415, "event": "frozen", "receipt": "e4dd082fe3ade42b3eda794bef540c0f6c279c91e67e9b91ca9c1ed3051114df"}
+{"time": 1798048569.2750595, "event": "physical_trials", "ids": ["test-k1-ep486"]}
+{"time": 1798048598.506786, "event": "completed", "n": 5}

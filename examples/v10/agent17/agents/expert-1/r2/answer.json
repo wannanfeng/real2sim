@@ -1,0 +1,91 @@
+{
+  "rationale": "The softer spring increased press 5 travel from 0.0008 to 0.0202 mm. The heavier base reduced drift from 0.268 to 0.082 mm. Neither recovered any triggers. Test lower damping alone against the softer model to isolate transient resistance. All six parameters remain unidentifiable from the twelve missing contacts.",
+  "parameters": {
+    "stiffness": {
+      "window": "E161.5",
+      "channel": "effort",
+      "prior": "P.stiffness",
+      "prediction": "Retain 550 N/m. Preload remains 0.3025 N, above cap weight. Expect peak travel below 2.7 mm despite reduced damping."
+    },
+    "damping": {
+      "window": "E161.5",
+      "channel": "raw",
+      "prior": "P.damping",
+      "prediction": "Reducing damping to 3.25 N s/m should increase peak travel above 0.0202 mm if the brief impulse compresses the cap. Expect reset below 0.8 mm."
+    },
+    "base_mu": {
+      "window": "E161.5",
+      "channel": "state",
+      "prior": "P.base_mu",
+      "prediction": "Retain 1.12. Expect middle base drift below 3 mm. The sliding analogue provides insufficient evidence for changing friction."
+    },
+    "cap_mu": {
+      "window": "E161.8",
+      "channel": "rgb",
+      "prior": "P.cap_mu",
+      "prediction": "Retain 0.5. Grip friction 1.32 should mask this value under maximum combination. Expect zero target contact on press 8."
+    },
+    "base_mass": {
+      "window": "E161.5",
+      "channel": "state",
+      "prior": "P.base_mass",
+      "prediction": "Retain 0.132 kg to isolate damping. Expect drift nearer the softer model's 0.242 mm than the heavier model's 0.082 mm."
+    },
+    "cap_mass": {
+      "window": "E161.2",
+      "channel": "velocity",
+      "prior": "P.cap_mass",
+      "prediction": "Retain 0.023 kg. Expect repeat reset below 0.8 mm with positive preload. Switch force analogues cannot identify cap mass."
+    }
+  },
+  "episodes": {
+    "161": {
+      "window": "E161.5",
+      "finding": "All three trials failed all 13 triggers and earned zero contact credit. Only press 5 contacted, at frame 259 for 4.167 ms versus a 402.282 ms proxy. Rapid repeats, eccentric attempts and both confirms remained unsuccessful. Preserve the passing drift, tilt and reset guards."
+    }
+  },
+  "channels": {
+    "action": {
+      "window": "E161.13",
+      "reason": "Leader grip command range reached 0.9752. This is diagnostic only and cannot replace measured follower motion."
+    },
+    "state": {
+      "window": "E161.5",
+      "reason": "Follower grip remained between 0.0234 and 0.0236 throughout the sole contact window. Preserve exact state replay."
+    },
+    "velocity": {
+      "window": "E161.2",
+      "reason": "The rapid repeat had joint speed RMS 0.1886 rad/s and zero simulated contact. Cap damping cannot be inferred from joint speed."
+    },
+    "effort": {
+      "window": "E161.5",
+      "reason": "Torque contrast peaked at frame 241, eighteen frames before simulated contact. It provides timing evidence without calibrated force."
+    },
+    "raw": {
+      "window": "E161.5",
+      "reason": "The timestamped peak at 8.052192 s shifted 18.859 ms, far less than the simulated contact delay of 600 ms relative to frame 241."
+    },
+    "rgb": {
+      "window": "E161.8",
+      "reason": "Three valid color samples indicate a shift of (-3.02, 1.45) pixels. Object displacement and contact remain uncertain."
+    },
+    "wrist": {
+      "window": "E161.13",
+      "reason": "Endpoint change reached 96.36 percent during eccentric confirmation. Withdrawal and occlusion prevent reliable switch identification."
+    },
+    "depth": {
+      "window": "E161.7",
+      "reason": "Camera range changed from 170 to 104 to 272 mm while every trial missed confirmation. Regional range cannot establish cap stroke."
+    }
+  },
+  "models": [
+    {
+      "stiffness": 550,
+      "damping": 3.25,
+      "base_mu": 1.12,
+      "cap_mu": 0.5,
+      "base_mass": 0.132,
+      "cap_mass": 0.023
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "version": "CRF-v1",
+  "case": "20-238",
+  "weights": {
+    "assets": 0.2,
+    "interaction": 0.55,
+    "protection": 0.15,
+    "goal": 0.1
+  },
+  "pass_at": 80.0,
+  "assets": [
+    {
+      "id": "dynamic_bodies",
+      "target": true,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "active_colliders",
+      "target": true,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "joint_topology",
+      "target": true,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "static_table",
+      "target": true,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "socket_walls",
+      "target": 48,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "slot_entries_mm_ok",
+      "target": true,
+      "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "leaves",
+      "target": 24,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "require": true
+    },
+    {
+      "id": "seat_plane",
+      "target": true,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "blade_-1_mm",
+      "target": [
+        1.5,
+        6.0,
+        15.6
+      ],
+      "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+      "kind": "vector",
+      "tol": 0.05,
+      "gate": true
+    },
+    {
+      "id": "blade_1_mm",
+      "target": [
+        1.5,
+        6.0,
+        15.6
+      ],
+      "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+      "kind": "vector",
+      "tol": 0.05,
+      "gate": true
+    }
+  ],
+  "stages": [
+    {
+      "id": "drag",
+      "window": [
+        181,
+        183
+      ],
+      "tol_frames": 0,
+      "events": [
+        [
+          "L-strip",
+          182.0
+        ]
+      ],
+      "response": [
+        {
+          "id": "drag_delta_mm",
+          "target": [
+            94.69677915069099,
+            -164.25842096533373
+          ],
+          "source": "Calibrated overhead estimate, task 20 real.json (occlusion possible)",
+          "kind": "motion",
+          "tol": 25.0,
+          "noise": 8.0,
+          "angle_tol_deg": 20.0,
+          "frames": [
+            0,
+            252
+          ]
+        },
+        {
+          "id": "drag_yaw_deg",
+          "target": 5.084059259306941,
+          "source": "Calibrated overhead estimate, task 20 real.json (occlusion possible)",
+          "kind": "angle",
+          "tol": 7.0,
+          "frame": 252
+        },
+        {
+          "id": "drag_plug_xy_mm",
+          "target": [
+            391.08997705350697,
+            116.64373396874088
+          ],
+          "source": "Calibrated overhead estimate, task 20 real.json (occlusion possible)",
+          "kind": "vector",
+          "tol": 35.0,
+          "frame": 252
+        }
+      ],
+      "source": "Wrist and overhead video plus follower opening, frame window only; plate contact inferred from insertion, not force sensing"
+    },
+    {
+      "id": "acquire",
+      "window": [
+        278,
+        285
+      ],
+      "tol_frames": 0,
+      "events": [
+        [
+          "R-adapter",
+          281.5
+        ]
+      ],
+      "response": [
+        {
+          "id": "lift_min_mm",
+          "target": 120.0,
+          "source": "Wrist and overhead video plus follower opening, frame window only",
+          "kind": "min",
+          "tol": 30.0,
+          "require": true
+        },
+        {
+          "id": "lift_max_mm",
+          "target": 350.0,
+          "source": "Wrist and overhead video plus follower opening, frame window only",
+          "kind": "max",
+          "tol": 30.0,
+          "require": true
+        }
+      ],
+      "source": "Wrist and overhead video plus follower opening, frame window only; plate contact inferred from insertion, not force sensing"
+    },
+    {
+      "id": "turn",
+      "window": [
+        339,
+        341
+      ],
+      "tol_frames": 0,
+      "events": [
+        [
+          "L-strip",
+          340.0
+        ],
+        [
+          "R-adapter",
+          340.0
+        ]
+      ],
+      "response": [
+        {
+          "id": "turn_delta_mm",
+          "target": [
+            143.9730321499204,
+            28.886570017264518
+          ],
+          "source": "Calibrated overhead estimate, task 20 real.json (occlusion possible)",
+          "kind": "motion",
+          "tol": 25.0,
+          "noise": 8.0,
+          "angle_tol_deg": 20.0,
+          "frames": [
+            252,
+            415
+          ]
+        },
+        {
+          "id": "turn_yaw_deg",
+          "target": -24.72198188524488,
+          "source": "Calibrated overhead estimate, task 20 real.json (occlusion possible)",
+          "kind": "angle",
+          "tol": 7.0,
+          "frame": 415
+        },
+        {
+          "id": "turn_plug_xy_mm",
+          "target": [
+            445.3339587922677,
+            149.27134363311086
+          ],
+          "source": "Calibrated overhead estimate, task 20 real.json (occlusion possible)",
+          "kind": "vector",
+          "tol": 35.0,
+          "frame": 415
+        }
+      ],
+      "source": "Wrist and overhead video plus follower opening, frame window only; plate contact inferred from insertion, not force sensing"
+    },
+    {
+      "id": "transfer",
+      "window": [
+        469,
+        474
+      ],
+      "tol_frames": 0,
+      "events": [
+        [
+          "L-adapter",
+          471.5
+        ],
+        [
+          "R-adapter",
+          471.5
+        ]
+      ],
+      "response": [
+        {
+          "id": "left_holds_after",
+          "target": true,
+          "source": "Wrist and overhead video plus follower opening, frame window only",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        },
+        {
+          "id": "post_transfer_tilt_deg",
+          "target": 26.0,
+          "source": "Wrist and overhead video plus follower opening, frame window only",
+          "kind": "max",
+          "tol": 15.0,
+          "require": true
+        }
+      ],
+      "source": "Wrist and overhead video plus follower opening, frame window only; plate contact inferred from insertion, not force sensing"
+    },
+    {
+      "id": "seat",
+      "window": [
+        594,
+        623
+      ],
+      "tol_frames": 0,
+      "events": [
+        [
+          "L-adapter",
+          608.5
+        ],
+        [
+          "adapter-strip",
+          608.5
+        ]
+      ],
+      "response": [
+        {
+          "id": "seat_delta_mm",
+          "target": [
+            1.9235596851115133,
+            11.77861212423727
+          ],
+          "source": "Calibrated overhead estimate, task 20 real.json (occlusion possible)",
+          "kind": "motion",
+          "tol": 25.0,
+          "noise": 8.0,
+          "angle_tol_deg": 20.0,
+          "frames": [
+            415,
+            693
+          ]
+        },
+        {
+          "id": "seat_yaw_deg",
+          "target": -25.180889358899545,
+          "source": "Calibrated overhead estimate, task 20 real.json (occlusion possible)",
+          "kind": "angle",
+          "tol": 7.0,
+          "frame": 693
+        },
+        {
+          "id": "seat_plug_xy_mm",
+          "target": [
+            445.3339587922677,
+            149.27134363311086
+          ],
+          "source": "Calibrated overhead estimate, task 20 real.json (occlusion possible)",
+          "kind": "vector",
+          "tol": 35.0,
+          "frame": 693
+        }
+      ],
+      "source": "Wrist and overhead video plus follower opening, frame window only; plate contact inferred from insertion, not force sensing"
+    },
+    {
+      "id": "withdraw",
+      "window": [
+        662,
+        668
+      ],
+      "tol_frames": 0,
+      "events": [],
+      "response": [
+        {
+          "id": "seated_through_end",
+          "target": true,
+          "source": "Engineering guard, not a real measurement",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        },
+        {
+          "id": "insertion_integrity",
+          "target": true,
+          "source": "Substep yaw, blade fit, retention, overlap and contact guards",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ],
+      "source": "Wrist and overhead video plus follower opening, frame window only; plate contact inferred from insertion, not force sensing"
+    }
+  ],
+  "protection": [
+    {
+      "id": "before_drift_mm",
+      "target": 8.0,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 8.0,
+      "require": true
+    },
+    {
+      "id": "unwanted_arm_hits",
+      "target": false,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "require": true
+    },
+    {
+      "id": "end_speed_mm_s",
+      "target": 4.0,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 4.0,
+      "require": true
+    },
+    {
+      "id": "peak_cable_gap_mm",
+      "target": 2.0,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 2.0,
+      "require": true
+    }
+  ],
+  "goal": [
+    {
+      "id": "outlet",
+      "target": 3,
+      "source": "Wrist and overhead video plus follower opening, frame window only",
+      "kind": "exact",
+      "tol": null,
+      "require": true
+    },
+    {
+      "id": "end_tilt_deg",
+      "target": 4.0,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 4.0,
+      "require": true
+    },
+    {
+      "id": "end_strip_xy_mm",
+      "target": [
+        557.0931044236886,
+        286.8912801495944
+      ],
+      "source": "Calibrated overhead estimate, task 20 real.json (occlusion possible)",
+      "kind": "vector",
+      "tol": 25.0,
+      "require": true
+    }
+  ]
+}

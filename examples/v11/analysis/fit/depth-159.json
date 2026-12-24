@@ -1,0 +1,176 @@
+{
+  "episode": 159,
+  "table_fit_mm": 7.02,
+  "sources": {
+    "obs.npz": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+    "cameras.json": "075ef22bf2ad980cf57b68a97e91f5daed0552cfe3c02b7e3460f9d6a7fc8f5e",
+    "videos/observation.images.wrist_left_depth/chunk-000/file-028.mp4": "516a5018f4da65d1cbb4bf2eb18e09bc93a83e48ded8dbe4645ced9649a381fb",
+    "videos/observation.images.wrist_right_depth/chunk-000/file-028.mp4": "0d7cb376366edfd283aedad26d438fd7b81b872f49551d388ce077469c73fef4"
+  },
+  "topdown_depth_shard_present": false,
+  "wrist": {
+    "left": {
+      "status": "available",
+      "pooled": {
+        "n": 351322,
+        "p05_median_p95_mm": [
+          -4.362,
+          2.073,
+          12.514
+        ]
+      },
+      "by_peak": {
+        "131": {
+          "n": 44365,
+          "p05_median_p95_mm": [
+            -4.428,
+            2.359,
+            6.15
+          ]
+        },
+        "158": {
+          "n": 44365,
+          "p05_median_p95_mm": [
+            -3.394,
+            3.103,
+            9.369
+          ]
+        },
+        "182": {
+          "n": 44365,
+          "p05_median_p95_mm": [
+            -4.056,
+            2.043,
+            5.395
+          ]
+        },
+        "205": {
+          "n": 44328,
+          "p05_median_p95_mm": [
+            -3.586,
+            2.779,
+            11.44
+          ]
+        },
+        "228": {
+          "n": 44365,
+          "p05_median_p95_mm": [
+            -3.605,
+            0.785,
+            10.21
+          ]
+        },
+        "256": {
+          "n": 44365,
+          "p05_median_p95_mm": [
+            -4.572,
+            0.759,
+            7.698
+          ]
+        },
+        "281": {
+          "n": 44365,
+          "p05_median_p95_mm": [
+            -7.198,
+            0.283,
+            7.294
+          ]
+        },
+        "395": {
+          "n": 40804,
+          "p05_median_p95_mm": [
+            -2.908,
+            10.583,
+            17.278
+          ]
+        }
+      },
+      "frames": [
+        129,
+        130,
+        131,
+        132,
+        133,
+        156,
+        157,
+        158,
+        159,
+        160,
+        180,
+        181,
+        182,
+        183,
+        184,
+        203,
+        204,
+        205,
+        206,
+        207,
+        226,
+        227,
+        228,
+        229,
+        230,
+        254,
+        255,
+        256,
+        257,
+        258,
+        279,
+        280,
+        281,
+        282,
+        283,
+        393,
+        394,
+        395,
+        396,
+        397
+      ],
+      "table_fit_minus_median_mm": 4.947
+    },
+    "right": {
+      "status": "available",
+      "pooled": {
+        "n": 88409,
+        "p05_median_p95_mm": [
+          -2.566,
+          2.639,
+          13.878
+        ]
+      },
+      "by_peak": {
+        "325": {
+          "n": 44072,
+          "p05_median_p95_mm": [
+            -2.535,
+            3.689,
+            16.291
+          ]
+        },
+        "452": {
+          "n": 44337,
+          "p05_median_p95_mm": [
+            -2.607,
+            1.733,
+            8.134
+          ]
+        }
+      },
+      "frames": [
+        323,
+        324,
+        325,
+        326,
+        327,
+        450,
+        451,
+        452,
+        453,
+        454
+      ],
+      "table_fit_minus_median_mm": 4.381
+    }
+  },
+  "method": "Outer wrist depth regions, 3-pixel spacing. Five frames per load peak. Unproject in registered measured FK at 30 Hz. Exclude edges and projected 65 mm neighborhoods of all nominal props. Reject absolute Z above 30 mm. Pooled pixel percentiles describe the residual spread, not independent samples. Camera lag, depth quantization, extrinsics and foreground returns remain confounded."
+}

@@ -1,0 +1,746 @@
+{
+  "task": 5,
+  "shots": [],
+  "calibration": [],
+  "roles": {},
+  "tests": [],
+  "panels": {},
+  "fixed_episodes": [
+    99
+  ],
+  "version": "EvidenceReplay-10",
+  "code": {
+    "assets/i2rt/LICENSE": "7cd0a0224a287ebd6c45703eb6623d264c7810f8958d65de8f99e87ccd9f4891",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/base.stl": "d95a5aa0c06a5ef6da02788b0df5a14e4202c1ae8eb2771a7f6f8947e3a490c7",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/gripper.stl": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_left.stl": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_right.stl": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/gripper.stl": "e0dad958755f0a9d58e6bea4f16fed2849146ae81c0dbd45487aff308cb49e58",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link1.stl": "41f7dfbd0471a0f96884c73782e82927f2bbc6aced9b55c0111da1b52d6e0c50",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link2.stl": "067b51567a95a631d50fc02515bd045a2eb7f2f34489d5aec31d9f3f6ce58b30",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link3.stl": "9650a114393881b54a68822ba3fb48fcd3318023ebecaf251e4f7804e91f801c",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link4.stl": "42740ce2bb8693760a35dc6e9e8fe0981999c02d6bf167a465c9936acf41c557",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link5.stl": "f70eb1191d6a1ccbb748a46fe8ba541f38094c9829fd1859300e70360c5a07c7",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_left.stl": "281354d77e4914ccd994b6c71fecce49a91527701f268d318f801769a6913685",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_right.stl": "070925233d4b742c05c4d5508e951deba5947c2fabfa336a4e33db599c70ac3a",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/yam.urdf": "c0967cf85c4904a142c3aa2bb7453af609354ee94997900040fd0b3e1b756bb8",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/yam.xml": "36203fe5c845afbd201d3cea4c94f6e4b8e1a2929038c1e4aa22ad30e076322e",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/gripper.stl": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_left.stl": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_right.stl": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.urdf": "f714394c9826415d774e73eded9b6ec1012583cbbeebba5ad7a15c8a393e8061",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.xml": "8ce9f8ab63302cffcb03696258e5775583a2fbf6669ddf28b6455d450b8e28cf",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/gripper.stl": "d949c401186197d842ca8f9b23bfcbf24bed8461b421df06093c65e4ead21f5d",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_left.stl": "03d94f53d7b5e9e1871ea6f3925c68d7a2f894b08e0c575fa0b9ed4024684ff7",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_right.stl": "8f620aae9c15e00e2ea4e5bf5e9a49e7edb2d23128b8955cfacc0da8da45c72f",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.urdf": "94cff3d4b9db42b86b9a6f8264848aabddff04604ac457d6a48c10dc69c2525d",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.xml": "92a2eb7ad827b5567298583185109b05a16f8924524cc7f7c834281ff4dbaa9f",
+    "assets/i2rt/i2rt/robot_models/station/assets/d405_top.stl": "480453e27beb82122615d2f898623573bf50f202f54305c2407e69770c2ea173",
+    "assets/i2rt/i2rt/robot_models/station/assets/d405_wrist_linear_4310.stl": "f01bcd92b447c3a44c1ad9345367628d4157fe4c07b545ccbf9bc4ae81115112",
+    "assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.urdf": "5f7b5beee13c2df1986ac6e434c63e9fb9e381d33740d764556298a2a18919be",
+    "assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.xml": "1c5180d39121a8ba92bb3ff526cc7681ef137b010297a7ff713695e2745edabd",
+    "assets/se3labs/0.0.4/se3labs-0.0.4-py3-none-any.whl": "99c0a1e212579daa097697104904c58ad17cc158e5f1eb1dba379c6dd8e7387f",
+    "experiments/candidate.py": "efd9c95d047af71ebc00441a6bb4954122d62c160568ee951b1e3032cec7b531",
+    "experiments/extract.py": "f309406ce0effd25b2458ea4d855f05780a9dc7a190cf24d463f59b9c291f39d",
+    "experiments/io.py": "5d58a0950dfd029ff948dd95e6e56e1e4e2db2f768eef5b71010e613c0344b42",
+    "experiments/metric.py": "df6e1924fe590e23c2a8bf459a9ba808ba681031045e3fbe45a345d1e9fe984b",
+    "experiments/protocols.py": "ea1e1ff1318d9816e16b84316a1e6479b3e0ded6a6b9c58af1c6b5299b0458cf",
+    "experiments/scene.py": "08cd7cf9d165c8b28681fa676ff4058a9605b7a8ee456b8851cdfd26993f9b80",
+    "multidemo/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "multidemo/author.py": "910fe5514c3a066b802e951eda3548d0d11cea7b312321df7a9c9e558b3a5f67",
+    "multidemo/cli.py": "4844f2905264f66b165f0c78ff689b8b4e99c76cba7e466dded0dc5f87a39b5e",
+    "multidemo/contract.py": "bb8bb15b6259ae3fef6bee826640578824b320bbd93203fee8af503259457700",
+    "multidemo/controller.py": "08705648a404cbe3c6626be103f3b83d95f0b696e961d352cad3516276a0c829",
+    "multidemo/physx.py": "a49e72a14b2647174b6a9f939bcf9d81d72ca1b15de2bf1deefbfc38c363366f",
+    "multidemo/press_data.py": "55ed112b8b590f0245d813aa8c51a1ffd251fcba6496e04d6e4abca858207ad7",
+    "multidemo/sampling.py": "6b992ec108930520032b7a93d32480755e9279b07d71a321f94bbea07faff0ba",
+    "scripts/real2sim/adapt.py": "02ce160a300aea63e29986a39b69caa3703c9d7d6e73a3fed2c38a3120e4a488",
+    "scripts/real2sim/arm21.py": "d5ab6a3205595ecef5edd747aeb3a35b155251000f47a33e3c683645b371a528",
+    "scripts/real2sim/audit_objects.py": "c5670d35a168023c1ff7c1d34a3eeac744f4dd07f8eab06288b6a187659a1fcf",
+    "scripts/real2sim/calibrate.py": "036c37b4fce291504547df562ff8f7b6f6e77a12963908a390cc2d275d79999e",
+    "scripts/real2sim/cameras.json": "075ef22bf2ad980cf57b68a97e91f5daed0552cfe3c02b7e3460f9d6a7fc8f5e",
+    "scripts/real2sim/common.py": "9ca056fd4f752b5d88d35e8b08e8ff0792c89295caa52720ad197b84b2acd718",
+    "scripts/real2sim/compare_runs.py": "2391f13002c1e22249b395ff2747e77955ea284c3a0330925a738f14afb3eeb3",
+    "scripts/real2sim/compose.py": "e01898682031c91c77be23599d9246538a33ecae0b9f49ba9bdf9c02ac66d1e5",
+    "scripts/real2sim/demo.json": "c8f4217289c520c9e43c29f1c037ce40b6d62a8c1e6701b349237beff834c118",
+    "scripts/real2sim/distribute.py": "ab6ba644e16daf6815921eb4f6a531a7eaf6e08e1e20b9828653e567317ca678",
+    "scripts/real2sim/evaluate.py": "762761242b1b055d7c37c10d5787cce59ce82067c2a055c5588a23f4c4d3cdcc",
+    "scripts/real2sim/geometry19.py": "5b4d4cc5133758015745d56159faa6670a6b63491e1b688f32a47516d3c6158d",
+    "scripts/real2sim/layout.json": "d7531ec08552ca7eb6509c5c65a882928a1a54f52dd9d6d02d1f739956f17985",
+    "scripts/real2sim/make_scene.py": "18c0081cbb97b46d763342ff2c58aa7554f44a700945613d2ee92ac5b9d58239",
+    "scripts/real2sim/model16.py": "53a97da68bb5c089d7e92afac8d47b1839e4841ce832dfcc92280fda597fa567",
+    "scripts/real2sim/physics17.py": "a96d63e6ef3d1b574eeedf6d536bc051aae29eefc5915a8fd1dfdc00f2416c29",
+    "scripts/real2sim/policy17.py": "835b6703bff470de0d9ac68dfdd57ad6f113f629f2bd682a6dbb717f29f396c3",
+    "scripts/real2sim/prepare.py": "fef009cce20f9719ecb1b95d36ce7eb06b9707f894bd6de30011b312d325cd12",
+    "scripts/real2sim/press_env.py": "bf258b221b0425362d231f09f3ffc89e20fecaabd64decbc3e82dfc44369c37f",
+    "scripts/real2sim/rays.npz": "8a43c02bd0427c6899446cd1092444c12ebc594d656f6c09ee196a6077f3766a",
+    "scripts/real2sim/replay.py": "df563e79ea9f3e089fc3b4b4fd62f8fbb3ca7a7417545593e6d3767eebfe7950",
+    "scripts/real2sim/review.py": "3b3d3edff36ccbf0fa9da90fc688c61a7326d6c03b2e65087bca13807ef47fc1",
+    "scripts/real2sim/run_press.py": "1703e2c949abcf4bd8d2af272c2bbb5b937f0294ce55521776d30e86eeba3617",
+    "scripts/real2sim/solve21.py": "3b8068e99836bc2da9aeb43433746071283f8370d229f35b0eed4bdcb2b0e72d",
+    "scripts/real2sim/station.json": "1ed47ad983146dd6c0e06c6b211aa28e60d7f60154a2b65dd00df7fdb99ebcb0",
+    "scripts/real2sim/station.py": "ae45af6830c821313cae936e0e8440954b9c1c792ac15b08ae18fa852b49c658",
+    "scripts/real2sim/studio.py": "8d4c5e3616fa8327459cabfd5388fef0496517eaa4423dd867ca6589bdfe66c5",
+    "scripts/real2sim/validations.py": "0ba345cd0b4854076fe460af32dc6ac156a58fc80aa1ff851ed533ac144cb1e1",
+    "scripts/real2sim/views.py": "65283e8ab7fb8ad1f62dbd29579e8b51448c9111a2039e9957502b062e1409f7",
+    "scripts/real2sim/world.json": "fb4413187eca8af1783a07a232970d020d58390e6406bc2a4cf04ba66db291dd",
+    "scripts/real2sim/yam.py": "757207c43818edd092d1530000e338d780c57ca9fc965f53d0fdb99ceb9f8d7c",
+    "experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/archive.py": "8e0079f68eecfc70cdf055981ce6d20340eba09a59ed42a2f8983f40daa0f585",
+    "experiments/case_parts.py": "7795dc66966045f9a4b3e34d21f8bcc67695166c504af07cf22b5b2df4d3df59",
+    "experiments/cooked.py": "e0e3d2002f4bd64a139b158dfa5892574dbc91acda2df41a9163a4d7646d8393",
+    "experiments/cover.py": "4d4b0718446fcce60dfdedebd74cd806dcf5f00e59d1f157f945ce52247ff689",
+    "experiments/harness.py": "d84c879963509c76613c22eaaf84387ee540e630000cc454b4487e92c334220d",
+    "experiments/new_press.py": "d1c469bdbb2a425258e32a0beb5a172a21842b270c41972e17f6840e8cb16506",
+    "experiments/physics_priors.json": "c818e03d9a92a369c2d0f3367abf2bb3680dbc46a4cb678c0f5900453de85a3d",
+    "experiments/postflight.py": "cce41ca67239af937576718f65a16abe735f2d89f573cc87bb8180cabc448e2d",
+    "experiments/priors.py": "9b5901b7b54861972d84222601815ac78e43546c32c802c89fe51a7c0b120887",
+    "experiments/regression.py": "11721b02e8deb2cca175c0bcb4a0a48a1bbb8ab9780e371e1957e059fc3afda3",
+    "experiments/report.py": "4bdc0cefb50463a50ecbdadd8835096a0788beeb658799cbe71806345cbde825",
+    "experiments/runner.py": "1da2e80d2a3920dc4e368ed3246e7f4c1c85c2c83be2d49f999ab57cb2b6b87b",
+    "experiments/surface.py": "04b7f46a91e3b6906f05fdb0b72ccd4a6840874342b2b6288a830147ff00c5ea",
+    "experiments/tip_geometry.py": "f487b121df99085f7c3741c832242fbe5f23ff1af80ed41baf19852eeb5e5212",
+    "experiments/transfer.py": "5942d652f036b3b3f6905fd88070f0db038c1da757d0ede81ad05ed25c31a18c",
+    "experiments/trial_inputs.py": "e29a1fbc5dc756bf5cdb5dc5a3f4697f266179488f9884e42f0431718b73e3eb",
+    "experiments/watch.py": "abebc2682270418995d64444b029e8b06046d1bb4a5ad119985296bc450985c9",
+    "experiments/worker.py": "c226834713f76bd95ccc48cf678d171b953b2f156f11d6a4a40cbbe38a05f98b",
+    "v10/__init__.py": "ca2f67693bd7dd394338135847b3f77d5b62c246a8a50dfd9c14e05efef52015",
+    "v10/agent.py": "4415652ca752c00398d24503fb105975c26bfd986007815e4026ba1db49e1cfb",
+    "v10/cli.py": "887e4ae93bec9a9f134b5362c61887dd651b838ce9854e772669103bb9a9a20c",
+    "v10/driver.py": "cf696b2119e4df5ab58547b9b7b9bb1f153f8471459098c7dc150bf13e31a4d5",
+    "v10/evidence.py": "55b96f2a7a2110345322196ab272ec20ae0bc91250cca45a2e3c3b4fd78f6d86",
+    "v10/hang.py": "e7773c548ff95c265ca50c90f8eb820e1b7ce329476b5bd17a62e3d6140922ed",
+    "v10/materials.py": "06807cbcbd755323b47ca6cd1cbd5e9dae0f4ac60a7b528e26a23093f423ac81",
+    "v10/metric.py": "a805bc2685bb62c794ffdf4f990fe48e50a76241108ab85060d94158e48b7f9f",
+    "v10/press.py": "3edecce3c27f446af7d1c9777d337d1e83fcf79c77424835e2b0af80872fa9d8",
+    "v10/priors.py": "c058b14ed935e303f9f3199d0b81982f21df530410dba72bd51003a1e660832d",
+    "v10/scene.py": "af1429132d23ddae55e3d8098588016dda829aa2f36e45bda00e4288e35255e5",
+    "v10/sensors.py": "0b24d63f3d40d179214f06bfd9f9411c9b7672f66529967ffaa24077d4c959c1",
+    "v10/strict.py": "5e4fed21444db7424f30526df797d16fc161ee6d1e314eab2918407217037a02",
+    "v10/watch.py": "3944b223c54b324d74a073841090be9b4a8d8b02c40fce8d0587540c4bfe83b8",
+    "v10/worker.py": "0542d1b3d638fe040f21f54457d802049edf759d2cca23b7226595b6addac857",
+    "v9/__init__.py": "ca2f67693bd7dd394338135847b3f77d5b62c246a8a50dfd9c14e05efef52015",
+    "v9/metric.py": "49e49c937b399a66220de808c62d10abe03b7999017d432f6c026dbe19cd450e",
+    "mug-project/assets/i2rt/LICENSE": "7cd0a0224a287ebd6c45703eb6623d264c7810f8958d65de8f99e87ccd9f4891",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/README.md": "401ef6b846ae4bd968b95a73bf9f16f3b82a9b6142419bcf97779f48c2936ea9",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/base.stl": "d95a5aa0c06a5ef6da02788b0df5a14e4202c1ae8eb2771a7f6f8947e3a490c7",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/gripper.stl": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_left.stl": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_right.stl": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/gripper.stl": "e0dad958755f0a9d58e6bea4f16fed2849146ae81c0dbd45487aff308cb49e58",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link1.stl": "41f7dfbd0471a0f96884c73782e82927f2bbc6aced9b55c0111da1b52d6e0c50",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link2.stl": "067b51567a95a631d50fc02515bd045a2eb7f2f34489d5aec31d9f3f6ce58b30",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link3.stl": "9650a114393881b54a68822ba3fb48fcd3318023ebecaf251e4f7804e91f801c",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link4.stl": "42740ce2bb8693760a35dc6e9e8fe0981999c02d6bf167a465c9936acf41c557",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link5.stl": "f70eb1191d6a1ccbb748a46fe8ba541f38094c9829fd1859300e70360c5a07c7",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_left.stl": "281354d77e4914ccd994b6c71fecce49a91527701f268d318f801769a6913685",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_right.stl": "070925233d4b742c05c4d5508e951deba5947c2fabfa336a4e33db599c70ac3a",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/yam.urdf": "c0967cf85c4904a142c3aa2bb7453af609354ee94997900040fd0b3e1b756bb8",
+    "mug-project/assets/i2rt/i2rt/robot_models/arm/yam/v1/yam.xml": "36203fe5c845afbd201d3cea4c94f6e4b8e1a2929038c1e4aa22ad30e076322e",
+    "mug-project/assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/gripper.stl": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+    "mug-project/assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_left.stl": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+    "mug-project/assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_right.stl": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+    "mug-project/assets/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.urdf": "f714394c9826415d774e73eded9b6ec1012583cbbeebba5ad7a15c8a393e8061",
+    "mug-project/assets/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.xml": "8ce9f8ab63302cffcb03696258e5775583a2fbf6669ddf28b6455d450b8e28cf",
+    "mug-project/assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/gripper.stl": "d949c401186197d842ca8f9b23bfcbf24bed8461b421df06093c65e4ead21f5d",
+    "mug-project/assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_left.stl": "03d94f53d7b5e9e1871ea6f3925c68d7a2f894b08e0c575fa0b9ed4024684ff7",
+    "mug-project/assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_right.stl": "8f620aae9c15e00e2ea4e5bf5e9a49e7edb2d23128b8955cfacc0da8da45c72f",
+    "mug-project/assets/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.urdf": "94cff3d4b9db42b86b9a6f8264848aabddff04604ac457d6a48c10dc69c2525d",
+    "mug-project/assets/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.xml": "92a2eb7ad827b5567298583185109b05a16f8924524cc7f7c834281ff4dbaa9f",
+    "mug-project/assets/i2rt/i2rt/robot_models/station/assets/d405_top.stl": "480453e27beb82122615d2f898623573bf50f202f54305c2407e69770c2ea173",
+    "mug-project/assets/i2rt/i2rt/robot_models/station/assets/d405_wrist_linear_4310.stl": "f01bcd92b447c3a44c1ad9345367628d4157fe4c07b545ccbf9bc4ae81115112",
+    "mug-project/assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/README.md": "be6a08c2edf5a7ad1e0aaf50690da316632dd16c8d606cf4390e625177126dc2",
+    "mug-project/assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.urdf": "5f7b5beee13c2df1986ac6e434c63e9fb9e381d33740d764556298a2a18919be",
+    "mug-project/assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.xml": "1c5180d39121a8ba92bb3ff526cc7681ef137b010297a7ff713695e2745edabd",
+    "mug-project/assets/i2rt/sources.json": "f554a32f00d89c45a3df1dc972c82c90bd828dce8002f6343222e9f67a2feaf6",
+    "mug-project/assets/se3labs/0.0.4/se3labs-0.0.4-py3-none-any.whl": "99c0a1e212579daa097697104904c58ad17cc158e5f1eb1dba379c6dd8e7387f",
+    "mug-project/assets/se3labs/0.0.4/se3labs_interface-0.0.4-py3-none-any.whl": "915fe1c5b9ba8c0034905ac07c0d2be0e91160966f1e66b9938464150c92dadb",
+    "mug-project/data/episode.json": "95a52ab675816127cb4e0ff21f851608ce41ed7f24b7a112fd0c2ef879cef060",
+    "mug-project/data/manifest.json": "eea54733ad86915b06558eedd6a431a26466db71249dd7fbdf70fc029b926ae5",
+    "mug-project/data/obs.npz": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+    "mug-project/data/optical.npz": "d8f5e23dfd5bf6cd5382881cf14846d24e71aeebc2cf66f177fc90698d88ecfe",
+    "mug-project/data/optical_rgb.npz": "58b6d862434e1fd0501d68a9e3b34f16ea0081ef4d5dd96a1ef79bb33ce12219",
+    "mug-project/data/pink_roi.npy": "026f9f4fd537757b49580d498e78567fad808cac089346f9b0c560f1eabf3d8f",
+    "mug-project/data/raw.npz": "3a4c08de11f294fd9fb10083ac535a627140890193c06deefdbc20eb26816c37",
+    "mug-project/data/registration.json": "78e2315b7bb040eef8ecddfce0ad35a234b41642295f6a6b78bc8dae5151c5d3",
+    "mug-project/prior/demo.json": "60b94d008a1822a6874c1fd2b7ee334cff18fa5c91830e56e609372169a2d693",
+    "mug-project/scripts/mugs/adapt.py": "1fb96acbbaa076f9fddd2da1e32217756ccf0181265a0dc6f7594edb48acbb23",
+    "mug-project/scripts/mugs/arm21.py": "fcc757ce59dea2ce426082f349b1efa2994d5d1f90636571023c50fa3d36f4f9",
+    "mug-project/scripts/mugs/audit_objects.py": "c5670d35a168023c1ff7c1d34a3eeac744f4dd07f8eab06288b6a187659a1fcf",
+    "mug-project/scripts/mugs/calibration.py": "007173f9f9d46b22842f5172f5c38af60df1e1b699e6982425a15e9fb55df54f",
+    "mug-project/scripts/mugs/cameras.json": "075ef22bf2ad980cf57b68a97e91f5daed0552cfe3c02b7e3460f9d6a7fc8f5e",
+    "mug-project/scripts/mugs/chart.py": "d558e73c1093715de997450690ad613e04c9f220979ecd326e5a3d9d1b39376e",
+    "mug-project/scripts/mugs/check.py": "9e4f761f8a1264f3298c86ab804c48fe7c33c8f18251a0629f9056928af8ace8",
+    "mug-project/scripts/mugs/common.py": "e753e2927f296f82a87b9f0e24578d6cd9b304d987f6f46d9cb3e455fc73c259",
+    "mug-project/scripts/mugs/compare_review.py": "10be9c765e192b6df0cea4f905f0cb6fc6e49aefb04ac7c42a46f82c027b4efe",
+    "mug-project/scripts/mugs/compare_runs.py": "2391f13002c1e22249b395ff2747e77955ea284c3a0330925a738f14afb3eeb3",
+    "mug-project/scripts/mugs/compose.py": "87bb23a5a16e34ad07e4761c0ea1b27b1ddd06bdbae9a6a2f1da69e6088cce08",
+    "mug-project/scripts/mugs/compose_review.py": "ce017f4d88d0f46fb3d3b15176e8ec78f7995597a8bc1a1baf8e76843258f271",
+    "mug-project/scripts/mugs/contacts05.py": "0226841ca5d69fba8b5dc6187968c7c326adc9d96266d899b7e48ff9f1af28db",
+    "mug-project/scripts/mugs/demo.json": "37e476a44d977a38c83ac06d04c92e6792a65e26981f6d19c69276e1f7454779",
+    "mug-project/scripts/mugs/depthcheck.py": "d7a06067f9477512d7f7578d230aba40be3fab8cea4ad44c3654cdf3f7ff87b3",
+    "mug-project/scripts/mugs/disk_chart.py": "dfd1a75a42dbc5becd83a738fae60411cdeead41ea8c4a28ec9f075bd64e1f82",
+    "mug-project/scripts/mugs/download.py": "3fa24382feb19a861ad502ab1ab7941eba5e96fa1d1c7c1faaca8221f41a9379",
+    "mug-project/scripts/mugs/drift_review.py": "75236058714a7475352eff7fbbf16025c36ce83dd51b7181540c41e018eb42c5",
+    "mug-project/scripts/mugs/evaluate.py": "71181bbc33c75098bcea6a3e55dbee824690bcc319bda98b728496000dbf1dee",
+    "mug-project/scripts/mugs/evidence.json": "375642fce3194046e42e6a476c95be3b425083888dbac09122aaa1244d662add",
+    "mug-project/scripts/mugs/evidence.py": "719ce5d39e48ebca5a948668ee310763688cb6b2e7a2d51cdaa92910a4830207",
+    "mug-project/scripts/mugs/evidence_panel.py": "12e18ee70c3bf6e8a43a3585cddb3a80ac6e7d4e3e2c335bbcb9bc27b7905411",
+    "mug-project/scripts/mugs/feedback_archive.py": "98e5fd61c4c2410b1736af19e8e6473a980c2bb257ce70ac668d853c8007f7a2",
+    "mug-project/scripts/mugs/geometry19.py": "5b4d4cc5133758015745d56159faa6670a6b63491e1b688f32a47516d3c6158d",
+    "mug-project/scripts/mugs/glance.py": "b072271832b9246937970bb7576b4117f49b53d8d5b29bb90da50871280ae4a9",
+    "mug-project/scripts/mugs/inspect05.py": "466655d8d78c81a244b83138ab2732274abd2ead288d2397c2cb9873aa0f88a1",
+    "mug-project/scripts/mugs/layout.json": "7878102a4c61c48263ceed2c9a4b8a67fe84a7ee8429a03481e64e2a45b26639",
+    "mug-project/scripts/mugs/lineage.py": "5c22b9e130a60aa688b0058bbc3fe65b00d3687c327cc3a1c38e8fdd4bbda09e",
+    "mug-project/scripts/mugs/make_scene.py": "ecba917e78e36e9f1b42f4bd82abe959965276c6312aa19d9c38ea76dae3b4dc",
+    "mug-project/scripts/mugs/measure.py": "4068f74419fb823551ec51b51017231cc9581e8f728b80f24785919d4ca534a4",
+    "mug-project/scripts/mugs/media05.py": "6f5d7fd00147ac453405387b3e1e5b1f308983f08b7080893f35025bd26f8807",
+    "mug-project/scripts/mugs/metrics_review.py": "01e27fa15c818228e78d9bf33f8116b74ff7b0bef0bc530178bb31cc464cece2",
+    "mug-project/scripts/mugs/model16.py": "8a1a9354de251c17f21c9f8058344ee586a98fdcf9337471df8363a705f86d7b",
+    "mug-project/scripts/mugs/observe.py": "bfa218713f33f2a4064b4096d8a2a410c08d7b08d07a87e010ea862d66fe4f7e",
+    "mug-project/scripts/mugs/photo.py": "799b91ca8dbc6c448cb3bb216d1694bf610070d86aa89056014fef47b5cb018e",
+    "mug-project/scripts/mugs/physics17.py": "5457f979a181d505192d376379b903166b06f5bcbd71753deea6073e37f2cc6d",
+    "mug-project/scripts/mugs/pink_check.py": "26017a8b587383a2c0751c781f999694da199effe129c1a9404d5170d309715f",
+    "mug-project/scripts/mugs/policy17.py": "835b6703bff470de0d9ac68dfdd57ad6f113f629f2bd682a6dbb717f29f396c3",
+    "mug-project/scripts/mugs/predict05.py": "cc9dfa8edb53d2b2f6a2b2d4f45d6e26e4adda87b0c45a7820852317fa9bb828",
+    "mug-project/scripts/mugs/prepare.py": "b0a850b6803dc97e53f43c1478b57515e1554b6101e4cd724ef433550ee90769",
+    "mug-project/scripts/mugs/queue05.py": "8d19ed9566571406da0993893f4f9bf738ffb9101c1c72cb6691383172559efc",
+    "mug-project/scripts/mugs/reg.py": "5e9cc33b78e7019feadb89d9701c252d1e8e6277507bcd8cc73be61b01ab48bb",
+    "mug-project/scripts/mugs/research.py": "783b5117a73fab057d2466414ec717e12acfd740cd6aa7ca784d18a23d87e15c",
+    "mug-project/scripts/mugs/review_candidates.py": "0186bcb51811d3eb73259dcba392b55638495e5659bdab5f7ea808f6d7c72519",
+    "mug-project/scripts/mugs/review_contact.py": "eeda1ffebfe1d13f6e6ddc515bc5570d8b1b7423d114a0eafc4d9d077f72433f",
+    "mug-project/scripts/mugs/review_lineage.py": "dd14cf21a06ff091ac8fe22982069c023c1060a91e158845c1cdbd1ac34f13fa",
+    "mug-project/scripts/mugs/run.py": "22a4f183c39f2a7571beea934840f83117ea1a99a1d3f2609041bbc7d0a2bc1c",
+    "mug-project/scripts/mugs/separation.py": "5b51a3a4712dc907f5aa8be7b3e89c733d3534d629754761d7f61eb9e1e1ce38",
+    "mug-project/scripts/mugs/solve.py": "03f7e75fd73fbfac363371381f5ecbd6a8788ad607612701ca3d87e15303ad4d",
+    "mug-project/scripts/mugs/solve21.py": "3b8068e99836bc2da9aeb43433746071283f8370d229f35b0eed4bdcb2b0e72d",
+    "mug-project/scripts/mugs/station.json": "1ed47ad983146dd6c0e06c6b211aa28e60d7f60154a2b65dd00df7fdb99ebcb0",
+    "mug-project/scripts/mugs/station.py": "ae45af6830c821313cae936e0e8440954b9c1c792ac15b08ae18fa852b49c658",
+    "mug-project/scripts/mugs/studio.py": "9897abbd1ffc1c2acaf8a9c288dbdeb70dc4c6c4250a8ce66de5f53aec6d6d3c",
+    "mug-project/scripts/mugs/threading05.py": "c8890618e2239393d00a0c5b03c0db62e6742cb203cc68d54e5a099a3c29a06c",
+    "mug-project/scripts/mugs/trials.py": "cd41821ebf1a91d69685d6d3b5cd77670fce6757d06ddf1e7610a0bffc36e1a7",
+    "mug-project/scripts/mugs/verify_online.py": "c8a62c924a2b7f17752dfb7c9c7ba5ac943dce41c9c900c94ffa1ab7e500e652",
+    "mug-project/scripts/mugs/views.py": "5d30097bb1d5accf558abbe88edfd9fc1f6268d65b356bf493779ce9c3da77a2",
+    "mug-project/scripts/mugs/world.json": "03587db6f9a3f85339eff0997da7ef7feaf04e42382693f1f0b221a80ee0d5b4",
+    "mug-project/scripts/mugs/world.py": "78c349e06d111598bc6e86ecdd96b200f39725d18ea31c377572fa6c4602e246",
+    "mug-project/scripts/mugs/yam.py": "757207c43818edd092d1530000e338d780c57ca9fc965f53d0fdb99ceb9f8d7c"
+  },
+  "priors": {
+    "task": 5,
+    "parameters": {
+      "rack_mass": {
+        "default": 0.203,
+        "lo": 0.11,
+        "hi": 0.3,
+        "unit": "kg",
+        "object": "rack",
+        "source": "SDK mesh estimate 311.803 cm3 times assumed wood density 650 kg/m3",
+        "prior_id": "P.rack_mass",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "solid_wood_density_kg_m3"
+        ]
+      },
+      "mug_mass": {
+        "default": 0.046,
+        "lo": 0.03,
+        "hi": 0.07,
+        "unit": "kg",
+        "object": "white_mug",
+        "source": "Both cups share SDK shell volume 42.043 cm3 times assumed density 1100 kg/m3",
+        "prior_id": "P.mug_mass",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "stacking_cup_mass_g"
+        ]
+      },
+      "rack_mu": {
+        "default": 0.6,
+        "lo": 0.2,
+        "hi": 0.95,
+        "unit": "1",
+        "object": "rack",
+        "source": "Weak engineering range for the rack material. Pair friction differs.",
+        "prior_id": "P.rack_mu",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "sliding_pair_dynamic_mu"
+        ]
+      },
+      "mug_mu": {
+        "default": 0.52,
+        "lo": 0.2,
+        "hi": 0.95,
+        "unit": "1",
+        "object": "white_mug",
+        "source": "Shared cup material. Applies to both white_mug and pink_mug.",
+        "prior_id": "P.mug_mu",
+        "origin": "engineering",
+        "locked": false,
+        "references": []
+      },
+      "table_mu": {
+        "default": 0.58,
+        "lo": 0.2,
+        "hi": 0.95,
+        "unit": "1",
+        "object": "rack",
+        "source": "Supporting table material, estimated. Rack-table static friction is the product.",
+        "prior_id": "P.table_mu",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "sliding_pair_dynamic_mu"
+        ]
+      }
+    },
+    "analogues": {
+      "sliding_pair_dynamic_mu": {
+        "unit": "1",
+        "observations": [
+          0.15,
+          0.13,
+          0.16,
+          0.12,
+          0.28,
+          0.24,
+          0.29,
+          0.28
+        ],
+        "limits": "Sliding contact in a tabletop pushing experiment. Inapplicable to finger static friction or rolling resistance. Pair materials and speed must be checked.",
+        "urls": [
+          "https://arxiv.org/pdf/1604.04038"
+        ]
+      },
+      "solid_wood_density_kg_m3": {
+        "unit": "kg/m3",
+        "observations": [
+          403.51,
+          517.92,
+          518.19
+        ],
+        "limits": "Solid rectangular blocks only. Use measured external volume. Do not infer solid volume from a hollow shell.",
+        "urls": [
+          "https://arxiv.org/pdf/1502.03143"
+        ]
+      },
+      "stacking_cup_mass_g": {
+        "unit": "g",
+        "observations": [
+          13,
+          14,
+          17,
+          19,
+          21,
+          26,
+          28,
+          31,
+          35,
+          38
+        ],
+        "limits": "Small plastic stacking cups only. A different shape or wall thickness changes mass.",
+        "urls": [
+          "https://arxiv.org/pdf/1502.03143"
+        ]
+      }
+    },
+    "catalog_sha256": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+    "policy": "Official then independently measured values lock fields. Other values are engineering hypotheses. Analogues cannot override locked settings.",
+    "assumptions": [
+      "Mass estimate uses registered shell volume and assumed density.",
+      "The YCB references are stacking cups and solid blocks. A handle and hollow wall change the mass.",
+      "Rack and table friction may trade off. Check rotation and translation together."
+    ],
+    "fixed": {
+      "physics_hz": 480,
+      "source_frames": 984,
+      "extra_hold_frames": 0,
+      "peg_white": 1,
+      "peg_pink": 5,
+      "action_source": "All 14 measured follower channels. Kinematic arms and fingers.",
+      "ownership": "The two mugs have tied mass and friction. A free rigid rack includes its base and six pegs.",
+      "combination": "Product below unity for both materials. Otherwise maximum. Dynamic friction is 0.83 static.",
+      "objects": [
+        "rack",
+        "white_mug",
+        "pink_mug"
+      ],
+      "layout": [
+        [
+          890.286,
+          437.292,
+          0.35,
+          132.0605
+        ],
+        [
+          285.36,
+          332.7,
+          0.55,
+          -64.0
+        ],
+        [
+          811.55,
+          238.31,
+          0.55,
+          -0.66
+        ]
+      ],
+      "offset": [
+        [
+          0.06151581118,
+          -0.05282114254,
+          -0.01806439214
+        ],
+        [
+          -0.03920966955,
+          -0.05961050581,
+          -0.01806439214
+        ]
+      ],
+      "follow": [
+        1,
+        1
+      ],
+      "rate": 4,
+      "grip_rate": [
+        1.2,
+        1.2
+      ],
+      "grip_mu": 1.32,
+      "pad_spring": 3000,
+      "transverse": 1550,
+      "pad_limit": 7.5,
+      "trans_limit": 15,
+      "iterations": [
+        48,
+        6
+      ],
+      "contact_mm": 0.2,
+      "torsion_mm": 3.5
+    }
+  },
+  "evidence": {
+    "99": {
+      "state_hash": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+      "command_hash": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+      "frames": 984,
+      "sha256": "186467306728aba34798db7454e7d4fccd7a1d1ad1cfa46a61ca3deb10f6a193",
+      "coverage": "1318885349b88df54cce735c3dcce3578cb3e8c115f0e6ef8290ea001bba5052",
+      "case": {
+        "task": 5,
+        "episode": 99,
+        "stream": "strict-state",
+        "windows": [
+          {
+            "id": "rack_approach",
+            "start": 0,
+            "end": 109,
+            "arm": "right",
+            "object": "rack"
+          },
+          {
+            "id": "rack_grasp",
+            "start": 110,
+            "end": 145,
+            "arm": "right",
+            "object": "rack"
+          },
+          {
+            "id": "rack_carry",
+            "start": 146,
+            "end": 226,
+            "arm": "right",
+            "object": "rack"
+          },
+          {
+            "id": "rack_place",
+            "start": 227,
+            "end": 390,
+            "arm": "right",
+            "object": "rack"
+          },
+          {
+            "id": "white_grasp",
+            "start": 391,
+            "end": 440,
+            "arm": "left",
+            "object": "white_mug"
+          },
+          {
+            "id": "white_carry",
+            "start": 441,
+            "end": 529,
+            "arm": "left",
+            "object": "white_mug"
+          },
+          {
+            "id": "white_thread",
+            "start": 530,
+            "end": 573,
+            "arm": "left",
+            "object": "white_mug"
+          },
+          {
+            "id": "white_release",
+            "start": 574,
+            "end": 650,
+            "arm": "left",
+            "object": "white_mug"
+          },
+          {
+            "id": "pink_grasp",
+            "start": 651,
+            "end": 744,
+            "arm": "right",
+            "object": "pink_mug"
+          },
+          {
+            "id": "pink_carry",
+            "start": 745,
+            "end": 843,
+            "arm": "right",
+            "object": "pink_mug"
+          },
+          {
+            "id": "pink_thread",
+            "start": 844,
+            "end": 912,
+            "arm": "right",
+            "object": "pink_mug"
+          },
+          {
+            "id": "pink_release",
+            "start": 913,
+            "end": 983,
+            "arm": "right",
+            "object": "pink_mug"
+          }
+        ],
+        "parameters": {
+          "rack_mass": {
+            "default": 0.203,
+            "lo": 0.11,
+            "hi": 0.3,
+            "unit": "kg",
+            "object": "rack",
+            "source": "SDK mesh estimate 311.803 cm3 times assumed wood density 650 kg/m3"
+          },
+          "mug_mass": {
+            "default": 0.046,
+            "lo": 0.03,
+            "hi": 0.07,
+            "unit": "kg",
+            "object": "white_mug",
+            "source": "Both cups share SDK shell volume 42.043 cm3 times assumed density 1100 kg/m3"
+          },
+          "rack_mu": {
+            "default": 0.6,
+            "lo": 0.2,
+            "hi": 0.95,
+            "unit": "1",
+            "object": "rack",
+            "source": "Weak engineering range for the rack material. Pair friction differs."
+          },
+          "mug_mu": {
+            "default": 0.52,
+            "lo": 0.2,
+            "hi": 0.95,
+            "unit": "1",
+            "object": "white_mug",
+            "source": "Shared cup material. Applies to both white_mug and pink_mug."
+          },
+          "table_mu": {
+            "default": 0.58,
+            "lo": 0.2,
+            "hi": 0.95,
+            "unit": "1",
+            "object": "rack",
+            "source": "Supporting table material, estimated. Rack-table static friction is the product."
+          }
+        },
+        "fixed": {
+          "physics_hz": 480,
+          "source_frames": 984,
+          "extra_hold_frames": 0,
+          "peg_white": 1,
+          "peg_pink": 5,
+          "action_source": "All 14 measured follower channels. Kinematic arms and fingers.",
+          "ownership": "The two mugs have tied mass and friction. A free rigid rack includes its base and six pegs.",
+          "combination": "Product below unity for both materials. Otherwise maximum. Dynamic friction is 0.83 static.",
+          "objects": [
+            "rack",
+            "white_mug",
+            "pink_mug"
+          ],
+          "layout": [
+            [
+              890.286,
+              437.292,
+              0.35,
+              132.0605
+            ],
+            [
+              285.36,
+              332.7,
+              0.55,
+              -64.0
+            ],
+            [
+              811.55,
+              238.31,
+              0.55,
+              -0.66
+            ]
+          ],
+          "offset": [
+            [
+              0.06151581118,
+              -0.05282114254,
+              -0.01806439214
+            ],
+            [
+              -0.03920966955,
+              -0.05961050581,
+              -0.01806439214
+            ]
+          ],
+          "follow": [
+            1,
+            1
+          ],
+          "rate": 4,
+          "grip_rate": [
+            1.2,
+            1.2
+          ],
+          "grip_mu": 1.32,
+          "pad_spring": 3000,
+          "transverse": 1550,
+          "pad_limit": 7.5,
+          "trans_limit": 15,
+          "iterations": [
+            48,
+            6
+          ],
+          "contact_mm": 0.2,
+          "torsion_mm": 3.5
+        },
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3"
+      },
+      "challenge": {
+        "rack_approach": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "rack_grasp": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "rack_carry": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "rack_place": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "white_grasp": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "white_carry": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "white_thread": {
+          "weight": 2.0,
+          "reasons": [
+            "threading or free support"
+          ]
+        },
+        "white_release": {
+          "weight": 2.0,
+          "reasons": [
+            "threading or free support"
+          ]
+        },
+        "pink_grasp": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "pink_carry": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "pink_thread": {
+          "weight": 2.0,
+          "reasons": [
+            "threading or free support"
+          ]
+        },
+        "pink_release": {
+          "weight": 2.0,
+          "reasons": [
+            "threading or free support"
+          ]
+        }
+      }
+    }
+  },
+  "metric": {
+    "version": "CRF-v3",
+    "weights": {
+      "geometry": 0.1,
+      "initial": 0.1,
+      "contact": 0.2,
+      "motion": 0.2,
+      "dynamics": 0.2,
+      "physical": 0.15,
+      "goal": 0.05
+    },
+    "pass_at": 80.0,
+    "aggregation": [
+      0.6,
+      0.25,
+      0.15
+    ],
+    "tail_fraction": 0.2,
+    "critical_weight": 2.0,
+    "initial_position_mm": 2.0,
+    "initial_rotation_deg": 2.0,
+    "registered_initial_factor": 0.95,
+    "no_initial_cap": 75.0,
+    "unverified_physical_cap": 90.0,
+    "press_drift_mm": 3.0,
+    "press_tilt_deg": 4.0,
+    "missed_trigger_cap": 49.0,
+    "missed_grasp_cap": 49.0,
+    "interaction_cap": 69.0,
+    "geometric_floor": 1e-06,
+    "residual_power": 4,
+    "max_robot_position_error_mm": 0.01,
+    "max_robot_rotation_error_deg": 0.005,
+    "policy": "Require verified measured follower commands. Use quartic residuals and v2 stage priorities and lower-tail pooling. Pool response and protection equally for motion. Renormalize available weights in the geometric mean. Floor zero credits for provisional ranking only. Scale by the tightest interaction ceiling divided by 100, then apply evidence and press ceilings. Invalid trials score zero. Acceptance covers observed replay evidence only."
+  },
+  "turns": [],
+  "known": {},
+  "motion": {
+    "source": "observation.state",
+    "mode": "strict-state",
+    "rate_hz": 30,
+    "interpolation": "piecewise linear at physics substeps, exact recorded knots",
+    "joint_error_rad": 0.0,
+    "gripper_error": 0.0,
+    "hold_frames": 0,
+    "max_position_error_mm": 0.01,
+    "max_rotation_error_deg": 0.005,
+    "robot": "Kinematic FK shells and four kinematic collision pads. No reaction-driven robot drift.",
+    "objects": "Dynamic PhysX bodies. No prescribed trajectories, assistance, overrides or resets."
+  },
+  "physical_reference": [],
+  "selection": "Pass count, mean CRF-v3, minimum CRF-v3, earlier candidate. Invalid candidates cannot win.",
+  "policy": "Only authorized calibration evidence per role. No edits to motions or scoring. No test-driven changes."
+}

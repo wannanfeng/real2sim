@@ -1,0 +1,185 @@
+{
+  "available": 96,
+  "expected": 96,
+  "windows": 12,
+  "channels": {
+    "action": 12,
+    "state": 12,
+    "velocity": 12,
+    "effort": 12,
+    "raw": 12,
+    "rgb": 12,
+    "wrist": 12,
+    "depth": 12
+  },
+  "matrix": [
+    {
+      "stage": "green_transfer",
+      "object": "green_bell_pepper",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "bear_first",
+      "object": "figurine_2",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "bear_second",
+      "object": "figurine_1",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "green_place",
+      "object": "green_bell_pepper",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "yellow_transfer",
+      "object": "yellow_bell_pepper",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "yellow_place",
+      "object": "yellow_bell_pepper",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "red_transfer",
+      "object": "red_bell_pepper",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "red_place",
+      "object": "red_bell_pepper",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    }
+  ]
+}

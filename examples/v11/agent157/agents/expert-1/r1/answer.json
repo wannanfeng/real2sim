@@ -1,0 +1,155 @@
+{
+  "rationale": "Both registered alternatives recovered all 18 triggers. Preserve their XY residuals and zero yaw. Test a 0.05 mm common lift above the best replay to protect press 13, then isolate a modest stiffness reduction. Both retain positive preload. Nominal contact absence leaves all six physical coefficients unidentified. The passing replays support sensitivity tests, without establishing hardware values.",
+  "parameters": {
+    "stiffness": {
+      "window": "E157.13",
+      "channel": "effort",
+      "prior": "P.stiffness",
+      "prediction": "At identical geometry, 420 N/m should reduce spring reaction at matched travel while retaining the marginal trigger."
+    },
+    "damping": {
+      "window": "E157.6",
+      "channel": "velocity",
+      "prior": "P.damping",
+      "prediction": "Retaining 4.4 N s/m should preserve release below 0.8 mm before the next press."
+    },
+    "base_mu": {
+      "window": "E157.12",
+      "channel": "rgb",
+      "prior": "P.base_mu",
+      "prediction": "Retaining 1.12 should keep simulated drift below 3 mm during the eccentric press. RGB cannot establish sliding friction."
+    },
+    "cap_mu": {
+      "window": "E157.18",
+      "channel": "state",
+      "prior": "P.cap_mu",
+      "prediction": "Keep 0.5 below the fixed grip friction. The max combiner should preserve effective pad friction."
+    },
+    "base_mass": {
+      "window": "E157.15",
+      "channel": "rgb",
+      "prior": "P.base_mass",
+      "prediction": "Retain 0.132 kg and check that simulated tilt stays below 4 degrees. Sparse cap observations cannot identify mass."
+    },
+    "cap_mass": {
+      "window": "E157.13",
+      "channel": "raw",
+      "prior": "P.cap_mass",
+      "prediction": "At 0.019 kg, both springs exceed cap weight at rest and should permit reset below 0.8 mm."
+    },
+    "table_mm": {
+      "window": "E157.13",
+      "channel": "state",
+      "prior": "P.table_mm",
+      "prediction": "Raise the entire station to 9.10 mm. Expect travel near 2.79 mm while checking press 12 for excessive impulse."
+    },
+    "left_dx_mm": {
+      "window": "E157.3",
+      "channel": "state",
+      "prior": "P.left_dx_mm",
+      "prediction": "Keep +5 mm despite the TCP lying 5.79 mm left of F0. The eccentric sweep should retain its trigger."
+    },
+    "left_dy_mm": {
+      "window": "E157.6",
+      "channel": "state",
+      "prior": "P.left_dy_mm",
+      "prediction": "Keep +14 mm despite the low pad vertices near y=313 mm. Verify contact timing remains within three frames of the effort peak."
+    },
+    "middle_dx_mm": {
+      "window": "E157.12",
+      "channel": "state",
+      "prior": "P.middle_dx_mm",
+      "prediction": "Preserve +8 mm despite the TCP lying 8.94 mm left of F0. Expect continued contact and less impulse than at 9.5 mm."
+    },
+    "middle_dy_mm": {
+      "window": "E157.13",
+      "channel": "state",
+      "prior": "P.middle_dy_mm",
+      "prediction": "Keep +1 mm near the TCP y=338.61 mm. Expect the shallow press to remain above threshold."
+    },
+    "confirm_dx_mm": {
+      "window": "E157.18",
+      "channel": "state",
+      "prior": "P.confirm_dx_mm",
+      "prediction": "Retain +7 mm despite the TCP lying 32.89 mm left of F0. Verify the previously successful eccentric contact still triggers."
+    },
+    "confirm_dy_mm": {
+      "window": "E157.10",
+      "channel": "state",
+      "prior": "P.confirm_dy_mm",
+      "prediction": "Retain +13 mm for both confirm sweeps. Expect press 10 travel above 3.9 mm and press 18 above 2.7 mm."
+    }
+  },
+  "episodes": {
+    "157": {
+      "window": "E157.13",
+      "finding": "Nominal missed every contact. Both raised resets passed all 18 stages at 0.90. At 9.05 mm, press 13 cleared threshold by only 0.038 mm. Press 6 had the lowest contact credit, 0.789. Press 12 impulse fell from 6.756 to 0.810 N s. Preserve the successful sequence and check these tradeoffs."
+    }
+  },
+  "channels": {
+    "action": {
+      "window": "E157.18",
+      "reason": "Leader grip range was 0.973. Use only to flag gripper motion during the final attempt."
+    },
+    "state": {
+      "window": "E157.13",
+      "reason": "Follower TCP z=46.307 mm and pad lows of 44.724 and 45.828 mm constrain the shallow middle sweep. Preserve exact playback."
+    },
+    "velocity": {
+      "window": "E157.6",
+      "reason": "RMS speed was 0.11544 rad/s during the repeated eccentric attempt. Check release and timing without changing playback."
+    },
+    "effort": {
+      "window": "E157.13",
+      "reason": "Frame 492 anchors the attempt. The 391.14 ms load proxy exceeds the best simulated contact by 82.81 ms. Torque cannot calibrate spring force."
+    },
+    "raw": {
+      "window": "E157.13",
+      "reason": "The timestamped effort peak differs by 3.466 ms, supporting the timing anchor despite irregular sampling."
+    },
+    "rgb": {
+      "window": "E157.12",
+      "reason": "Only two valid cap samples and 3.48 percent endpoint change provide weak evidence about base motion. Left and confirm image shifts also lack metric calibration."
+    },
+    "wrist": {
+      "window": "E157.18",
+      "reason": "The 79.93 percent endpoint change accompanies gripper motion. Across all three targets, region changes cannot resolve yaw or absolute XY."
+    },
+    "depth": {
+      "window": "E157.18",
+      "reason": "Camera range falls from 206 to 99 mm and rises to 246 mm. Similar approach cues on left and middle cannot establish worktop height."
+    }
+  },
+  "models": [
+    {
+      "stiffness": 455,
+      "damping": 4.4,
+      "base_mu": 1.12,
+      "cap_mu": 0.5,
+      "base_mass": 0.132,
+      "cap_mass": 0.019,
+      "table_mm": 9.1,
+      "left_dx_mm": 5,
+      "left_dy_mm": 14,
+      "middle_dx_mm": 8,
+      "middle_dy_mm": 1,
+      "confirm_dx_mm": 7,
+      "confirm_dy_mm": 13
+    },
+    {
+      "stiffness": 420,
+      "damping": 4.4,
+      "base_mu": 1.12,
+      "cap_mu": 0.5,
+      "base_mass": 0.132,
+      "cap_mass": 0.019,
+      "table_mm": 9.1,
+      "left_dx_mm": 5,
+      "left_dy_mm": 14,
+      "middle_dx_mm": 8,
+      "middle_dy_mm": 1,
+      "confirm_dx_mm": 7,
+      "confirm_dy_mm": 13
+    }
+  ]
+}

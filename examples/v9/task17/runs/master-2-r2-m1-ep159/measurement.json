@@ -1,0 +1,1715 @@
+{
+  "spec": {
+    "version": "CRF-v1",
+    "case": "17-159",
+    "weights": {
+      "assets": 0.2,
+      "interaction": 0.55,
+      "protection": 0.15,
+      "goal": 0.1
+    },
+    "pass_at": 80.0,
+    "assets": [
+      {
+        "id": "dynamic_bodies",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "gate": true
+      },
+      {
+        "id": "active_colliders",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "gate": true
+      },
+      {
+        "id": "joint_topology",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "gate": true
+      },
+      {
+        "id": "static_table",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "gate": true
+      },
+      {
+        "id": "body_0_extent_mm",
+        "target": [
+          88.3,
+          88.2,
+          25.2
+        ],
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "vector",
+        "tol": 0.5,
+        "require": true
+      },
+      {
+        "id": "body_1_extent_mm",
+        "target": [
+          88.3,
+          88.2,
+          25.2
+        ],
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "vector",
+        "tol": 0.5,
+        "require": true
+      },
+      {
+        "id": "body_2_extent_mm",
+        "target": [
+          88.3,
+          88.2,
+          25.2
+        ],
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "vector",
+        "tol": 0.5,
+        "require": true
+      },
+      {
+        "id": "body_3_extent_mm",
+        "target": [
+          70.5,
+          71.1,
+          15.5
+        ],
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "vector",
+        "tol": 0.5,
+        "require": true
+      },
+      {
+        "id": "body_4_extent_mm",
+        "target": [
+          70.5,
+          71.1,
+          15.5
+        ],
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "vector",
+        "tol": 0.5,
+        "require": true
+      },
+      {
+        "id": "body_5_extent_mm",
+        "target": [
+          70.5,
+          71.1,
+          15.5
+        ],
+        "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+        "kind": "vector",
+        "tol": 0.5,
+        "require": true
+      },
+      {
+        "id": "slider_0_mm",
+        "target": 5.5,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "abs",
+        "tol": 0.1,
+        "require": true
+      },
+      {
+        "id": "slider_1_mm",
+        "target": 5.5,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "abs",
+        "tol": 0.1,
+        "require": true
+      },
+      {
+        "id": "slider_2_mm",
+        "target": 5.5,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "abs",
+        "tol": 0.1,
+        "require": true
+      }
+    ],
+    "stages": [
+      {
+        "id": "press_1",
+        "window": [
+          107,
+          144
+        ],
+        "tol_frames": 3,
+        "events": [
+          [
+            "L-left",
+            131
+          ]
+        ],
+        "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+        "response": [
+          {
+            "id": "press_1_triggers",
+            "target": [
+              0
+            ],
+            "source": "Observed press attempt. Hardware switch state unavailable.",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "press_2",
+        "window": [
+          145,
+          169
+        ],
+        "tol_frames": 3,
+        "events": [
+          [
+            "L-left",
+            158
+          ]
+        ],
+        "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+        "response": [
+          {
+            "id": "press_2_triggers",
+            "target": [
+              0
+            ],
+            "source": "Observed press attempt. Hardware switch state unavailable.",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "press_3",
+        "window": [
+          170,
+          193
+        ],
+        "tol_frames": 3,
+        "events": [
+          [
+            "L-left",
+            182
+          ]
+        ],
+        "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+        "response": [
+          {
+            "id": "press_3_triggers",
+            "target": [
+              0
+            ],
+            "source": "Observed press attempt. Hardware switch state unavailable.",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "press_4",
+        "window": [
+          194,
+          216
+        ],
+        "tol_frames": 3,
+        "events": [
+          [
+            "L-left",
+            205
+          ]
+        ],
+        "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+        "response": [
+          {
+            "id": "press_4_triggers",
+            "target": [
+              0
+            ],
+            "source": "Observed press attempt. Hardware switch state unavailable.",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "press_5",
+        "window": [
+          217,
+          241
+        ],
+        "tol_frames": 3,
+        "events": [
+          [
+            "L-left",
+            228
+          ]
+        ],
+        "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+        "response": [
+          {
+            "id": "press_5_triggers",
+            "target": [
+              0
+            ],
+            "source": "Observed press attempt. Hardware switch state unavailable.",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "press_6",
+        "window": [
+          242,
+          268
+        ],
+        "tol_frames": 3,
+        "events": [
+          [
+            "L-left",
+            256
+          ]
+        ],
+        "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+        "response": [
+          {
+            "id": "press_6_triggers",
+            "target": [
+              0
+            ],
+            "source": "Observed press attempt. Hardware switch state unavailable.",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "press_7",
+        "window": [
+          269,
+          302
+        ],
+        "tol_frames": 3,
+        "events": [
+          [
+            "L-left",
+            281
+          ]
+        ],
+        "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+        "response": [
+          {
+            "id": "press_7_triggers",
+            "target": [
+              0
+            ],
+            "source": "Observed press attempt. Hardware switch state unavailable.",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "press_8",
+        "window": [
+          303,
+          359
+        ],
+        "tol_frames": 3,
+        "events": [
+          [
+            "R-confirm",
+            325
+          ]
+        ],
+        "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+        "response": [
+          {
+            "id": "press_8_triggers",
+            "target": [
+              2
+            ],
+            "source": "Observed press attempt. Hardware switch state unavailable.",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "press_9",
+        "window": [
+          360,
+          423
+        ],
+        "tol_frames": 3,
+        "events": [
+          [
+            "L-middle",
+            395
+          ]
+        ],
+        "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+        "response": [
+          {
+            "id": "press_9_triggers",
+            "target": [
+              1
+            ],
+            "source": "Observed press attempt. Hardware switch state unavailable.",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          }
+        ]
+      },
+      {
+        "id": "press_10",
+        "window": [
+          424,
+          476
+        ],
+        "tol_frames": 3,
+        "events": [
+          [
+            "R-confirm",
+            452
+          ]
+        ],
+        "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+        "response": [
+          {
+            "id": "press_10_triggers",
+            "target": [
+              2
+            ],
+            "source": "Observed press attempt. Hardware switch state unavailable.",
+            "kind": "exact",
+            "tol": null,
+            "require": true
+          }
+        ]
+      }
+    ],
+    "protection": [
+      {
+        "id": "press_1_other_stroke_mm",
+        "target": 0.8,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 0.8,
+        "require": true
+      },
+      {
+        "id": "press_2_other_stroke_mm",
+        "target": 0.8,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 0.8,
+        "require": true
+      },
+      {
+        "id": "press_3_other_stroke_mm",
+        "target": 0.8,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 0.8,
+        "require": true
+      },
+      {
+        "id": "press_4_other_stroke_mm",
+        "target": 0.8,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 0.8,
+        "require": true
+      },
+      {
+        "id": "press_5_other_stroke_mm",
+        "target": 0.8,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 0.8,
+        "require": true
+      },
+      {
+        "id": "press_6_other_stroke_mm",
+        "target": 0.8,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 0.8,
+        "require": true
+      },
+      {
+        "id": "press_7_other_stroke_mm",
+        "target": 0.8,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 0.8,
+        "require": true
+      },
+      {
+        "id": "press_8_other_stroke_mm",
+        "target": 0.8,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 0.8,
+        "require": true
+      },
+      {
+        "id": "press_9_other_stroke_mm",
+        "target": 0.8,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 0.8,
+        "require": true
+      },
+      {
+        "id": "press_10_other_stroke_mm",
+        "target": 0.8,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 0.8,
+        "require": true
+      },
+      {
+        "id": "max_base_drift_mm",
+        "target": 3.0,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 3.0,
+        "require": true
+      },
+      {
+        "id": "max_digit_drift_mm",
+        "target": 1.0,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 1.0,
+        "require": true
+      },
+      {
+        "id": "max_tilt_deg",
+        "target": 4.0,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "max",
+        "tol": 4.0,
+        "require": true
+      },
+      {
+        "id": "outside_pad_events",
+        "target": 0,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      }
+    ],
+    "goal": [
+      {
+        "id": "sequence",
+        "target": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          2
+        ],
+        "source": "Observed load sequence, independently checked against the instruction",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      },
+      {
+        "id": "reset_after_each",
+        "target": true,
+        "source": "Engineering guard, not a real measurement",
+        "kind": "exact",
+        "tol": null,
+        "require": true
+      }
+    ],
+    "frames": 488,
+    "digit_colliders": [
+      2,
+      2
+    ],
+    "digit_labels": [
+      7,
+      1
+    ],
+    "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+    "instruction_sequence": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      2
+    ],
+    "instruction_supported": true,
+    "source_note": "All expected load peaks present"
+  },
+  "data": {
+    "case": "17-159",
+    "values": {
+      "sequence": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "max_base_drift_mm": 1.5817644721416912,
+      "max_digit_drift_mm": 0.00013328186780271398,
+      "max_tilt_deg": 2.608230443402195,
+      "reset_after_each": true,
+      "outside_pad_events": 0,
+      "press_1_triggers": [
+        0
+      ],
+      "press_1_other_stroke_mm": 0.0007589841901782294,
+      "press_2_triggers": [
+        0
+      ],
+      "press_2_other_stroke_mm": 0.0007589841901782294,
+      "press_3_triggers": [
+        0
+      ],
+      "press_3_other_stroke_mm": 0.0007589841901782294,
+      "press_4_triggers": [
+        0
+      ],
+      "press_4_other_stroke_mm": 0.0007589841901782294,
+      "press_5_triggers": [
+        0
+      ],
+      "press_5_other_stroke_mm": 0.0007589841901782294,
+      "press_6_triggers": [
+        0
+      ],
+      "press_6_other_stroke_mm": 0.0007589841901782294,
+      "press_7_triggers": [
+        0
+      ],
+      "press_7_other_stroke_mm": 0.0007589841901782294,
+      "press_8_triggers": [
+        2
+      ],
+      "press_8_other_stroke_mm": 0.0007589841901782294,
+      "press_9_triggers": [
+        1
+      ],
+      "press_9_other_stroke_mm": 0.0007608422047137009,
+      "press_10_triggers": [
+        2
+      ],
+      "press_10_other_stroke_mm": 0.0007506880574621466,
+      "dynamic_bodies": true,
+      "active_colliders": true,
+      "static_table": true,
+      "joint_topology": true,
+      "slider_0_mm": 5.499999970197678,
+      "slider_1_mm": 5.499999970197678,
+      "slider_2_mm": 5.499999970197678,
+      "body_0_extent_mm": [
+        88.30000087618828,
+        88.20000290870667,
+        25.200000032782555
+      ],
+      "body_1_extent_mm": [
+        88.30000087618828,
+        88.20000290870667,
+        25.200000032782555
+      ],
+      "body_2_extent_mm": [
+        88.30000087618828,
+        88.20000290870667,
+        25.200000032782555
+      ],
+      "body_3_extent_mm": [
+        70.50000131130219,
+        71.10000029206276,
+        15.49999974668026
+      ],
+      "body_4_extent_mm": [
+        70.50000131130219,
+        71.10000029206276,
+        15.49999974668026
+      ],
+      "body_5_extent_mm": [
+        70.50000131130219,
+        71.10000029206276,
+        15.49999974668026
+      ]
+    },
+    "events": {
+      "press_1": [
+        [
+          "L-left",
+          131.27970941874463
+        ]
+      ],
+      "press_2": [
+        [
+          "L-left",
+          157.91095740554601
+        ]
+      ],
+      "press_3": [
+        [
+          "L-left",
+          181.91784113082292
+        ]
+      ],
+      "press_4": [
+        [
+          "L-left",
+          204.59214259247682
+        ]
+      ],
+      "press_5": [
+        [
+          "L-left",
+          228.81572289858576
+        ]
+      ],
+      "press_6": [
+        [
+          "L-left",
+          256.55670112675347
+        ]
+      ],
+      "press_7": [
+        [
+          "L-left",
+          281.3057258751657
+        ]
+      ],
+      "press_8": [
+        [
+          "R-confirm",
+          324.63351760664165
+        ]
+      ],
+      "press_9": [
+        [
+          "L-middle",
+          394.2291285145429
+        ]
+      ],
+      "press_10": [
+        [
+          "R-confirm",
+          452.08607156213515
+        ]
+      ]
+    },
+    "diagnostics": {
+      "hit_frames": [
+        [
+          127.875,
+          0
+        ],
+        [
+          152.5,
+          0
+        ],
+        [
+          176.75,
+          0
+        ],
+        [
+          200.5,
+          0
+        ],
+        [
+          224.125,
+          0
+        ],
+        [
+          250.75,
+          0
+        ],
+        [
+          277.0,
+          0
+        ],
+        [
+          321.125,
+          2
+        ],
+        [
+          388.875,
+          1
+        ],
+        [
+          448.75,
+          2
+        ]
+      ],
+      "peak_stroke_mm": [
+        5.659512238232513,
+        5.6399677291836445,
+        5.639217987925727
+      ],
+      "command_sha256": "69500d9a945bc5235b287fec4da1ec8363a920c7a62a832d37aedde9af7bee91",
+      "action_source": "direct",
+      "frames": 488,
+      "tcp_peak_mm": 53.41556816961133,
+      "tcp_rms_mm": 18.51680291952062,
+      "tcp_peak_deg": 11.382031270436014,
+      "edited_fraction_vs_follower": 1.0,
+      "max_gap_change_mm": 81.61447767466306,
+      "params_sha256": "a6cda38f51c8f0091b6a368fd9c0bc8efc83ba8488a4a08964338464f7c20205",
+      "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+      "source": {
+        "states.npz": "acfff3b52478cddc2fe51689bce9933965abfe8100eeba1d2dcc8a7e3bd8341a",
+        "substeps.npz": "bd54a7a462c6c213ed9b78fcbec7a38bf815e37a9a66fca0a4f660c30485df90",
+        "construction.usdc": "27027892a1b06ae174bb488a06ea91f74a0c82963df412f15bf33106b2bf27ec"
+      }
+    }
+  },
+  "command_sha256": "69500d9a945bc5235b287fec4da1ec8363a920c7a62a832d37aedde9af7bee91",
+  "probes": [
+    {
+      "id": "press_1.travel",
+      "stage": "press_1",
+      "object": "left",
+      "kind": "min",
+      "value": 5.659512238232513,
+      "target": 2.7,
+      "tol": 1.35,
+      "unit": "mm",
+      "source": "Trigger threshold. No extra credit for pressing harder.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_1.reset",
+      "stage": "press_1",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.0007742510961493308,
+      "target": 0.0,
+      "tol": 0.8,
+      "unit": "mm",
+      "source": "Engineering end-of-window reset margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_1.drift",
+      "stage": "press_1",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.012564087610248444,
+      "target": 0.0,
+      "tol": 3.0,
+      "unit": "mm",
+      "source": "Free base stability margin from initial state",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_1.tilt",
+      "stage": "press_1",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.493717118567803,
+      "target": 0.0,
+      "tol": 4.0,
+      "unit": "deg",
+      "source": "Base tilt margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_1.duration",
+      "stage": "press_1",
+      "object": "left",
+      "kind": "abs",
+      "value": 279.1666666666667,
+      "target": 242.19303083184656,
+      "tol": 157.42547004070028,
+      "unit": "ms",
+      "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "press_2.travel",
+      "stage": "press_2",
+      "object": "left",
+      "kind": "min",
+      "value": 5.639368709151363,
+      "target": 2.7,
+      "tol": 1.35,
+      "unit": "mm",
+      "source": "Trigger threshold. No extra credit for pressing harder.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_2.reset",
+      "stage": "press_2",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.0007577050431261561,
+      "target": 0.0,
+      "tol": 0.8,
+      "unit": "mm",
+      "source": "Engineering end-of-window reset margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_2.drift",
+      "stage": "press_2",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.4147433753860226,
+      "target": 0.0,
+      "tol": 3.0,
+      "unit": "mm",
+      "source": "Free base stability margin from initial state",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_2.tilt",
+      "stage": "press_2",
+      "object": "left",
+      "kind": "abs",
+      "value": 1.1034788639075983,
+      "target": 0.0,
+      "tol": 4.0,
+      "unit": "deg",
+      "source": "Base tilt margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_2.duration",
+      "stage": "press_2",
+      "object": "left",
+      "kind": "abs",
+      "value": 404.1666666666667,
+      "target": 255.60928814624805,
+      "tol": 166.14603729506123,
+      "unit": "ms",
+      "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "press_3.travel",
+      "stage": "press_3",
+      "object": "left",
+      "kind": "min",
+      "value": 5.640766336409096,
+      "target": 2.7,
+      "tol": 1.35,
+      "unit": "mm",
+      "source": "Trigger threshold. No extra credit for pressing harder.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_3.reset",
+      "stage": "press_3",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.000752011199357947,
+      "target": 0.0,
+      "tol": 0.8,
+      "unit": "mm",
+      "source": "Engineering end-of-window reset margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_3.drift",
+      "stage": "press_3",
+      "object": "left",
+      "kind": "abs",
+      "value": 1.1195983758596517,
+      "target": 0.0,
+      "tol": 3.0,
+      "unit": "mm",
+      "source": "Free base stability margin from initial state",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_3.tilt",
+      "stage": "press_3",
+      "object": "left",
+      "kind": "abs",
+      "value": 1.914503642972598,
+      "target": 0.0,
+      "tol": 4.0,
+      "unit": "deg",
+      "source": "Base tilt margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_3.duration",
+      "stage": "press_3",
+      "object": "left",
+      "kind": "abs",
+      "value": 383.33333333333337,
+      "target": 277.9312711799605,
+      "tol": 180.65532626697433,
+      "unit": "ms",
+      "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "press_4.travel",
+      "stage": "press_4",
+      "object": "left",
+      "kind": "min",
+      "value": 5.630613002891305,
+      "target": 2.7,
+      "tol": 1.35,
+      "unit": "mm",
+      "source": "Trigger threshold. No extra credit for pressing harder.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_4.reset",
+      "stage": "press_4",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.0007622490636486008,
+      "target": 0.0,
+      "tol": 0.8,
+      "unit": "mm",
+      "source": "Engineering end-of-window reset margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_4.drift",
+      "stage": "press_4",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.13212105708597868,
+      "target": 0.0,
+      "tol": 3.0,
+      "unit": "mm",
+      "source": "Free base stability margin from initial state",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_4.tilt",
+      "stage": "press_4",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.7007676968267151,
+      "target": 0.0,
+      "tol": 4.0,
+      "unit": "deg",
+      "source": "Base tilt margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_4.duration",
+      "stage": "press_4",
+      "object": "left",
+      "kind": "abs",
+      "value": 329.1666666666667,
+      "target": 246.36422364303505,
+      "tol": 160.1367453679728,
+      "unit": "ms",
+      "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "press_5.travel",
+      "stage": "press_5",
+      "object": "left",
+      "kind": "min",
+      "value": 5.647262147312722,
+      "target": 2.7,
+      "tol": 1.35,
+      "unit": "mm",
+      "source": "Trigger threshold. No extra credit for pressing harder.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_5.reset",
+      "stage": "press_5",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.0007420123394928795,
+      "target": 0.0,
+      "tol": 0.8,
+      "unit": "mm",
+      "source": "Engineering end-of-window reset margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_5.drift",
+      "stage": "press_5",
+      "object": "left",
+      "kind": "abs",
+      "value": 1.5817644721416912,
+      "target": 0.0,
+      "tol": 3.0,
+      "unit": "mm",
+      "source": "Free base stability margin from initial state",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_5.tilt",
+      "stage": "press_5",
+      "object": "left",
+      "kind": "abs",
+      "value": 2.608230443402195,
+      "target": 0.0,
+      "tol": 4.0,
+      "unit": "deg",
+      "source": "Base tilt margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_5.duration",
+      "stage": "press_5",
+      "object": "left",
+      "kind": "abs",
+      "value": 354.1666666666667,
+      "target": 276.07411778096116,
+      "tol": 179.44817655762475,
+      "unit": "ms",
+      "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "press_6.travel",
+      "stage": "press_6",
+      "object": "left",
+      "kind": "min",
+      "value": 5.635670687831863,
+      "target": 2.7,
+      "tol": 1.35,
+      "unit": "mm",
+      "source": "Trigger threshold. No extra credit for pressing harder.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_6.reset",
+      "stage": "press_6",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.0007447993984689681,
+      "target": 0.0,
+      "tol": 0.8,
+      "unit": "mm",
+      "source": "Engineering end-of-window reset margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_6.drift",
+      "stage": "press_6",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.30940318700288616,
+      "target": 0.0,
+      "tol": 3.0,
+      "unit": "mm",
+      "source": "Free base stability margin from initial state",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_6.tilt",
+      "stage": "press_6",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.4948405037370152,
+      "target": 0.0,
+      "tol": 4.0,
+      "unit": "deg",
+      "source": "Base tilt margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_6.duration",
+      "stage": "press_6",
+      "object": "left",
+      "kind": "abs",
+      "value": 466.6666666666667,
+      "target": 364.88076128935535,
+      "tol": 237.17249483808098,
+      "unit": "ms",
+      "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "press_7.travel",
+      "stage": "press_7",
+      "object": "left",
+      "kind": "min",
+      "value": 5.634356190811417,
+      "target": 2.7,
+      "tol": 1.35,
+      "unit": "mm",
+      "source": "Trigger threshold. No extra credit for pressing harder.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_7.reset",
+      "stage": "press_7",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.0007465498720366079,
+      "target": 0.0,
+      "tol": 0.8,
+      "unit": "mm",
+      "source": "Engineering end-of-window reset margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_7.drift",
+      "stage": "press_7",
+      "object": "left",
+      "kind": "abs",
+      "value": 0.8430480967257922,
+      "target": 0.0,
+      "tol": 3.0,
+      "unit": "mm",
+      "source": "Free base stability margin from initial state",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_7.tilt",
+      "stage": "press_7",
+      "object": "left",
+      "kind": "abs",
+      "value": 1.7675416217825466,
+      "target": 0.0,
+      "tol": 4.0,
+      "unit": "deg",
+      "source": "Base tilt margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_7.duration",
+      "stage": "press_7",
+      "object": "left",
+      "kind": "abs",
+      "value": 325.0,
+      "target": 250.94530187073667,
+      "tol": 163.11444621597883,
+      "unit": "ms",
+      "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "press_8.travel",
+      "stage": "press_8",
+      "object": "confirm",
+      "kind": "min",
+      "value": 5.595915660738937,
+      "target": 2.7,
+      "tol": 1.35,
+      "unit": "mm",
+      "source": "Trigger threshold. No extra credit for pressing harder.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_8.reset",
+      "stage": "press_8",
+      "object": "confirm",
+      "kind": "abs",
+      "value": 0.0007608422047137009,
+      "target": 0.0,
+      "tol": 0.8,
+      "unit": "mm",
+      "source": "Engineering end-of-window reset margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_8.drift",
+      "stage": "press_8",
+      "object": "confirm",
+      "kind": "abs",
+      "value": 0.5241982425056173,
+      "target": 0.0,
+      "tol": 3.0,
+      "unit": "mm",
+      "source": "Free base stability margin from initial state",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_8.tilt",
+      "stage": "press_8",
+      "object": "confirm",
+      "kind": "abs",
+      "value": 1.1982945612365319,
+      "target": 0.0,
+      "tol": 4.0,
+      "unit": "deg",
+      "source": "Base tilt margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_8.duration",
+      "stage": "press_8",
+      "object": "confirm",
+      "kind": "abs",
+      "value": 283.3333333333333,
+      "target": 241.2074451944894,
+      "tol": 156.78483937641812,
+      "unit": "ms",
+      "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "press_9.travel",
+      "stage": "press_9",
+      "object": "middle",
+      "kind": "min",
+      "value": 5.6399677291836445,
+      "target": 2.7,
+      "tol": 1.35,
+      "unit": "mm",
+      "source": "Trigger threshold. No extra credit for pressing harder.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_9.reset",
+      "stage": "press_9",
+      "object": "middle",
+      "kind": "abs",
+      "value": 0.0007506880574621466,
+      "target": 0.0,
+      "tol": 0.8,
+      "unit": "mm",
+      "source": "Engineering end-of-window reset margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_9.drift",
+      "stage": "press_9",
+      "object": "middle",
+      "kind": "abs",
+      "value": 0.49053010535346303,
+      "target": 0.0,
+      "tol": 3.0,
+      "unit": "mm",
+      "source": "Free base stability margin from initial state",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_9.tilt",
+      "stage": "press_9",
+      "object": "middle",
+      "kind": "abs",
+      "value": 1.142948928639695,
+      "target": 0.0,
+      "tol": 4.0,
+      "unit": "deg",
+      "source": "Base tilt margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_9.duration",
+      "stage": "press_9",
+      "object": "middle",
+      "kind": "abs",
+      "value": 387.5,
+      "target": 317.86141328431654,
+      "tol": 206.60991863480575,
+      "unit": "ms",
+      "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+      "origin": "proxy",
+      "required": false
+    },
+    {
+      "id": "press_10.travel",
+      "stage": "press_10",
+      "object": "confirm",
+      "kind": "min",
+      "value": 5.639217987925727,
+      "target": 2.7,
+      "tol": 1.35,
+      "unit": "mm",
+      "source": "Trigger threshold. No extra credit for pressing harder.",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_10.reset",
+      "stage": "press_10",
+      "object": "confirm",
+      "kind": "abs",
+      "value": 0.0007422425784003946,
+      "target": 0.0,
+      "tol": 0.8,
+      "unit": "mm",
+      "source": "Engineering end-of-window reset margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_10.drift",
+      "stage": "press_10",
+      "object": "confirm",
+      "kind": "abs",
+      "value": 1.243727627610236,
+      "target": 0.0,
+      "tol": 3.0,
+      "unit": "mm",
+      "source": "Free base stability margin from initial state",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_10.tilt",
+      "stage": "press_10",
+      "object": "confirm",
+      "kind": "abs",
+      "value": 2.111747018397089,
+      "target": 0.0,
+      "tol": 4.0,
+      "unit": "deg",
+      "source": "Base tilt margin",
+      "origin": "guard",
+      "required": false
+    },
+    {
+      "id": "press_10.duration",
+      "stage": "press_10",
+      "object": "confirm",
+      "kind": "abs",
+      "value": 262.5,
+      "target": 218.28026258700675,
+      "tol": 141.88217068155438,
+      "unit": "ms",
+      "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+      "origin": "proxy",
+      "required": false
+    }
+  ],
+  "diagnostics": {
+    "presses": {
+      "press_1": {
+        "button": "left",
+        "attempt_frame": 131,
+        "offset_mm": 6.528,
+        "target_contacts": [
+          [
+            "L-left",
+            131.27970941874463
+          ]
+        ],
+        "max_stroke_mm": 5.6595,
+        "triggered": [
+          0
+        ],
+        "reset_mm": 0.0008,
+        "simulated_impulse_magnitudes_Ns": 6.549397,
+        "load_width_ms": 242.193,
+        "contact_ms": 279.167,
+        "base_shift_mm": [
+          0.0,
+          -0.0,
+          -0.0
+        ]
+      },
+      "press_2": {
+        "button": "left",
+        "attempt_frame": 158,
+        "offset_mm": 11.179,
+        "target_contacts": [
+          [
+            "L-left",
+            157.91095740554601
+          ]
+        ],
+        "max_stroke_mm": 5.6394,
+        "triggered": [
+          0
+        ],
+        "reset_mm": 0.0008,
+        "simulated_impulse_magnitudes_Ns": 7.697977,
+        "load_width_ms": 255.609,
+        "contact_ms": 404.167,
+        "base_shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "press_3": {
+        "button": "left",
+        "attempt_frame": 182,
+        "offset_mm": 3.478,
+        "target_contacts": [
+          [
+            "L-left",
+            181.91784113082292
+          ]
+        ],
+        "max_stroke_mm": 5.6408,
+        "triggered": [
+          0
+        ],
+        "reset_mm": 0.0008,
+        "simulated_impulse_magnitudes_Ns": 9.268929,
+        "load_width_ms": 277.931,
+        "contact_ms": 383.333,
+        "base_shift_mm": [
+          -0.029,
+          -0.025,
+          0.0
+        ]
+      },
+      "press_4": {
+        "button": "left",
+        "attempt_frame": 205,
+        "offset_mm": 9.306,
+        "target_contacts": [
+          [
+            "L-left",
+            204.59214259247682
+          ]
+        ],
+        "max_stroke_mm": 5.6306,
+        "triggered": [
+          0
+        ],
+        "reset_mm": 0.0008,
+        "simulated_impulse_magnitudes_Ns": 7.404888,
+        "load_width_ms": 246.364,
+        "contact_ms": 329.167,
+        "base_shift_mm": [
+          -0.0,
+          0.0,
+          -0.0
+        ]
+      },
+      "press_5": {
+        "button": "left",
+        "attempt_frame": 228,
+        "offset_mm": 6.361,
+        "target_contacts": [
+          [
+            "L-left",
+            228.81572289858576
+          ]
+        ],
+        "max_stroke_mm": 5.6473,
+        "triggered": [
+          0
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 8.664781,
+        "load_width_ms": 276.074,
+        "contact_ms": 354.167,
+        "base_shift_mm": [
+          -0.024,
+          -0.059,
+          -0.0
+        ]
+      },
+      "press_6": {
+        "button": "left",
+        "attempt_frame": 256,
+        "offset_mm": 2.602,
+        "target_contacts": [
+          [
+            "L-left",
+            256.55670112675347
+          ]
+        ],
+        "max_stroke_mm": 5.6357,
+        "triggered": [
+          0
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 11.121534,
+        "load_width_ms": 364.881,
+        "contact_ms": 466.667,
+        "base_shift_mm": [
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "press_7": {
+        "button": "left",
+        "attempt_frame": 281,
+        "offset_mm": 6.426,
+        "target_contacts": [
+          [
+            "L-left",
+            281.3057258751657
+          ]
+        ],
+        "max_stroke_mm": 5.6344,
+        "triggered": [
+          0
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 7.543164,
+        "load_width_ms": 250.945,
+        "contact_ms": 325.0,
+        "base_shift_mm": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "press_8": {
+        "button": "confirm",
+        "attempt_frame": 325,
+        "offset_mm": 3.848,
+        "target_contacts": [
+          [
+            "R-confirm",
+            324.63351760664165
+          ]
+        ],
+        "max_stroke_mm": 5.5959,
+        "triggered": [
+          2
+        ],
+        "reset_mm": 0.0008,
+        "simulated_impulse_magnitudes_Ns": 3.15827,
+        "load_width_ms": 241.207,
+        "contact_ms": 283.333,
+        "base_shift_mm": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      },
+      "press_9": {
+        "button": "middle",
+        "attempt_frame": 395,
+        "offset_mm": 12.861,
+        "target_contacts": [
+          [
+            "L-middle",
+            394.2291285145429
+          ]
+        ],
+        "max_stroke_mm": 5.64,
+        "triggered": [
+          1
+        ],
+        "reset_mm": 0.0008,
+        "simulated_impulse_magnitudes_Ns": 11.828409,
+        "load_width_ms": 317.861,
+        "contact_ms": 387.5,
+        "base_shift_mm": [
+          -0.017,
+          -0.005,
+          -0.0
+        ]
+      },
+      "press_10": {
+        "button": "confirm",
+        "attempt_frame": 452,
+        "offset_mm": 2.924,
+        "target_contacts": [
+          [
+            "R-confirm",
+            452.08607156213515
+          ]
+        ],
+        "max_stroke_mm": 5.6392,
+        "triggered": [
+          2
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 4.718969,
+        "load_width_ms": 218.28,
+        "contact_ms": 262.5,
+        "base_shift_mm": [
+          -0.008,
+          -0.008,
+          0.0
+        ]
+      }
+    },
+    "source_supported": true,
+    "max_drift_by_button_mm": [
+      1.582,
+      0.491,
+      1.244
+    ],
+    "max_tilt_by_button_deg": [
+      2.608,
+      1.143,
+      2.112
+    ]
+  }
+}

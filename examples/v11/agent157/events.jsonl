@@ -1,0 +1,10 @@
+{"time": 1798081701.0300627, "event": "physical_trials", "ids": ["nominal-ep157"]}
+{"time": 1798081710.9565246, "event": "physical_trials", "ids": ["geometry-expert-1-sweep-ep157"]}
+{"time": 1798081725.5717118, "event": "physical_trials", "ids": ["geometry-expert-1-refine-ep157"]}
+{"time": 1798081736.0068848, "event": "agent_round", "role": "expert", "round": 1, "scope": {"expert-1": [157]}}
+{"time": 1798081771.9336748, "event": "physical_trials", "ids": ["expert-1-r1-m1-ep157", "expert-1-r1-m2-ep157"]}
+{"time": 1798081790.0037675, "event": "agent_round", "role": "expert", "round": 2, "scope": {"expert-1": [157]}}
+{"time": 1798081827.5938122, "event": "physical_trials", "ids": ["expert-1-r2-m1-ep157"]}
+{"time": 1798081836.0263505, "event": "selected", "agent": "expert-1", "passed": 1, "index": 2}
+{"time": 1798081836.160871, "event": "frozen", "receipt": "31aa5f7e95a9c2487ec99c863ff130022c120fec657f5287b1d4bccf5e3e01d1"}
+{"time": 1798081836.3059506, "event": "completed", "n": 6}

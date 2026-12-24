@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flexible cable and handover · RoboDojo 20 / 238</title>
+<style>
+:root{color-scheme:dark;--page:#08151f;--tile:#102531;--line:#294552;--ink:#e5f0f2;--dim:#a3bac8;--mint:#69e0c2;--blue:#97b9e5;--warn:#ffc181}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1460px;margin:0 auto;padding:16px 22px 30px}header,.row,.bar,.tabs,.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header,.row{justify-content:space-between}header{margin-bottom:14px}h1,h2,p{margin:0}h1{font-size:24px;letter-spacing:.02em}h2{font-size:18px}p,small{color:var(--dim)}small{font-size:13px}.brand{font-size:12px;letter-spacing:.16em;color:var(--mint);font-weight:650}button,select{font:inherit;cursor:pointer;color:var(--ink);padding:7px 13px;border:1px solid var(--line);background:var(--tile);border-radius:7px}button:hover,button:focus-visible,select:focus-visible{border-color:var(--mint)}button.current,#play{color:#061e24;background:var(--mint);border-color:var(--mint);font-weight:650}.tabs{gap:6px}video{width:100%;display:block;background:#091a27;aspect-ratio:1876/936;object-fit:contain;border:1px solid var(--line);border-radius:10px}input{accent-color:var(--mint)}input[type=range]{width:100%;margin:14px 0 10px;cursor:pointer}.bar{justify-content:space-between}.controls{gap:6px}#times{font:600 16px ui-monospace,monospace;color:var(--mint)}#phase{font-weight:600}#picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(93px,1fr));gap:6px;margin:12px 0 24px}#picks button{font-size:14px;min-width:0;padding:6px 0}#picks span{display:block;font-size:12px;opacity:.8}.ledger{border-top:1px solid var(--line);padding-top:16px}.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}.card{border:1px solid var(--line);background:var(--tile);border-radius:9px;padding:14px;min-width:0}#matrix{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:4px;font-size:13px;align-items:center;text-align:center}#matrix button{padding:6px 0;border-radius:5px;color:var(--mint);background:#163e3c;border-color:transparent}#matrix button.guard{color:var(--blue);background:#1c344b}#matrix button.bad{color:var(--warn);background:#513328}#matrix button.selected{border-color:white}#matrix .title{text-align:left;padding-left:5px}.active{color:var(--mint)}.note{font-size:13px;margin-top:9px}.checks{display:grid;gap:4px;max-height:312px;overflow:auto;margin-top:6px}.checks button{text-align:left;padding:7px 8px;font-size:13px;background:#0b1f2b}.checks b{color:var(--mint)}.checks .bad b{color:var(--warn)}.checks small{display:block}.summary{margin:14px 0;color:var(--dim);font-size:14px}.meta{color:var(--blue);font-size:14px;margin:7px 0}footer{padding-top:18px;border-top:1px solid var(--line);margin-top:18px;color:var(--dim);font-size:13px}
+@media(max-width:850px){main{padding:12px 10px}.layout{grid-template-columns:1fr}#picks{grid-template-columns:repeat(3,1fr)}.card{padding:8px}.tabs button{font-size:13px;padding:7px 9px}#matrix{font-size:11px;gap:3px}#matrix .title{padding:0}h1{font-size:21px}.bar button,.bar select{font-size:13px;padding:6px 10px}.controls{gap:4px}}
+</style><main>
+<header><div><div class="brand">ROBODOJO 20 / EPISODE 238</div><h1>Flexible cable and two-arm handover</h1></div><div class="tabs">
+<button id="cable" class="current">Cable stiffness</button><button id="compare">Real and simulated</button><button id="probe">Cable probe</button><button id="controls">Control variants</button><button id="home">Return home</button></div></header>
+<video id="v" playsinline muted preload="auto"></video>
+<input aria-label="Frame" type="range" min="0" max="693" step="1" value="415" id="time">
+<div class="bar"><div class="controls"><button id="start">Restart</button><button id="play">Play</button><button id="prev">← Prev</button><button id="next">Next →</button><select id="rate" aria-label="Speed"><option value=".25">0.25 ×</option><option value=".5">0.5 ×</option><option value="1" selected>1 ×</option><option value="2">2 ×</option></select><button id="full">Full screen</button></div><span id="phase"></span><span id="times"></span></div>
+<p id="caption" class="note"></p><div id="picks"></div>
+<section class="ledger"><div class="row"><h2>Stage checks</h2><div class="controls"><small>View log</small><select id="run" aria-label="Run to inspect"></select></div></div>
+<p class="summary" id="summary"></p><div class="layout"><div class="card"><div id="matrix"></div>
+<p class="note">Real indicates visual or joint evidence. Guard tests a simulation constraint. Orange numbers mark the first mismatch frame. Select a cell to see the metrics.</p></div>
+<div><div class="card"><h2 id="selection"></h2><div class="meta" id="bounds"></div><div class="checks" id="checks"></div></div>
+<div class="card" style="margin-top:12px"><h2>Cable shape and free-end error</h2><div id="plot"></div><p class="note">Click a bar to jump to an observation. Cyan shows bidirectional mean cable distance in mm. Orange shows endpoint error in mm. Acceptance uses F252, F415 and F693. Additional observations at F210 and F346 still show large errors.</p></div></div></div></section>
+<footer>Space toggles play and arrows step by frame. The cable projection includes hidden sections. Orange traces appear only at annotated frames. The probe experiment runs on its own clock.<br>Unpowered mechanical simulation only. Peak left and right TCP corrections from measured joints are 106.3 and 40.6 mm. Real insertion depth, seating gap and permissible strip travel are unknown. The return is simulated only. No official score.<br>SE3 Labs · real-robodojo-teleop-500 · CC BY 4.0 / I2RT YAM · MIT / Isaac Sim 5.0 · PhysX 240 Hz</footer>
+</main><script>
+const data=EMBED_AUDITS, clips=EMBED_MEDIA
+const $=id=>document.getElementById(id),v=$('v'),slider=$('time'),sources={},picks=data.stages.map(s=>s.jump),objs=['Strip','Cable','Free end','Adapter']
+let movie='cable',frame=415,log='final',cell=25,lastStage=-1
+const captions={cable:'Top left shows the recording. Top center adds a cyan simulation overlay. Bottom row from left to right shows lower stiffness, higher stiffness and a raised wrist skipping the first push.',compare:'The lower right view changes by stage. At F470 both hands touch. Check socket 3 in the left wrist view at F693.',controls:'All four controls share the initial state. Only the lower right adds left wrist alignment and insertion corrections.',probe:'In this separate test the left probes touch only the cable. The top strip moves about 49.5 mm and the lower plug moves up to 339 mm. Raising the right probes 35 mm prevents contact.',home:'Simulation adds 108 frames after F693. The initial follower pose defines home.'}
+function jump(n){
+ v.pause();frame=Math.min(+slider.max,Math.max(+slider.min,Math.round(n)))
+ v.currentTime=(frame-(+slider.min)+.18)/30;update()
+}
+function seek(n,wire=false){
+ if(movie==='probe'||movie==='home'||wire&&movie!=='cable')show(wire?'cable':'compare',n)
+ else jump(n)
+}
+function show(k,n=frame){
+ movie=k;v.pause();lastStage=-1
+ for(let t of Object.keys(clips))$(t).classList.toggle('current',k===t)
+ slider.min=k==='home'?663:0;slider.max=k==='probe'?150:k==='home'?801:693
+ $('caption').textContent=captions[k]
+ if(!sources[k]){
+  let s=atob(clips[k]),arr=new Uint8Array(s.length)
+  for(let i=0;i<s.length;i++)arr[i]=s.charCodeAt(i)
+  sources[k]=URL.createObjectURL(new Blob([arr],{type:'video/mp4'}));clips[k]=''
+ }
+ v.onloadedmetadata=()=>{v.playbackRate=+$('rate').value;jump(n)}
+ v.src=sources[k]
+}
+function update(){
+ slider.value=frame
+ let si=data.stages.findIndex(x=>x.begin<=frame&&frame<=x.end)
+ let stage=movie==='probe'?'Separate cable probe':si<0?'Simulated return':data.stages[si].label
+ $('phase').textContent=stage
+ Array.from($('picks').children).forEach((b,j)=>b.classList.toggle('current',movie!=='probe'&&si===j))
+ $('times').textContent='F '+String(frame).padStart(3,'0')+' / '+slider.max+' · '+(frame/30).toFixed(2)+' s'
+}
+function tick(){if(!v.paused&&!v.seeking){frame=Math.min(+slider.max,+slider.min+Math.floor(v.currentTime*30));update()}requestAnimationFrame(tick)}
+function play(){if(!v.paused)v.pause();else{if(frame>=+slider.max)jump(+slider.min);v.play()}}
+for(let k of Object.keys(clips))$(k).onclick=()=>show(k,k==='probe'?110:k==='home'?693:movie==='probe'?415:Math.min(frame,693))
+v.onplay=()=>$('play').textContent='Pause';v.onpause=()=>$('play').textContent='Play';v.onended=()=>{frame=+slider.max;update()}
+$('rate').onchange=e=>v.playbackRate=Number(e.target.value)
+$('start').onclick=()=>{jump(+slider.min);v.play()};$('play').onclick=play;v.onclick=play;$('prev').onclick=()=>jump(frame-1);$('next').onclick=()=>jump(frame+1)
+$('full').onclick=()=>{if(v.requestFullscreen){v.controls=true;v.requestFullscreen()}}
+document.onfullscreenchange=()=>v.controls=!!document.fullscreenElement
+slider.oninput=()=>jump(+slider.value)
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return
+ if(['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(e.key===' ')play();else $(e.key==='ArrowLeft'?'prev':'next').click()}})
+for(let [i,s] of data.stages.entries()){
+ let b=document.createElement('button');b.innerHTML=s.label+'<span>'+s.begin+' – '+s.end+'</span>'
+ b.onclick=()=>{seek(picks[i]);choose(i*4+([0,1,2,5].includes(i)?1:3),false)};$('picks').append(b)
+}
+const names={raw:'Leader commands',state:'Measured joints',grip:'Preload only',push:'Add left wrist push',pass:'Add right grasp and handover',final:'Final correction',soft:'0.1× stiffness',stiff:'2× stiffness',skip:'Lift wrist, skip first push',open:'Keep right gripper open'}
+for(let k in names)if(data.audits[k])$('run').add(new Option(names[k],k))
+$('run').value=log;$('run').onchange=e=>{log=e.target.value;matrix()}
+function fmt(x){return Number(x).toFixed(2).replace(/\.00$/,'')}
+const fields={grip:'Hands holding',right_grasp:'Right grasp',left_grasp:'Left grasp',arm_hit:'Robot contact',drift_mm:'Drift mm',tilt_deg:'Tilt °',center_error_mm:'Center error mm',yaw_error_deg:'Yaw error °',line_error_mm:'Cable error mm',end_error_mm:'End error mm',anchor_gap_mm:'Joint gap mm',max_bend_deg:'Peak bend °',min_z_mm:'Minimum Z mm',min_y_mm:'Near end Y mm',z_mm:'Center Z mm',speed_mm_s:'Speed mm/s',seated:'Simulated seating',nearest:'Nearest socket'}
+function choose(index,go){
+ cell=index
+ let rec=data.audits[log].rows[index],si=Math.floor(index/4),st=data.stages[si]
+ document.querySelectorAll('#matrix button').forEach((b,j)=>b.classList.toggle('selected',j===index))
+ $('selection').textContent=st.label+' / '+objs[index%4]+' · '+(rec.bad?'Mismatch':rec.real?'Real evidence':'Guard only')
+ $('bounds').textContent='Entry → exit XY  '+rec.xy0.map(fmt).join(', ')+' → '+rec.xy1.map(fmt).join(', ')+' mm · '+(index%4===1?'Peak bend ':'Peak tilt ')+fmt(rec.tilt)+'°'
+ $('checks').textContent=''
+ for(let t of rec.checks.slice().sort((a,b)=>(b.bad_samples>0)-(a.bad_samples>0)||Number(b.source.startsWith('Real'))-Number(a.source.startsWith('Real')))){
+  let b=document.createElement('button');b.className=t.bad_samples?'bad':''
+  b.innerHTML='<b>'+fields[t.metric]+' F '+[...new Set(t.window)].join('–')+'</b> Observed '+[...new Set(t.observed.map(fmt))].join('–')+' Required '+[...new Set(t.expected.map(fmt))].join('–')+'<small>'+t.source+'</small>'
+  b.onclick=()=>seek(t.first_mismatch??t.window[0]);$('checks').append(b)
+ }
+ if(go)seek(rec.bad?+rec.first:picks[si])
+}
+function matrix(){
+ let a=data.audits[log],r=a.summary,l=r.ledger
+ $('summary').textContent=names[log]+' · '+l.checked+' / 52 checks passed · '+l.observed+' with real evidence · '+(52-l.observed)+' guards only · '+(r.accepted?'All criteria met':'Some criteria unmet')+' · Selecting a run leaves the video unchanged'
+ let m=$('matrix');m.innerHTML=['Stage',...objs].map(x=>'<span>'+x+'</span>').join('')
+ a.rows.forEach((rec,i)=>{
+  if(i%4===0){let s=document.createElement('span');s.className='title';s.textContent=data.stages[Math.floor(i/4)].label;m.append(s)}
+  let b=document.createElement('button');b.className=rec.bad?'bad':rec.real?'':'guard';b.textContent=rec.bad?'F'+rec.first:rec.real?'Real':'Guard';b.onclick=()=>choose(i,true);m.append(b)
+ })
+ choose(cell,false)
+ let plot=$('plot');plot.innerHTML=''
+ let M=Math.max(45,...r.anchors.map(p=>Math.max(p.plug_xy_mm,p.wire_mean_mm)))
+ for(let p of r.anchors.slice(1)){
+  let b=document.createElement('button');b.style='display:grid;grid-template-columns:3.5em 1fr 7em;align-items:center;width:100%;font-size:12px;padding:3px;border:0;text-align:left'
+  b.innerHTML='<span>F '+p.frame+'</span><div><div style="height:4px;margin:2px;background:#65dfc2;width:'+p.wire_mean_mm*100/M+'%"></div><div style="height:4px;margin:2px;background:#f6b66d;width:'+p.plug_xy_mm*100/M+'%"></div></div><span style="text-align:right">'+p.wire_mean_mm.toFixed(1)+' / '+p.plug_xy_mm.toFixed(1)+'</span>'
+  b.onclick=()=>seek(p.frame,true);plot.append(b)
+ }
+}
+matrix();show('cable');tick()
+</script></html>

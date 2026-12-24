@@ -1,0 +1,44 @@
+{
+  "layout": [
+    [
+      399.0,
+      329.3,
+      0.4,
+      0.0
+    ],
+    [
+      600.0,
+      341.7,
+      0.4,
+      0.0
+    ],
+    [
+      815.7,
+      326.7,
+      0.4,
+      0.0
+    ],
+    [
+      390.3,
+      508.2,
+      0.4,
+      0.0
+    ],
+    [
+      588.8,
+      506.7,
+      0.4,
+      0.0
+    ]
+  ],
+  "table_mm": 10.0,
+  "model": {
+    "stiffness": 455,
+    "damping": 4.4,
+    "base_mu": 1.12,
+    "cap_mu": 0.5,
+    "base_mass": 0.132,
+    "cap_mass": 0.019
+  },
+  "evidence": "E196. Static fit from registered overhead F0 centers, 240 Hz measured FK sweep and J2 minus J3 load peaks. Minimize short travel, hard stops, late release and early contact on the sampled hulls. Use the shared spring hypothesis near 1.29 N net at actuation. All robot and solver inputs remain locked."
+}

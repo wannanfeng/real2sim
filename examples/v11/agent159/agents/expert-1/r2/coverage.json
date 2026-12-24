@@ -1,0 +1,211 @@
+{
+  "links": [
+    {
+      "parameter": "stiffness",
+      "window": "E159.5",
+      "stage": "press_5",
+      "object": "left",
+      "channel": "effort",
+      "measured": {
+        "j2_minus_j3_max_Nm": -7.839,
+        "peak_frame": 228,
+        "range_Nm": 10.9306
+      },
+      "prior": "P.stiffness",
+      "prediction": "Retain 455 N/m. Reducing stiffness to 420 N/m changed travel from 2.7155 to 2.7150 mm. Expect the height adjustment to provide more travel."
+    },
+    {
+      "parameter": "damping",
+      "window": "E159.6",
+      "stage": "press_6",
+      "object": "left",
+      "channel": "velocity",
+      "measured": {
+        "speed_rms_rad_s": 0.06174,
+        "max_abs_rad_s": 0.2627
+      },
+      "prior": "P.damping",
+      "prediction": "Retain 4.4 N s/m and expect reset below 0.8 mm with separate contact matches for presses 6 and 7."
+    },
+    {
+      "parameter": "base_mu",
+      "window": "E159.9",
+      "stage": "press_9",
+      "object": "middle",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.13823,
+        "grip_min_01": 0.025,
+        "grip_max_01": 0.0271
+      },
+      "prior": "P.base_mu",
+      "prediction": "Retain 1.12 and expect middle drift below 3 mm. The sliding analogue cannot establish the actual material pair."
+    },
+    {
+      "parameter": "cap_mu",
+      "window": "E159.9",
+      "stage": "press_9",
+      "object": "middle",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.13823,
+        "grip_min_01": 0.025,
+        "grip_max_01": 0.0271
+      },
+      "prior": "P.cap_mu",
+      "prediction": "Retain 0.5. The fixed grip coefficient of 1.32 should dominate the maximum friction combination during eccentric contact."
+    },
+    {
+      "parameter": "base_mass",
+      "window": "E159.8",
+      "stage": "press_8",
+      "object": "confirm",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.28639,
+        "grip_min_01": 0.0234,
+        "grip_max_01": 0.0237
+      },
+      "prior": "P.base_mass",
+      "prediction": "Retain 0.132 kg and expect confirm tilt below 4 degrees. Both passing trials showed less than 1 degree."
+    },
+    {
+      "parameter": "cap_mass",
+      "window": "E159.5",
+      "stage": "press_5",
+      "object": "left",
+      "channel": "effort",
+      "measured": {
+        "j2_minus_j3_max_Nm": -7.839,
+        "peak_frame": 228,
+        "range_Nm": 10.9306
+      },
+      "prior": "P.cap_mass",
+      "prediction": "Retain 0.019 kg. Spring preload of 0.25025 N exceeds approximately 0.186 N cap weight and should permit reset below 0.8 mm."
+    },
+    {
+      "parameter": "table_mm",
+      "window": "E159.5",
+      "stage": "press_5",
+      "object": "left",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.01856,
+        "grip_min_01": 0.0249,
+        "grip_max_01": 0.0271
+      },
+      "prior": "P.table_mm",
+      "prediction": "Raise the complete station to +7.02 mm. Predict approximately 2.725 mm press 5 travel while retaining separate matches near frames 257 and 281."
+    },
+    {
+      "parameter": "left_dx_mm",
+      "window": "E159.4",
+      "stage": "press_4",
+      "object": "left",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.01651,
+        "grip_min_01": 0.0254,
+        "grip_max_01": 0.0269
+      },
+      "prior": "P.left_dx_mm",
+      "prediction": "Keep -3 mm from F0. The 381.6 mm center remains between the opposing press 1 and press 4 TCP positions. Both should trigger."
+    },
+    {
+      "parameter": "left_dy_mm",
+      "window": "E159.7",
+      "stage": "press_7",
+      "object": "left",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.12634,
+        "grip_min_01": 0.0251,
+        "grip_max_01": 0.027
+      },
+      "prior": "P.left_dy_mm",
+      "prediction": "Keep +8 mm from F0. Despite the press 7 low-pad Y coordinates near 322.5 mm, expect independent engagement near frame 281."
+    },
+    {
+      "parameter": "middle_dx_mm",
+      "window": "E159.9",
+      "stage": "press_9",
+      "object": "middle",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.13823,
+        "grip_min_01": 0.025,
+        "grip_max_01": 0.0271
+      },
+      "prior": "P.middle_dx_mm",
+      "prediction": "Keep +9 mm from F0. The 616.5 mm center preserves eccentric contact with the 600.657 mm TCP and should maintain travel near 3 mm."
+    },
+    {
+      "parameter": "middle_dy_mm",
+      "window": "E159.9",
+      "stage": "press_9",
+      "object": "middle",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.13823,
+        "grip_min_01": 0.025,
+        "grip_max_01": 0.0271
+      },
+      "prior": "P.middle_dy_mm",
+      "prediction": "Keep +6 mm from F0. The oblique sweep with low-pad Y coordinates of 332.527 and 335.005 mm should retain contact near frame 394."
+    },
+    {
+      "parameter": "confirm_dx_mm",
+      "window": "E159.8",
+      "stage": "press_8",
+      "object": "confirm",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.28639,
+        "grip_min_01": 0.0234,
+        "grip_max_01": 0.0237
+      },
+      "prior": "P.confirm_dx_mm",
+      "prediction": "Keep zero residual at 814.5 mm. Both confirm TCP positions are approximately 6 mm lower in X and should retain successful engagement."
+    },
+    {
+      "parameter": "confirm_dy_mm",
+      "window": "E159.10",
+      "stage": "press_10",
+      "object": "confirm",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.16256,
+        "grip_min_01": 0.0234,
+        "grip_max_01": 0.4398
+      },
+      "prior": "P.confirm_dy_mm",
+      "prediction": "Keep zero residual at 331.6 mm. Both confirm pad sweeps remain close in Y and should retain travel above 2.7 mm."
+    }
+  ],
+  "used": [
+    "action",
+    "depth",
+    "effort",
+    "raw",
+    "rgb",
+    "state",
+    "velocity",
+    "wrist"
+  ],
+  "deferred": [],
+  "evidence_sha256": "afe636beab04be19dceec4afdeddbabd4dc09c91aef57cf10f36169abd24a5eb",
+  "scope": "References verified. Model attention and causal explanations are not directly observable.",
+  "prior_checks": [
+    {
+      "warnings": [
+        "Cap-to-pad friction dominated by pad setting"
+      ],
+      "diagnostics": {
+        "preload_N": 0.25025000000000003,
+        "spring_at_trigger_N": 1.47875,
+        "weight_N": 0.18639,
+        "effective_cap_pad_mu": 1.32
+      }
+    }
+  ]
+}

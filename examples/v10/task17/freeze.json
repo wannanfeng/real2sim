@@ -1,0 +1,23 @@
+{
+  "protocol": "085a55807ead27482bda197a57b3eef7cadda0e6196723b6c260f2b572290bfd",
+  "model": {
+    "stiffness": 1050,
+    "damping": 6.5,
+    "base_mu": 1.12,
+    "cap_mu": 0.5,
+    "base_mass": 0.132,
+    "cap_mass": 0.023
+  },
+  "episodes": [
+    161,
+    159,
+    173,
+    171,
+    196,
+    157,
+    192,
+    191,
+    164,
+    167
+  ]
+}

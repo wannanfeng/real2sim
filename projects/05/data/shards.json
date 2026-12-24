@@ -1,0 +1,110 @@
+[
+  {
+    "type": "file",
+    "oid": "21d451bc8b94b722a13f6b6ce93926f0c9ce89de",
+    "size": 3359780,
+    "lfs": {
+      "oid": "aed52aca1a799ef5aae9309020f336b5fe7b667c893d474054c5dd6a179cc9aa",
+      "size": 3359780,
+      "pointerSize": 132
+    },
+    "xetHash": "843fb2e5dc0bfb1b22a6f46522dccd046ec639c58975e10b8b24c61e017b1770",
+    "path": "meta/episodes/chunk-000/file-000.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "4405b8d7b2b341996982b5f9c3c7d1eec5146604",
+    "size": 81629171,
+    "lfs": {
+      "oid": "91142aeafdef6946ae9d96f1d42989e46eaaad2f48d15345c40330962604d508",
+      "size": 81629171,
+      "pointerSize": 133
+    },
+    "xetHash": "3b15074944f9d4d35ee28deb5eeadc12973220d5455923663b743ac78228142d",
+    "path": "data/chunk-000/file-000.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "e1893709d20440bb5b9250ff0fafe39b4843c0f8",
+    "size": 2258917,
+    "lfs": {
+      "oid": "36a613dd6e3742914f08ae45c3ce06e4f836d55f8a7f630559cc8550c191e269",
+      "size": 2258917,
+      "pointerSize": 132
+    },
+    "xetHash": "93e2709d0ab8cabd599e353b58557a31a727392604749b8d081d9edbee1d612d",
+    "path": "raw/episode_000099.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "f00be71d58b7e7f3db2a260201c6472e79846e2c",
+    "size": 250278972,
+    "lfs": {
+      "oid": "da6cbd56fcc497edbbb7c76b05f7661e7278036d3ad5f564ff7b2a29b01e2113",
+      "size": 250278972,
+      "pointerSize": 134
+    },
+    "xetHash": "a143d805f5fad4b536dd96b594af843121d16729018e45efa44b62ef9c67edec",
+    "path": "videos/observation.images.topdown_depth/chunk-000/file-037.mp4"
+  },
+  {
+    "type": "file",
+    "oid": "35f93205c43345919d913cff4662467a61bdb9a9",
+    "size": 141351560,
+    "lfs": {
+      "oid": "04bfaaabf82b1bff78d65adaf9b1bc0918eb2e4befe65be353d0916027263bf6",
+      "size": 141351560,
+      "pointerSize": 134
+    },
+    "xetHash": "1541cbac48cf5d48e4f3e360ef2657e11b41cece725eba9779cd1833cbb1bb6c",
+    "path": "videos/observation.images.topdown_left/chunk-000/file-004.mp4"
+  },
+  {
+    "type": "file",
+    "oid": "4a5c9d7b2441f86f19be63ff29ff852ab3f51ca9",
+    "size": 216240858,
+    "lfs": {
+      "oid": "f16c654c4863e988ec1f5293a75dbb114b3324bbe0e41eb93c4b0bd72f3785df",
+      "size": 216240858,
+      "pointerSize": 134
+    },
+    "xetHash": "b9472bd9f6a4c331de2a1c4898e7520d99c2b012746a55e2278feac6d82dca57",
+    "path": "videos/observation.images.wrist_left_depth/chunk-000/file-017.mp4"
+  },
+  {
+    "type": "file",
+    "oid": "2608d5faaae72ef08e5d94d85e6d5bb9f4e63a12",
+    "size": 197328138,
+    "lfs": {
+      "oid": "feac8bc4c0cd67c2e7f42d260a54a0b74b59d7548c5132e8a4b914a3e22d5919",
+      "size": 197328138,
+      "pointerSize": 134
+    },
+    "xetHash": "444112a09d197246bcf70c99df5ccc9844f076015bcb6d612c4a722220d2fa90",
+    "path": "videos/observation.images.wrist_left_left/chunk-000/file-002.mp4"
+  },
+  {
+    "type": "file",
+    "oid": "e74b6c3ed626b9ad446b7de816e9236debf771a6",
+    "size": 262031660,
+    "lfs": {
+      "oid": "bdb19b43ffffdbc13fb967de5f2edc84b51f3e274ec82e3696f1051c5ec65fcd",
+      "size": 262031660,
+      "pointerSize": 134
+    },
+    "xetHash": "98d3dfa7f2e8686a754e865584bd450bf06df1bd7538ac392685cf900a404a4c",
+    "path": "videos/observation.images.wrist_right_depth/chunk-000/file-017.mp4"
+  },
+  {
+    "type": "file",
+    "oid": "bd755aa3cbed8663d533b5831a9961139838f642",
+    "size": 193410627,
+    "lfs": {
+      "oid": "f1f90cf36eb8cd876016ade52de47a1b83dda54ae5492a914ab9a8806b829b70",
+      "size": 193410627,
+      "pointerSize": 134
+    },
+    "xetHash": "f3010ff07c984b4570873c2383a606afec328cf626339045e6bf362e6cf394c5",
+    "path": "videos/observation.images.wrist_right_left/chunk-000/file-002.mp4"
+  }
+]

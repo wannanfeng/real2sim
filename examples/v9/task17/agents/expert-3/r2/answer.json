@@ -1,0 +1,91 @@
+{
+  "rationale": "At base friction 1.95, all contacts returned, but presses 7 and 8 remained below threshold. Test a softer spring to increase shallow travel, with a heavier base to limit eccentric tilt. These are engineering assumptions. At 450 N/m, preload is 0.2475 N against approximately 0.226 N cap weight. The estimated static threshold load of 1.24 N is comparable in magnitude to the switch analogues.",
+  "parameters": {
+    "stiffness": {
+      "window": "E173.7",
+      "channel": "effort",
+      "prior": "P.stiffness",
+      "prediction": "Reducing stiffness to 450 N/m should increase simulated travel from 1.8104 and 1.8480 mm toward or above 2.7 mm on presses 7 and 8."
+    },
+    "damping": {
+      "window": "E173.11",
+      "channel": "velocity",
+      "prior": "P.damping",
+      "prediction": "Retaining 6.5 N s/m should allow reset below 0.8 mm after press 11 despite reduced stiffness."
+    },
+    "base_mu": {
+      "window": "E173.10",
+      "channel": "action",
+      "prior": "P.base_mu",
+      "prediction": "Retaining 1.95 should preserve the recovered press 10 trigger and keep its drift below 3 mm."
+    },
+    "cap_mu": {
+      "window": "E173.8",
+      "channel": "rgb",
+      "prior": "P.cap_mu",
+      "prediction": "Retaining 0.5 should preserve press 8 contact because the fixed grip friction dominates the maximum combiner."
+    },
+    "base_mass": {
+      "window": "E173.2",
+      "channel": "state",
+      "prior": "P.base_mass",
+      "prediction": "Increasing base mass to 0.32 kg should reduce press 2 tilt below 6.698 degrees and drift below 4.737 mm. Test against the 4 degree and 3 mm guards."
+    },
+    "cap_mass": {
+      "window": "E173.4",
+      "channel": "velocity",
+      "prior": "P.cap_mass",
+      "prediction": "Retaining 0.023 kg leaves positive preload. Confirm presses 4 and 12 should trigger and reset below 0.8 mm."
+    }
+  },
+  "episodes": {
+    "173": {
+      "window": "E173.7",
+      "finding": "Scores rose from 47.711 to 55.333 and 60.364. Both friction alternatives recovered press 10 but failed triggers 7 and 8. At 1.95, press 2 still reached 6.698 degrees tilt and 4.737 mm drift. Preserve all ten successful triggers while testing shallow travel and stability."
+    }
+  },
+  "channels": {
+    "action": {
+      "window": "E173.10",
+      "reason": "Tracking RMS is 0.03543 rad. The unchanged action recovered simulated contact at both higher friction settings."
+    },
+    "state": {
+      "window": "E173.2",
+      "reason": "Follower joint change is 0.04731 rad RMS during the eccentric attempt. Base mass remains unidentified."
+    },
+    "velocity": {
+      "window": "E173.11",
+      "reason": "Maximum joint speed is 1.1404 rad/s. Check reset and triggering under the softer spring."
+    },
+    "effort": {
+      "window": "E173.7",
+      "reason": "Torque contrast spans 8.182 Nm near frame 567. This supports attempt timing without calibrating spring load."
+    },
+    "raw": {
+      "window": "E173.8",
+      "reason": "The raw effort peak precedes the anchor by 74.932 ms, limiting timing precision for this failed trigger."
+    },
+    "rgb": {
+      "window": "E173.8",
+      "reason": "Two valid color samples shift by \u22120.4 and 0.13 pixels. They cannot establish physical cap stroke or friction."
+    },
+    "wrist": {
+      "window": "E173.10",
+      "reason": "Endpoint change is 48.95 percent. Occlusion and arm motion limit its value for identifying contact."
+    },
+    "depth": {
+      "window": "E173.8",
+      "reason": "Central range changes from 181 to 86 to 187 mm. This supports approach and withdrawal without measuring switch activation."
+    }
+  },
+  "models": [
+    {
+      "stiffness": 450,
+      "damping": 6.5,
+      "base_mu": 1.95,
+      "cap_mu": 0.5,
+      "base_mass": 0.32,
+      "cap_mass": 0.023
+    }
+  ]
+}

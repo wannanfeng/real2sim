@@ -1,0 +1,13 @@
+{
+  "protocol": "00639303bf0c17c8e5d802d85d53f1da842af86844db99a8c5ec0e75708eff8f",
+  "model": {
+    "rack_mass": 0.203,
+    "mug_mass": 0.046,
+    "rack_mu": 0.85,
+    "mug_mu": 0.52,
+    "table_mu": 0.85
+  },
+  "episodes": [
+    99
+  ]
+}

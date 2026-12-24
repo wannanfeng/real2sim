@@ -1,0 +1,654 @@
+{
+  "version": "CRF-v1",
+  "case": "17-171",
+  "weights": {
+    "assets": 0.2,
+    "interaction": 0.55,
+    "protection": 0.15,
+    "goal": 0.1
+  },
+  "pass_at": 80.0,
+  "assets": [
+    {
+      "id": "dynamic_bodies",
+      "target": true,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "active_colliders",
+      "target": true,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "joint_topology",
+      "target": true,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "static_table",
+      "target": true,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "gate": true
+    },
+    {
+      "id": "body_0_extent_mm",
+      "target": [
+        88.3,
+        88.2,
+        25.2
+      ],
+      "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+      "kind": "vector",
+      "tol": 0.5,
+      "require": true
+    },
+    {
+      "id": "body_1_extent_mm",
+      "target": [
+        88.3,
+        88.2,
+        25.2
+      ],
+      "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+      "kind": "vector",
+      "tol": 0.5,
+      "require": true
+    },
+    {
+      "id": "body_2_extent_mm",
+      "target": [
+        88.3,
+        88.2,
+        25.2
+      ],
+      "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+      "kind": "vector",
+      "tol": 0.5,
+      "require": true
+    },
+    {
+      "id": "body_3_extent_mm",
+      "target": [
+        70.5,
+        71.1,
+        15.5
+      ],
+      "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+      "kind": "vector",
+      "tol": 0.5,
+      "require": true
+    },
+    {
+      "id": "body_4_extent_mm",
+      "target": [
+        70.5,
+        71.1,
+        15.5
+      ],
+      "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+      "kind": "vector",
+      "tol": 0.5,
+      "require": true
+    },
+    {
+      "id": "body_5_extent_mm",
+      "target": [
+        70.5,
+        71.1,
+        15.5
+      ],
+      "source": "SE3 Labs 0.0.4 mesh in rest coordinates",
+      "kind": "vector",
+      "tol": 0.5,
+      "require": true
+    },
+    {
+      "id": "slider_0_mm",
+      "target": 5.5,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "abs",
+      "tol": 0.1,
+      "require": true
+    },
+    {
+      "id": "slider_1_mm",
+      "target": 5.5,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "abs",
+      "tol": 0.1,
+      "require": true
+    },
+    {
+      "id": "slider_2_mm",
+      "target": 5.5,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "abs",
+      "tol": 0.1,
+      "require": true
+    }
+  ],
+  "stages": [
+    {
+      "id": "press_1",
+      "window": [
+        120,
+        177
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "R-middle",
+          144
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_1_triggers",
+          "target": [
+            1
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_2",
+      "window": [
+        178,
+        235
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "R-confirm",
+          211
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_2_triggers",
+          "target": [
+            2
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_3",
+      "window": [
+        236,
+        275
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "L-left",
+          260
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_3_triggers",
+          "target": [
+            0
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_4",
+      "window": [
+        276,
+        305
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "L-left",
+          292
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_4_triggers",
+          "target": [
+            0
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_5",
+      "window": [
+        306,
+        333
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "L-left",
+          319
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_5_triggers",
+          "target": [
+            0
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_6",
+      "window": [
+        334,
+        364
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "L-left",
+          348
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_6_triggers",
+          "target": [
+            0
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_7",
+      "window": [
+        365,
+        398
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "L-left",
+          381
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_7_triggers",
+          "target": [
+            0
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_8",
+      "window": [
+        399,
+        431
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "L-left",
+          417
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_8_triggers",
+          "target": [
+            0
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_9",
+      "window": [
+        432,
+        462
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "L-left",
+          447
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_9_triggers",
+          "target": [
+            0
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_10",
+      "window": [
+        463,
+        495
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "L-left",
+          479
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_10_triggers",
+          "target": [
+            0
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_11",
+      "window": [
+        496,
+        538
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "L-left",
+          512
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_11_triggers",
+          "target": [
+            0
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    },
+    {
+      "id": "press_12",
+      "window": [
+        539,
+        590
+      ],
+      "tol_frames": 3,
+      "events": [
+        [
+          "R-confirm",
+          566
+        ]
+      ],
+      "source": "30 Hz follower effort J2 minus J3 peak with FK cap proximity. Timing proxy.",
+      "response": [
+        {
+          "id": "press_12_triggers",
+          "target": [
+            2
+          ],
+          "source": "Observed press attempt. Hardware switch state unavailable.",
+          "kind": "exact",
+          "tol": null,
+          "require": true
+        }
+      ]
+    }
+  ],
+  "protection": [
+    {
+      "id": "press_1_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_2_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_3_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_4_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_5_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_6_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_7_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_8_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_9_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_10_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_11_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "press_12_other_stroke_mm",
+      "target": 0.8,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 0.8,
+      "require": true
+    },
+    {
+      "id": "max_base_drift_mm",
+      "target": 3.0,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 3.0,
+      "require": true
+    },
+    {
+      "id": "max_digit_drift_mm",
+      "target": 1.0,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 1.0,
+      "require": true
+    },
+    {
+      "id": "max_tilt_deg",
+      "target": 4.0,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "max",
+      "tol": 4.0,
+      "require": true
+    },
+    {
+      "id": "outside_pad_events",
+      "target": 0,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "require": true
+    }
+  ],
+  "goal": [
+    {
+      "id": "sequence",
+      "target": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "source": "Observed load sequence, independently checked against the instruction",
+      "kind": "exact",
+      "tol": null,
+      "require": true
+    },
+    {
+      "id": "reset_after_each",
+      "target": true,
+      "source": "Engineering guard, not a real measurement",
+      "kind": "exact",
+      "tol": null,
+      "require": true
+    }
+  ],
+  "frames": 602,
+  "digit_colliders": [
+    10,
+    2
+  ],
+  "digit_labels": [
+    9,
+    1
+  ],
+  "obs_sha256": "2e435a4f9c5a23cb6ec67b829466e8f2aa9d951ac66449a3e54cecd6a389d5db",
+  "instruction_sequence": [
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+  ],
+  "instruction_supported": true,
+  "source_note": "All expected load peaks present"
+}

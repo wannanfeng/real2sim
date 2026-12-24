@@ -1,0 +1,8 @@
+{
+ "offset":[[0.056196,-0.051070,-0.016729],[-0.044711,-0.052168,-0.017898]],
+ "follow":[1,1],"rate":6,"grip_rate":[1.30,1.15],
+ "rack_mass":0.080,"tube_mass":0.016,
+ "table_mu":0.68,"rack_mu":0.60,"tube_mu":0.65,"grip_mu":1.32,
+ "pad_spring":3000,"transverse":1550,"pad_limit":7.5,"trans_limit":15,
+ "pad_mass":0.069657,"iterations":[36,5],"contact_offset_mm":0.23,"torsion_mm":3.5
+}

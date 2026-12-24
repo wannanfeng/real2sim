@@ -1,0 +1,6 @@
+{
+  "thread_digest": "76bdbabb9482de05c57d85c55d178cf53a4b7d680457fd866f12d8df15b70fcd",
+  "model": "cli-default",
+  "transport": "codex-exec",
+  "sandbox": "readOnly"
+}

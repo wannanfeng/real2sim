@@ -1,0 +1,61 @@
+id,episode,split,owner,stage,status,weight,reasons,available,n_probes,probe_coverage,contact,interaction,response,observed,dynamics,gates,optional_issues
+nominal-ep159,159,nominal,original,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4087672138785948,"[""contact/press_1"", ""press_1_triggers""]",2
+nominal-ep159,159,nominal,original,press_2,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4087672138785948,"[""contact/press_2"", ""press_2_triggers""]",2
+nominal-ep159,159,nominal,original,press_3,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4087672138785948,"[""contact/press_3"", ""press_3_triggers""]",2
+nominal-ep159,159,nominal,original,press_4,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4087672138785948,"[""contact/press_4"", ""press_4_triggers""]",2
+nominal-ep159,159,nominal,original,press_5,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4087672138785948,"[""contact/press_5"", ""press_5_triggers""]",2
+nominal-ep159,159,nominal,original,press_6,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4087672138785948,"[""contact/press_6"", ""press_6_triggers""]",2
+nominal-ep159,159,nominal,original,press_7,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4087672138785948,"[""contact/press_7"", ""press_7_triggers""]",2
+nominal-ep159,159,nominal,original,press_8,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40876658442731817,"[""contact/press_8"", ""press_8_triggers""]",2
+nominal-ep159,159,nominal,original,press_9,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40876988349258947,"[""contact/press_9"", ""press_9_triggers""]",2
+nominal-ep159,159,nominal,original,press_10,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40876658442731817,"[""contact/press_10"", ""press_10_triggers""]",2
+geometry-expert-1-sweep-ep159,159,geometry,expert-1,press_1,review,1.0,[],5,5,1.0,0.6960733051898512,0.6960733051898512,1.0,"[[""L-left"", 128.56134860803942]]",0.4835480894614564,[],1
+geometry-expert-1-sweep-ep159,159,geometry,expert-1,press_2,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9932570224088574,0.9932570224088574,1.0,"[[""L-left"", 158.86113010575775]]",0.9335935581404448,[],0
+geometry-expert-1-sweep-ep159,159,geometry,expert-1,press_3,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9997680634472501,0.9997680634472501,1.0,"[[""L-left"", 181.62975539466638]]",0.8286746985382708,[],0
+geometry-expert-1-sweep-ep159,159,geometry,expert-1,press_4,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9997166873335919,0.9997166873335919,1.0,"[[""L-left"", 205.38924094407312]]",0.9325821230766427,[],0
+geometry-expert-1-sweep-ep159,159,geometry,expert-1,press_5,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9807195154931777,0.9807195154931777,1.0,"[[""L-left"", 229.12334856837018]]",0.9946265682933036,[],0
+geometry-expert-1-sweep-ep159,159,geometry,expert-1,press_6,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,1.0,"[[""L-left"", 267.71743052520515]]",0.8859126329844973,"[""contact/press_6""]",0
+geometry-expert-1-sweep-ep159,159,geometry,expert-1,press_7,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,1.0,[],0.5015870074452428,"[""contact/press_7""]",1
+geometry-expert-1-sweep-ep159,159,geometry,expert-1,press_8,clear,2.0,"[""confirm""]",5,5,1.0,0.9666821738989725,0.9666821738989725,1.0,"[[""R-confirm"", 323.70738410665905]]",0.973462678296916,[],0
+geometry-expert-1-sweep-ep159,159,geometry,expert-1,press_9,clear,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.9788934023050667,0.9788934023050667,1.0,"[[""L-middle"", 396.14958731359405]]",0.9962421181891107,[],0
+geometry-expert-1-sweep-ep159,159,geometry,expert-1,press_10,clear,2.0,"[""confirm""]",5,5,1.0,0.9999993900018809,0.9999993900018809,1.0,"[[""R-confirm"", 452.0838404199372]]",0.9903650217535334,[],0
+geometry-expert-1-refine-ep159,159,geometry,expert-1,press_1,review,1.0,[],5,5,1.0,0.8884810080474401,0.8884810080474401,1.0,"[[""L-left"", 129.214349637516]]",0.48514993834617726,[],1
+geometry-expert-1-refine-ep159,159,geometry,expert-1,press_2,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9943259603543193,0.9943259603543193,1.0,"[[""L-left"", 158.82454080250454]]",0.9583158379653607,[],0
+geometry-expert-1-refine-ep159,159,geometry,expert-1,press_3,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9997586440247781,0.9997586440247781,1.0,"[[""L-left"", 181.62605134411507]]",0.8536520284343416,[],0
+geometry-expert-1-refine-ep159,159,geometry,expert-1,press_4,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9997753724132542,0.9997753724132542,1.0,"[[""L-left"", 205.36729195759838]]",0.9505557878281523,[],0
+geometry-expert-1-refine-ep159,159,geometry,expert-1,press_5,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9830090848031603,0.9830090848031603,1.0,"[[""L-left"", 229.0877674648381]]",0.9990907688411517,[],0
+geometry-expert-1-refine-ep159,159,geometry,expert-1,press_6,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9769522675965187,0.9769522675965187,1.0,"[[""L-left"", 257.1757364142457]]",0.9876738677859938,[],0
+geometry-expert-1-refine-ep159,159,geometry,expert-1,press_7,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9999752531850113,0.9999752531850113,1.0,"[[""L-left"", 281.211594205055]]",0.9617723441243295,[],0
+geometry-expert-1-refine-ep159,159,geometry,expert-1,press_8,clear,2.0,"[""confirm""]",5,5,1.0,0.9597913284364028,0.9597913284364028,1.0,"[[""R-confirm"", 323.6427589687678]]",0.9784698751168317,[],0
+geometry-expert-1-refine-ep159,159,geometry,expert-1,press_9,clear,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.9950332689645737,0.9950332689645737,1.0,"[[""L-middle"", 394.2025939711509]]",0.999875446795494,[],0
+geometry-expert-1-refine-ep159,159,geometry,expert-1,press_10,clear,2.0,"[""confirm""]",5,5,1.0,0.9999994740327349,0.9999994740327349,1.0,"[[""R-confirm"", 452.08079062924884]]",0.9930320777714907,[],0
+expert-1-r1-m1-ep159,159,expert,expert-1,press_1,review,1.0,[],5,5,1.0,0.8512766575808335,0.8512766575808335,1.0,"[[""L-left"", 129.06046170999437]]",0.48488878763967636,[],1
+expert-1-r1-m1-ep159,159,expert,expert-1,press_2,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9936767173852126,0.9936767173852126,1.0,"[[""L-left"", 158.8473164234675]]",0.9583022858997752,[],0
+expert-1-r1-m1-ep159,159,expert,expert-1,press_3,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9997604555548659,0.9997604555548659,1.0,"[[""L-left"", 181.62675517746354]]",0.8412724003547154,[],0
+expert-1-r1-m1-ep159,159,expert,expert-1,press_4,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9997661035609783,0.9997661035609783,1.0,"[[""L-left"", 205.37102447151403]]",0.941966184749172,[],0
+expert-1-r1-m1-ep159,159,expert,expert-1,press_5,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9823409067309413,0.9823409067309413,1.0,"[[""L-left"", 229.09849427401548]]",0.9990907682121106,[],0
+expert-1-r1-m1-ep159,159,expert,expert-1,press_6,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,1.0,"[[""L-left"", 267.58916964859253]]",0.9695135182806748,"[""contact/press_6""]",0
+expert-1-r1-m1-ep159,159,expert,expert-1,press_7,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,1.0,[],0.6008333000085853,"[""contact/press_7""]",1
+expert-1-r1-m1-ep159,159,expert,expert-1,press_8,clear,2.0,"[""confirm""]",5,5,1.0,0.9611180564103265,0.9611180564103265,1.0,"[[""R-confirm"", 323.65456084588953]]",0.9785648115331197,[],0
+expert-1-r1-m1-ep159,159,expert,expert-1,press_9,clear,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.9947624155073326,0.9947624155073326,1.0,"[[""L-middle"", 394.19188312977656]]",0.9998693719654035,[],0
+expert-1-r1-m1-ep159,159,expert,expert-1,press_10,clear,2.0,"[""confirm""]",5,5,1.0,0.9999991408146284,0.9999991408146284,1.0,"[[""R-confirm"", 452.09133622682]]",0.9903650159785404,[],0
+expert-1-r1-m2-ep159,159,expert,expert-1,press_1,review,1.0,[],5,5,1.0,0.9112688074917076,0.9112688074917076,1.0,"[[""L-left"", 129.32417483346342]]",0.4852247576447084,[],1
+expert-1-r1-m2-ep159,159,expert,expert-1,press_2,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9954518572984571,0.9954518572984571,1.0,"[[""L-left"", 158.77996427331195]]",0.9650358569657714,[],0
+expert-1-r1-m2-ep159,159,expert,expert-1,press_3,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9996496725508032,0.9996496725508032,1.0,"[[""L-left"", 181.58953338541392]]",0.8657786279271874,[],0
+expert-1-r1-m2-ep159,159,expert,expert-1,press_4,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9998297418821377,0.9998297418821377,1.0,"[[""L-left"", 205.3427020472643]]",0.9583545920902521,[],0
+expert-1-r1-m2-ep159,159,expert,expert-1,press_5,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9848592270081978,0.9848592270081978,1.0,"[[""L-left"", 229.05636676027927]]",0.9990907875133628,[],0
+expert-1-r1-m2-ep159,159,expert,expert-1,press_6,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9806532743395228,0.9806532743395228,1.0,"[[""L-left"", 257.1243311739467]]",0.9897334834169825,[],0
+expert-1-r1-m2-ep159,159,expert,expert-1,press_7,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9999851969631137,0.9999851969631137,1.0,"[[""L-left"", 281.1860846574285]]",0.9681954998978943,[],0
+expert-1-r1-m2-ep159,159,expert,expert-1,press_8,clear,2.0,"[""confirm""]",5,5,1.0,0.9567582065344614,0.9567582065344614,1.0,"[[""R-confirm"", 323.6167628950738]]",0.9785714931099668,[],0
+expert-1-r1-m2-ep159,159,expert,expert-1,press_9,clear,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.9944134929483011,0.9944134929483011,1.0,"[[""L-middle"", 394.1786758546864]]",0.9998782027895493,[],0
+expert-1-r1-m2-ep159,159,expert,expert-1,press_10,clear,2.0,"[""confirm""]",5,5,1.0,0.9999998413973,0.9999998413973,1.0,"[[""R-confirm"", 452.0598685743033]]",0.9930319867959951,[],0
+expert-1-r2-m1-ep159,159,expert,expert-1,press_1,review,1.0,[],5,5,1.0,0.8812355412625895,0.8812355412625895,1.0,"[[""L-left"", 129.18230975261488]]",0.4851521942778436,[],1
+expert-1-r2-m1-ep159,159,expert,expert-1,press_2,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9941968377756322,0.9941968377756322,1.0,"[[""L-left"", 158.82921917867415]]",0.9508571920241681,[],0
+expert-1-r2-m1-ep159,159,expert,expert-1,press_3,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9997456437108244,0.9997456437108244,1.0,"[[""L-left"", 181.62111318297033]]",0.8657627173555392,[],0
+expert-1-r2-m1-ep159,159,expert,expert-1,press_4,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9997695676303648,0.9997695676303648,1.0,"[[""L-left"", 205.3696427120256]]",0.9583095141610953,[],0
+expert-1-r2-m1-ep159,159,expert,expert-1,press_5,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9826421559695572,0.9826421559695572,1.0,"[[""L-left"", 229.09369531615076]]",0.9990907686434733,[],0
+expert-1-r2-m1-ep159,159,expert,expert-1,press_6,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9762919171721539,0.9762919171721539,1.0,"[[""L-left"", 257.1842692157417]]",0.9854643995150255,[],0
+expert-1-r2-m1-ep159,159,expert,expert-1,press_7,clear,2.0,"[""same button within 1 s""]",5,5,1.0,0.9999802726050024,0.9999802726050024,1.0,"[[""L-left"", 281.19993592290643]]",0.9617723238662428,[],0
+expert-1-r2-m1-ep159,159,expert,expert-1,press_8,clear,2.0,"[""confirm""]",5,5,1.0,0.960256848798933,0.960256848798933,1.0,"[[""R-confirm"", 323.646868587608]]",0.9785721979541141,[],0
+expert-1-r2-m1-ep159,159,expert,expert-1,press_9,clear,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.994800696021731,0.994800696021731,1.0,"[[""L-middle"", 394.1933715475804]]",0.9998694145656927,[],0
+expert-1-r2-m1-ep159,159,expert,expert-1,press_10,clear,2.0,"[""confirm""]",5,5,1.0,0.9999994497537074,0.9999994497537074,1.0,"[[""R-confirm"", 452.0817072503635]]",0.9930320860396676,[],0

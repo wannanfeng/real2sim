@@ -1,0 +1,51 @@
+{
+  "offset": [
+    [
+      0.046,
+      -0.051,
+      -0.00931
+    ],
+    [
+      -0.054,
+      -0.053,
+      -0.0047
+    ]
+  ],
+  "follow": [
+    1,
+    1
+  ],
+  "rate": 4,
+  "grip_rate": [
+    1.05338,
+    1.03799
+  ],
+  "strip_mass": 0.224,
+  "adapter_mass": 0.032,
+  "plug_mass": 0.022,
+  "wire_mass": 0.038,
+  "table_mu": 0.68,
+  "strip_mu": 0.6,
+  "adapter_mu": 1.32,
+  "wire_mu": 0.45,
+  "plug_mu": 0.54,
+  "grip_mu": 0.68,
+  "pad_spring": 3000,
+  "transverse": 1550,
+  "pad_limit": 7.5,
+  "trans_limit": 15,
+  "iterations": [
+    36,
+    5
+  ],
+  "contact_offset_mm": 0.23,
+  "torsion_mm": 3.5,
+  "radius_mm": 3.55,
+  "angular_stiffness": 0.36,
+  "angular_damping": 0.00035,
+  "slot_size_mm": [
+    8.8,
+    3.0
+  ],
+  "bevel_mm": 1.15
+}

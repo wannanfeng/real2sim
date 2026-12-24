@@ -1,0 +1,88 @@
+{
+  "mode": "replay",
+  "params": {
+    "offset": [
+      [
+        0.046,
+        -0.051,
+        -0.00931
+      ],
+      [
+        -0.054,
+        -0.053,
+        -0.0047
+      ]
+    ],
+    "follow": [
+      1,
+      1
+    ],
+    "rate": 4,
+    "grip_rate": [
+      1.05338,
+      1.03799
+    ],
+    "base_mass": 0.2,
+    "cap_mass": 0.02,
+    "number_mass": 0.018,
+    "table_mu": 0.58,
+    "base_mu": 1.85,
+    "cap_mu": 0.5,
+    "grip_mu": 1.32,
+    "pad_spring": 3000,
+    "transverse": 1550,
+    "pad_limit": 7.5,
+    "trans_limit": 15,
+    "iterations": [
+      32,
+      4
+    ],
+    "stiffness": 600,
+    "damping": 4.5,
+    "preload_mm": 0.55,
+    "stroke_mm": 5.5,
+    "threshold_mm": 2.7,
+    "release_mm": 0.8
+  },
+  "layout": [
+    [
+      382.9,
+      328.7,
+      0.4,
+      0.0
+    ],
+    [
+      607.8,
+      338.1,
+      0.4,
+      0.0
+    ],
+    [
+      804.9,
+      336.0,
+      0.4,
+      0.0
+    ],
+    [
+      371.8,
+      497.0,
+      0.4,
+      0.0
+    ],
+    [
+      582.3,
+      495.5,
+      0.4,
+      0.0
+    ]
+  ],
+  "adapter": {
+    "axis": "Z",
+    "blend": 0.6,
+    "fade_start_mm": 60,
+    "fade_end_mm": 115,
+    "limit_mm": 11.0
+  },
+  "episode_frames": 671,
+  "extension": 0
+}

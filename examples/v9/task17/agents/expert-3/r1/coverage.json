@@ -1,0 +1,129 @@
+{
+  "links": [
+    {
+      "parameter": "stiffness",
+      "window": "E173.7",
+      "stage": "press_7",
+      "object": "middle",
+      "channel": "effort",
+      "measured": {
+        "j2_minus_j3_max_Nm": -15.5759,
+        "peak_frame": 567,
+        "range_Nm": 8.182
+      },
+      "prior": "P.stiffness",
+      "prediction": "Retain 1050 N/m. Improved alignment should increase press 7 travel above 2.7 mm without softening the spring."
+    },
+    {
+      "parameter": "damping",
+      "window": "E173.11",
+      "stage": "press_11",
+      "object": "middle",
+      "channel": "velocity",
+      "measured": {
+        "speed_rms_rad_s": 0.25146,
+        "max_abs_rad_s": 1.1404
+      },
+      "prior": "P.damping",
+      "prediction": "Retain 6.5 N s/m and expect press 11 reset below 0.8 mm after contact."
+    },
+    {
+      "parameter": "base_mu",
+      "window": "E173.3",
+      "stage": "press_3",
+      "object": "left",
+      "channel": "rgb",
+      "measured": {
+        "approach_mad_rgb8": 10.38,
+        "exit_mad_rgb8": 12.41,
+        "endpoint_change_pct": 16.83,
+        "cap_valid_samples": 3,
+        "cap_dx_px": -0.5,
+        "cap_dy_px": -1.2
+      },
+      "prior": "P.base_mu",
+      "prediction": "Increasing base friction to 1.65 then 1.95 should reduce cumulative left drift below 41.745 mm and improve middle contact retention."
+    },
+    {
+      "parameter": "cap_mu",
+      "window": "E173.8",
+      "stage": "press_8",
+      "object": "middle",
+      "channel": "rgb",
+      "measured": {
+        "approach_mad_rgb8": 7.36,
+        "exit_mad_rgb8": 7.26,
+        "endpoint_change_pct": 1.97,
+        "cap_valid_samples": 2,
+        "cap_dx_px": -0.4,
+        "cap_dy_px": 0.13
+      },
+      "prior": "P.cap_mu",
+      "prediction": "Retain 0.5 because the fixed 1.32 grip friction masks lower values. Expect restored press 8 contact if alignment improves."
+    },
+    {
+      "parameter": "base_mass",
+      "window": "E173.6",
+      "stage": "press_6",
+      "object": "middle",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.03749,
+        "grip_min_01": 0.0251,
+        "grip_max_01": 0.0272
+      },
+      "prior": "P.base_mass",
+      "prediction": "At unchanged 0.132 kg, higher friction should reduce cumulative middle drift below 22.454 mm by press 6."
+    },
+    {
+      "parameter": "cap_mass",
+      "window": "E173.4",
+      "stage": "press_4",
+      "object": "confirm",
+      "channel": "velocity",
+      "measured": {
+        "speed_rms_rad_s": 0.32067,
+        "max_abs_rad_s": 1.5963
+      },
+      "prior": "P.cap_mass",
+      "prediction": "At unchanged 0.023 kg, positive preload should preserve confirm triggering and reset below 0.8 mm."
+    }
+  ],
+  "used": [
+    "action",
+    "depth",
+    "effort",
+    "raw",
+    "rgb",
+    "state",
+    "velocity",
+    "wrist"
+  ],
+  "deferred": [],
+  "evidence_sha256": "5cdfccf3232320e55be1363fe9a39716f75dbd87d95d7b622e9fa82ef8f04e07",
+  "scope": "References verified. Model attention and causal explanations are not directly observable.",
+  "prior_checks": [
+    {
+      "warnings": [
+        "Cap-to-pad friction dominated by pad setting"
+      ],
+      "diagnostics": {
+        "preload_N": 0.5775,
+        "spring_at_trigger_N": 3.4125,
+        "weight_N": 0.22563,
+        "effective_cap_pad_mu": 1.32
+      }
+    },
+    {
+      "warnings": [
+        "Cap-to-pad friction dominated by pad setting"
+      ],
+      "diagnostics": {
+        "preload_N": 0.5775,
+        "spring_at_trigger_N": 3.4125,
+        "weight_N": 0.22563,
+        "effective_cap_pad_mu": 1.32
+      }
+    }
+  ]
+}

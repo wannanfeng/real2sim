@@ -1,0 +1,1407 @@
+{
+  "scope": "Two calibration examples. Six coefficients fixed. No holdout inference.",
+  "method": "Second segmentation of first-frame RGB. Reuses camera calibration. Center error is a consistency check, not a measured table elevation.",
+  "controls": [
+    "p157-C",
+    "p159-E"
+  ],
+  "trials": 16,
+  "first_frames": {
+    "157": {
+      "source_sha256": "4e1c5f001bcf9bb97b1f6251367a24e638cd312fc89aab868a1bb304c073a7a6",
+      "rgb_centers_px": [
+        [
+          243.3173,
+          222.752
+        ],
+        [
+          320.5594,
+          218.1163
+        ],
+        [
+          388.3119,
+          219.7624
+        ]
+      ]
+    },
+    "159": {
+      "source_sha256": "1f5c4defe88c8df397b08ee5aab298cc59b764bc5e04cce77afea69f582e8b07",
+      "rgb_centers_px": [
+        [
+          243.2594,
+          222.7166
+        ],
+        [
+          320.6601,
+          218.1687
+        ],
+        [
+          391.445,
+          220.8254
+        ]
+      ]
+    }
+  },
+  "common_passing_heights_mm": [],
+  "results": [
+    {
+      "trial": "p157-C",
+      "episode": 157,
+      "table_mm": 9.08,
+      "xy_mm": [
+        [
+          5.0,
+          14.0
+        ],
+        [
+          8.0,
+          1.0
+        ],
+        [
+          7.0,
+          13.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        5.9417,
+        2.8248,
+        6.0291
+      ],
+      "f0_packet_error_px": [
+        5.9137,
+        3.2055,
+        5.9399
+      ],
+      "score": 0.9,
+      "status": "pass",
+      "failed": [],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 157,
+        "obs_sha256": "f007a80353206fc140389d895882eddd41af505ac1ed2553e268554c28399052",
+        "commands_sha256": "f28f16270281eaf16e58bbca38c2ad75ce84268c8bbdc676bfcea708d4ef0fbf",
+        "state_sha256": "8b89baac1795af472569ea7d0cf089719b5277e3b20f1b2ae661a545b9862d2a",
+        "frames": 671,
+        "substeps": 5360,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.940696716308594e-05,
+        "max_rotation_deg": 1.720872050007113e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        3.3931,
+        3.7666,
+        4.2014,
+        3.5564,
+        2.982,
+        4.5392,
+        4.558,
+        5.0375,
+        4.1202,
+        4.0928,
+        3.608,
+        5.3822,
+        2.7426,
+        5.1998,
+        5.4214,
+        3.4148,
+        4.9617,
+        3.0825
+      ],
+      "overtravel_mm": 0.0,
+      "stroke_F268_mm": null,
+      "switch_count": 18
+    },
+    {
+      "trial": "p159-E",
+      "episode": 159,
+      "table_mm": 7.02,
+      "xy_mm": [
+        [
+          -2.5,
+          8.7
+        ],
+        [
+          8.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        3.5588,
+        2.8936,
+        1.0548
+      ],
+      "f0_packet_error_px": [
+        3.8445,
+        3.7664,
+        1.0813
+      ],
+      "score": 0.9,
+      "status": "pass",
+      "failed": [],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 159,
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+        "commands_sha256": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+        "state_sha256": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+        "frames": 488,
+        "substeps": 3896,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.024520884654676e-05,
+        "max_rotation_deg": 1.7368773379371768e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        3.8164,
+        2.8304,
+        3.6679,
+        2.9162,
+        2.7851,
+        3.1905,
+        3.1579,
+        4.0867,
+        3.563,
+        3.0592
+      ],
+      "overtravel_mm": 0.0,
+      "stroke_F268_mm": 0.0172,
+      "switch_count": 10
+    },
+    {
+      "trial": "shared-A",
+      "episode": 159,
+      "table_mm": 9.08,
+      "xy_mm": [
+        [
+          -12.0,
+          9.0
+        ],
+        [
+          11.0,
+          10.0
+        ],
+        [
+          10.0,
+          8.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        5.4561,
+        4.8111,
+        5.3728
+      ],
+      "f0_packet_error_px": [
+        6.0114,
+        5.8273,
+        5.347
+      ],
+      "score": 0.13450798368156158,
+      "status": "provisional",
+      "failed": [
+        "outside_pad_events",
+        "sequence",
+        "reset_after_each",
+        "contact/press_3",
+        "contact/press_4",
+        "contact/press_6",
+        "contact/press_7",
+        "press_7_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 159,
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+        "commands_sha256": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+        "state_sha256": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+        "frames": 488,
+        "substeps": 3896,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.024520884654676e-05,
+        "max_rotation_deg": 1.7368773379371768e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        3.772,
+        3.3377,
+        5.432,
+        5.0583,
+        4.7396,
+        5.0305,
+        5.0995,
+        3.9181,
+        3.7898,
+        4.626
+      ],
+      "overtravel_mm": 0.0,
+      "stroke_F268_mm": 1.8401,
+      "switch_count": 9
+    },
+    {
+      "trial": "shared-B",
+      "episode": 157,
+      "table_mm": 8.0,
+      "xy_mm": [
+        [
+          -2.0,
+          8.0
+        ],
+        [
+          -4.0,
+          0.0
+        ],
+        [
+          6.0,
+          13.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        3.7947,
+        1.3533,
+        5.7343
+      ],
+      "f0_packet_error_px": [
+        3.7539,
+        1.7425,
+        5.6331
+      ],
+      "score": 0.3895223024589511,
+      "status": "provisional",
+      "failed": [
+        "sequence",
+        "press_5_triggers",
+        "press_13_triggers",
+        "press_16_triggers",
+        "contact/press_18",
+        "press_18_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 157,
+        "obs_sha256": "f007a80353206fc140389d895882eddd41af505ac1ed2553e268554c28399052",
+        "commands_sha256": "f28f16270281eaf16e58bbca38c2ad75ce84268c8bbdc676bfcea708d4ef0fbf",
+        "state_sha256": "8b89baac1795af472569ea7d0cf089719b5277e3b20f1b2ae661a545b9862d2a",
+        "frames": 671,
+        "substeps": 5360,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.940696716308594e-05,
+        "max_rotation_deg": 1.720872050007113e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        2.7664,
+        3.4693,
+        4.8761,
+        3.1365,
+        2.3206,
+        4.5551,
+        4.0556,
+        4.336,
+        3.7235,
+        3.2697,
+        3.3367,
+        6.2735,
+        1.7567,
+        3.9699,
+        5.7321,
+        2.6107,
+        3.741,
+        2.5815
+      ],
+      "overtravel_mm": 0.7735,
+      "stroke_F268_mm": null,
+      "switch_count": 14
+    },
+    {
+      "trial": "shared-C",
+      "episode": 159,
+      "table_mm": 9.08,
+      "xy_mm": [
+        [
+          0.0,
+          15.0
+        ],
+        [
+          11.0,
+          10.0
+        ],
+        [
+          4.0,
+          12.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        5.8398,
+        4.8111,
+        5.2135
+      ],
+      "f0_packet_error_px": [
+        5.9875,
+        5.8273,
+        5.2966
+      ],
+      "score": 0.1428206116486913,
+      "status": "provisional",
+      "failed": [
+        "outside_pad_events",
+        "sequence",
+        "reset_after_each",
+        "contact/press_1",
+        "contact/press_6",
+        "contact/press_7",
+        "press_7_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 159,
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+        "commands_sha256": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+        "state_sha256": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+        "frames": 488,
+        "substeps": 3896,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.024520884654676e-05,
+        "max_rotation_deg": 1.7368773379371768e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        4.768,
+        3.7313,
+        4.9065,
+        4.3289,
+        4.6744,
+        4.5972,
+        4.6922,
+        4.1548,
+        3.7898,
+        4.4776
+      ],
+      "overtravel_mm": 0.0,
+      "stroke_F268_mm": 1.2675,
+      "switch_count": 9
+    },
+    {
+      "trial": "shared-D",
+      "episode": 159,
+      "table_mm": 8.5,
+      "xy_mm": [
+        [
+          11.0,
+          10.0
+        ],
+        [
+          9.0,
+          6.0
+        ],
+        [
+          0.0,
+          6.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        5.8813,
+        3.4578,
+        2.9855
+      ],
+      "f0_packet_error_px": [
+        5.5988,
+        4.3811,
+        3.103
+      ],
+      "score": 0.14236854425267784,
+      "status": "provisional",
+      "failed": [
+        "outside_pad_events",
+        "sequence",
+        "reset_after_each",
+        "contact/press_1",
+        "press_4_triggers",
+        "contact/press_6",
+        "contact/press_7",
+        "press_7_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 159,
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+        "commands_sha256": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+        "state_sha256": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+        "frames": 488,
+        "substeps": 3896,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.024520884654676e-05,
+        "max_rotation_deg": 1.7368773379371768e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        5.1954,
+        4.5056,
+        4.7872,
+        2.0535,
+        4.3985,
+        4.3633,
+        4.4535,
+        5.0914,
+        4.5618,
+        4.6417
+      ],
+      "overtravel_mm": 0.0,
+      "stroke_F268_mm": 1.1296,
+      "switch_count": 8
+    },
+    {
+      "trial": "shared-E",
+      "episode": 157,
+      "table_mm": 8.5,
+      "xy_mm": [
+        [
+          -1.0,
+          7.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          5.0,
+          13.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        3.4909,
+        0.4495,
+        5.7032
+      ],
+      "f0_packet_error_px": [
+        3.451,
+        1.5306,
+        5.5904
+      ],
+      "score": 0.4057739317402564,
+      "status": "provisional",
+      "failed": [
+        "sequence",
+        "press_13_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 157,
+        "obs_sha256": "f007a80353206fc140389d895882eddd41af505ac1ed2553e268554c28399052",
+        "commands_sha256": "f28f16270281eaf16e58bbca38c2ad75ce84268c8bbdc676bfcea708d4ef0fbf",
+        "state_sha256": "8b89baac1795af472569ea7d0cf089719b5277e3b20f1b2ae661a545b9862d2a",
+        "frames": 671,
+        "substeps": 5360,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.940696716308594e-05,
+        "max_rotation_deg": 1.720872050007113e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        3.4009,
+        4.0295,
+        5.4378,
+        3.7025,
+        2.7432,
+        5.1208,
+        4.4331,
+        4.857,
+        4.2898,
+        3.9361,
+        3.9431,
+        6.3407,
+        2.2871,
+        4.5192,
+        5.8954,
+        3.246,
+        4.2896,
+        3.5987
+      ],
+      "overtravel_mm": 0.8407,
+      "stroke_F268_mm": null,
+      "switch_count": 17
+    },
+    {
+      "trial": "shared-F",
+      "episode": 159,
+      "table_mm": 8.95,
+      "xy_mm": [
+        [
+          0.0,
+          -15.0
+        ],
+        [
+          10.0,
+          7.0
+        ],
+        [
+          0.0,
+          6.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        3.8658,
+        3.9536,
+        3.0524
+      ],
+      "f0_packet_error_px": [
+        3.8339,
+        4.8925,
+        3.1685
+      ],
+      "score": 0.1493443292736147,
+      "status": "provisional",
+      "failed": [
+        "sequence",
+        "reset_after_each",
+        "contact/press_1",
+        "press_5_triggers",
+        "contact/press_6",
+        "contact/press_7",
+        "press_7_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 159,
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+        "commands_sha256": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+        "state_sha256": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+        "frames": 488,
+        "substeps": 3896,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.024520884654676e-05,
+        "max_rotation_deg": 1.7368773379371768e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        4.1985,
+        4.8128,
+        4.5254,
+        3.1542,
+        2.3606,
+        4.0878,
+        4.4972,
+        5.5258,
+        4.5702,
+        5.0863
+      ],
+      "overtravel_mm": 0.0258,
+      "stroke_F268_mm": 1.5131,
+      "switch_count": 8
+    },
+    {
+      "trial": "shared-G",
+      "episode": 157,
+      "table_mm": 8.95,
+      "xy_mm": [
+        [
+          -1.0,
+          7.0
+        ],
+        [
+          5.0,
+          2.0
+        ],
+        [
+          5.0,
+          13.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        3.5576,
+        1.8696,
+        5.7727
+      ],
+      "f0_packet_error_px": [
+        3.5176,
+        2.5614,
+        5.6603
+      ],
+      "score": 0.4019628267498603,
+      "status": "provisional",
+      "failed": [
+        "sequence",
+        "press_13_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 157,
+        "obs_sha256": "f007a80353206fc140389d895882eddd41af505ac1ed2553e268554c28399052",
+        "commands_sha256": "f28f16270281eaf16e58bbca38c2ad75ce84268c8bbdc676bfcea708d4ef0fbf",
+        "state_sha256": "8b89baac1795af472569ea7d0cf089719b5277e3b20f1b2ae661a545b9862d2a",
+        "frames": 671,
+        "substeps": 5360,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.940696716308594e-05,
+        "max_rotation_deg": 1.720872050007113e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        3.858,
+        4.4984,
+        5.7268,
+        4.1598,
+        3.1833,
+        5.5618,
+        4.8825,
+        5.3073,
+        4.7436,
+        4.3859,
+        4.1427,
+        6.1732,
+        2.6283,
+        5.0531,
+        5.8766,
+        3.9107,
+        4.9317,
+        4.0433
+      ],
+      "overtravel_mm": 0.6732,
+      "stroke_F268_mm": null,
+      "switch_count": 17
+    },
+    {
+      "trial": "shared-H",
+      "episode": 157,
+      "table_mm": 8.55,
+      "xy_mm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -9.0
+        ],
+        [
+          5.0,
+          13.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        1.3354,
+        2.9569,
+        5.7109
+      ],
+      "f0_packet_error_px": [
+        1.2925,
+        1.7072,
+        5.5982
+      ],
+      "score": 0.06281368411921802,
+      "status": "provisional",
+      "failed": [
+        "max_base_drift_mm",
+        "sequence",
+        "press_5_triggers",
+        "press_13_triggers",
+        "press_16_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 157,
+        "obs_sha256": "f007a80353206fc140389d895882eddd41af505ac1ed2553e268554c28399052",
+        "commands_sha256": "f28f16270281eaf16e58bbca38c2ad75ce84268c8bbdc676bfcea708d4ef0fbf",
+        "state_sha256": "8b89baac1795af472569ea7d0cf089719b5277e3b20f1b2ae661a545b9862d2a",
+        "frames": 671,
+        "substeps": 5360,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.940696716308594e-05,
+        "max_rotation_deg": 1.720872050007113e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        2.8606,
+        4.4331,
+        5.8926,
+        4.2808,
+        2.2337,
+        5.6872,
+        3.9268,
+        4.5137,
+        5.161,
+        3.9866,
+        3.1778,
+        6.6904,
+        1.2738,
+        3.3846,
+        5.7751,
+        1.4948,
+        3.0165,
+        3.6615
+      ],
+      "overtravel_mm": 1.1904,
+      "stroke_F268_mm": null,
+      "switch_count": 15
+    },
+    {
+      "trial": "shared-I",
+      "episode": 157,
+      "table_mm": 8.55,
+      "xy_mm": [
+        [
+          1.0,
+          4.0
+        ],
+        [
+          0.0,
+          9.0
+        ],
+        [
+          5.0,
+          13.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        2.477,
+        2.7762,
+        5.7109
+      ],
+      "f0_packet_error_px": [
+        2.4403,
+        4.026,
+        5.5982
+      ],
+      "score": 0.39989200873077824,
+      "status": "provisional",
+      "failed": [
+        "sequence",
+        "press_5_triggers",
+        "press_13_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 157,
+        "obs_sha256": "f007a80353206fc140389d895882eddd41af505ac1ed2553e268554c28399052",
+        "commands_sha256": "f28f16270281eaf16e58bbca38c2ad75ce84268c8bbdc676bfcea708d4ef0fbf",
+        "state_sha256": "8b89baac1795af472569ea7d0cf089719b5277e3b20f1b2ae661a545b9862d2a",
+        "frames": 671,
+        "substeps": 5360,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.940696716308594e-05,
+        "max_rotation_deg": 1.720872050007113e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        3.2161,
+        4.2459,
+        5.629,
+        3.9634,
+        2.5563,
+        5.3818,
+        4.2449,
+        4.8399,
+        4.5486,
+        3.9866,
+        3.9985,
+        5.3659,
+        1.7184,
+        4.1355,
+        5.2592,
+        4.0191,
+        4.4146,
+        3.6615
+      ],
+      "overtravel_mm": 0.129,
+      "stroke_F268_mm": null,
+      "switch_count": 16
+    },
+    {
+      "trial": "shared-J",
+      "episode": 159,
+      "table_mm": 7.86,
+      "xy_mm": [
+        [
+          -1.0,
+          14.95
+        ],
+        [
+          8.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        5.6363,
+        2.9535,
+        1.1815
+      ],
+      "f0_packet_error_px": [
+        5.8113,
+        3.8505,
+        1.2102
+      ],
+      "score": 0.5385144836221939,
+      "status": "provisional",
+      "failed": [
+        "contact/press_6",
+        "contact/press_7"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 159,
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+        "commands_sha256": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+        "state_sha256": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+        "frames": 488,
+        "substeps": 3896,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.024520884654676e-05,
+        "max_rotation_deg": 1.7368773379371768e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        3.5404,
+        2.7115,
+        3.8034,
+        3.2458,
+        3.5479,
+        3.4858,
+        3.5011,
+        4.9256,
+        4.3945,
+        3.9004
+      ],
+      "overtravel_mm": 0.0,
+      "stroke_F268_mm": 0.2287,
+      "switch_count": 10
+    },
+    {
+      "trial": "shared-K",
+      "episode": 159,
+      "table_mm": 8.5,
+      "xy_mm": [
+        [
+          1.5,
+          14.9
+        ],
+        [
+          9.0,
+          6.0
+        ],
+        [
+          0.0,
+          5.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        5.8047,
+        3.4578,
+        2.681
+      ],
+      "f0_packet_error_px": [
+        5.8938,
+        4.3811,
+        2.7924
+      ],
+      "score": 0.14851653693253553,
+      "status": "provisional",
+      "failed": [
+        "outside_pad_events",
+        "sequence",
+        "reset_after_each",
+        "contact/press_6",
+        "contact/press_7",
+        "press_7_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 159,
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+        "commands_sha256": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+        "state_sha256": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+        "frames": 488,
+        "substeps": 3896,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.024520884654676e-05,
+        "max_rotation_deg": 1.7368773379371768e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        4.4212,
+        3.4307,
+        4.4738,
+        3.8079,
+        4.1667,
+        4.1293,
+        4.2094,
+        5.1718,
+        4.5618,
+        4.7214
+      ],
+      "overtravel_mm": 0.0,
+      "stroke_F268_mm": 0.8645,
+      "switch_count": 9
+    },
+    {
+      "trial": "shared-L",
+      "episode": 159,
+      "table_mm": 7.61,
+      "xy_mm": [
+        [
+          2.5,
+          14.75
+        ],
+        [
+          8.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        5.7258,
+        2.9354,
+        1.1436
+      ],
+      "f0_packet_error_px": [
+        5.7695,
+        3.8253,
+        1.1718
+      ],
+      "score": 0.39849797246763347,
+      "status": "provisional",
+      "failed": [
+        "sequence",
+        "contact/press_1",
+        "press_2_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 159,
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+        "commands_sha256": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+        "state_sha256": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+        "frames": 488,
+        "substeps": 3896,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.024520884654676e-05,
+        "max_rotation_deg": 1.7368773379371768e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        3.6608,
+        2.6958,
+        3.6579,
+        2.7881,
+        3.2727,
+        3.2517,
+        3.2976,
+        4.6755,
+        4.1358,
+        3.6538
+      ],
+      "overtravel_mm": 0.0,
+      "stroke_F268_mm": 0.0167,
+      "switch_count": 9
+    },
+    {
+      "trial": "shared-M",
+      "episode": 157,
+      "table_mm": 8.95,
+      "xy_mm": [
+        [
+          -1.0,
+          7.0
+        ],
+        [
+          3.0,
+          0.0
+        ],
+        [
+          5.0,
+          13.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        3.5576,
+        1.0802,
+        5.7727
+      ],
+      "f0_packet_error_px": [
+        3.5176,
+        1.6292,
+        5.6603
+      ],
+      "score": 0.9,
+      "status": "pass",
+      "failed": [],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 157,
+        "obs_sha256": "f007a80353206fc140389d895882eddd41af505ac1ed2553e268554c28399052",
+        "commands_sha256": "f28f16270281eaf16e58bbca38c2ad75ce84268c8bbdc676bfcea708d4ef0fbf",
+        "state_sha256": "8b89baac1795af472569ea7d0cf089719b5277e3b20f1b2ae661a545b9862d2a",
+        "frames": 671,
+        "substeps": 5360,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.940696716308594e-05,
+        "max_rotation_deg": 1.720872050007113e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        3.858,
+        4.4984,
+        5.7268,
+        4.1598,
+        3.1833,
+        5.5618,
+        4.8825,
+        5.3073,
+        4.7436,
+        4.3859,
+        3.9899,
+        6.4773,
+        2.7149,
+        4.9534,
+        6.0733,
+        3.6909,
+        4.7189,
+        4.0433
+      ],
+      "overtravel_mm": 0.9773,
+      "stroke_F268_mm": null,
+      "switch_count": 18
+    },
+    {
+      "trial": "shared-N",
+      "episode": 159,
+      "table_mm": 8.95,
+      "xy_mm": [
+        [
+          0.0,
+          15.0
+        ],
+        [
+          10.0,
+          7.0
+        ],
+        [
+          0.0,
+          6.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        5.8225,
+        3.9536,
+        3.0524
+      ],
+      "f0_packet_error_px": [
+        5.9693,
+        4.8925,
+        3.1685
+      ],
+      "score": 0.14525462824974622,
+      "status": "provisional",
+      "failed": [
+        "outside_pad_events",
+        "sequence",
+        "reset_after_each",
+        "contact/press_1",
+        "contact/press_6",
+        "contact/press_7",
+        "press_7_triggers"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 159,
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+        "commands_sha256": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+        "state_sha256": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+        "frames": 488,
+        "substeps": 3896,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.024520884654676e-05,
+        "max_rotation_deg": 1.7368773379371768e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        4.6427,
+        3.6308,
+        4.7885,
+        4.1869,
+        4.5478,
+        4.4731,
+        4.5761,
+        5.5258,
+        4.5702,
+        5.0863
+      ],
+      "overtravel_mm": 0.0258,
+      "stroke_F268_mm": 1.161,
+      "switch_count": 9
+    },
+    {
+      "trial": "shared-O",
+      "episode": 159,
+      "table_mm": 7.56,
+      "xy_mm": [
+        [
+          -0.75,
+          13.0
+        ],
+        [
+          8.0,
+          5.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        4.9814,
+        2.9317,
+        1.1362
+      ],
+      "f0_packet_error_px": [
+        5.1525,
+        3.8202,
+        1.1641
+      ],
+      "score": 0.5279865780700241,
+      "status": "provisional",
+      "failed": [
+        "contact/press_1",
+        "contact/press_6",
+        "contact/press_7"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 159,
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+        "commands_sha256": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+        "state_sha256": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+        "frames": 488,
+        "substeps": 3896,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.024520884654676e-05,
+        "max_rotation_deg": 1.7368773379371768e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        3.667,
+        2.8787,
+        3.7375,
+        3.0839,
+        3.4004,
+        3.3733,
+        3.3445,
+        4.6277,
+        4.1393,
+        3.5997
+      ],
+      "overtravel_mm": 0.0,
+      "stroke_F268_mm": 0.0975,
+      "switch_count": 10
+    },
+    {
+      "trial": "shared-P",
+      "episode": 157,
+      "table_mm": 7.86,
+      "xy_mm": [
+        [
+          -1.0,
+          7.0
+        ],
+        [
+          3.0,
+          0.0
+        ],
+        [
+          5.0,
+          13.0
+        ]
+      ],
+      "f0_rgb_error_px": [
+        3.3962,
+        1.0883,
+        5.6045
+      ],
+      "f0_packet_error_px": [
+        3.3565,
+        1.5149,
+        5.4913
+      ],
+      "score": 0.39501740496249577,
+      "status": "provisional",
+      "failed": [
+        "sequence",
+        "press_5_triggers",
+        "press_13_triggers",
+        "press_16_triggers",
+        "contact/press_18"
+      ],
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 157,
+        "obs_sha256": "f007a80353206fc140389d895882eddd41af505ac1ed2553e268554c28399052",
+        "commands_sha256": "f28f16270281eaf16e58bbca38c2ad75ce84268c8bbdc676bfcea708d4ef0fbf",
+        "state_sha256": "8b89baac1795af472569ea7d0cf089719b5277e3b20f1b2ae661a545b9862d2a",
+        "frames": 671,
+        "substeps": 5360,
+        "hz": 240,
+        "dynamic_object_bodies": 8,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.940696716308594e-05,
+        "max_rotation_deg": 1.720872050007113e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "peak_mm": [
+        2.753,
+        3.3835,
+        4.765,
+        3.0629,
+        2.1032,
+        4.4808,
+        3.7937,
+        4.2147,
+        3.6493,
+        3.2972,
+        2.8998,
+        5.8709,
+        1.6081,
+        3.8174,
+        5.4664,
+        2.4751,
+        3.557,
+        2.9275
+      ],
+      "overtravel_mm": 0.3709,
+      "stroke_F268_mm": null,
+      "switch_count": 15
+    }
+  ]
+}

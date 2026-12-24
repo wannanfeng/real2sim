@@ -1,0 +1,234 @@
+{
+  "task": 17,
+  "episode": 159,
+  "scope": "Development calibration on measured follower state. No holdout claim.",
+  "source_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+  "environment_sha256": "04ee424f5c568c9caef4987f34015cad4e4e3ea743da658921a255c2d335b776",
+  "hz": 240,
+  "instruction_supported": true,
+  "table_fit_mm": 7.02,
+  "table_search_mm": [
+    3.0,
+    12.0
+  ],
+  "xy_bound_mm": 15.0,
+  "xy_fit_mm": [
+    [
+      -2.5,
+      8.7
+    ],
+    [
+      8.0,
+      5.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "projection": {
+    "cap_center_px": [
+      [
+        243.86842105263156,
+        222.8859649122807
+      ],
+      [
+        320.467680608365,
+        219.39733840304183
+      ],
+      [
+        391.6224489795918,
+        220.96938775510205
+      ]
+    ],
+    "projected_midheight_px": [
+      [
+        242.8333,
+        219.1834
+      ],
+      [
+        323.2278,
+        216.8346
+      ],
+      [
+        392.1024,
+        220.0005
+      ]
+    ],
+    "center_residual_px": [
+      3.8445,
+      3.7664,
+      1.0813
+    ],
+    "held_out_p95_px": {
+      "screw": 7.446263319219435,
+      "led": 2.923986106453281
+    },
+    "station_sha256": "1ed47ad983146dd6c0e06c6b211aa28e60d7f60154a2b65dd00df7fdb99ebcb0",
+    "caveat": "F0 centers supplied the nominal XY. Held-out residuals describe other station features. Neither provides ground truth for the contact centers or table height."
+  },
+  "actuation_net_N": 1.29236,
+  "model_evidence": "Engineering hypothesis based on v11.priors switch analogues and E159 drift observations. Damping and cap mass are not independently identified.",
+  "screening": {
+    "radius_mm": 76.0,
+    "effective_apex_mm": 38.36,
+    "bias_mm": [
+      0.0,
+      -4.0
+    ],
+    "basis": "Upper SDK convex vertices within radius 25 mm. Effective intercept and slope estimated from E159 development residuals. The parabolic surface is an offline approximation without rim clipping. Actual contact depends on the cooked hulls and the free base in PhysX.",
+    "windows": "All measured-FK substeps of each registered arm-button attempt. Local region is within six frames of the effort peak. End is the last recorded frame interval. Gaps use nominal table height and fitted horizontal centers. Null means no vertices passed broad phase."
+  },
+  "stages": [
+    {
+      "stage": "press_1",
+      "arm": "left",
+      "button": "left",
+      "peak_frame": 131,
+      "frames": [
+        107,
+        144
+      ],
+      "initial_fk_offset_mm": 6.5279,
+      "local_gap_mm": 3.5871,
+      "outside_local_gap_mm": 6.8483,
+      "end_gap_mm": null,
+      "estimated_peak_travel_mm": 3.4329
+    },
+    {
+      "stage": "press_2",
+      "arm": "left",
+      "button": "left",
+      "peak_frame": 158,
+      "frames": [
+        145,
+        169
+      ],
+      "initial_fk_offset_mm": 11.1791,
+      "local_gap_mm": 4.271,
+      "outside_local_gap_mm": 6.5181,
+      "end_gap_mm": 9.115,
+      "estimated_peak_travel_mm": 2.749
+    },
+    {
+      "stage": "press_3",
+      "arm": "left",
+      "button": "left",
+      "peak_frame": 182,
+      "frames": [
+        170,
+        193
+      ],
+      "initial_fk_offset_mm": 3.4776,
+      "local_gap_mm": 3.455,
+      "outside_local_gap_mm": 6.4136,
+      "end_gap_mm": 8.493,
+      "estimated_peak_travel_mm": 3.565
+    },
+    {
+      "stage": "press_4",
+      "arm": "left",
+      "button": "left",
+      "peak_frame": 205,
+      "frames": [
+        194,
+        216
+      ],
+      "initial_fk_offset_mm": 9.3064,
+      "local_gap_mm": 4.3016,
+      "outside_local_gap_mm": 7.3964,
+      "end_gap_mm": 12.9229,
+      "estimated_peak_travel_mm": 2.7184
+    },
+    {
+      "stage": "press_5",
+      "arm": "left",
+      "button": "left",
+      "peak_frame": 228,
+      "frames": [
+        217,
+        241
+      ],
+      "initial_fk_offset_mm": 6.361,
+      "local_gap_mm": 4.1485,
+      "outside_local_gap_mm": 6.5998,
+      "end_gap_mm": 12.6968,
+      "estimated_peak_travel_mm": 2.8715
+    },
+    {
+      "stage": "press_6",
+      "arm": "left",
+      "button": "left",
+      "peak_frame": 256,
+      "frames": [
+        242,
+        268
+      ],
+      "initial_fk_offset_mm": 2.6019,
+      "local_gap_mm": 3.8279,
+      "outside_local_gap_mm": 6.0635,
+      "end_gap_mm": 7.3109,
+      "estimated_peak_travel_mm": 3.1921
+    },
+    {
+      "stage": "press_7",
+      "arm": "left",
+      "button": "left",
+      "peak_frame": 281,
+      "frames": [
+        269,
+        302
+      ],
+      "initial_fk_offset_mm": 6.4261,
+      "local_gap_mm": 4.1197,
+      "outside_local_gap_mm": 7.2147,
+      "end_gap_mm": null,
+      "estimated_peak_travel_mm": 2.9003
+    },
+    {
+      "stage": "press_8",
+      "arm": "right",
+      "button": "confirm",
+      "peak_frame": 325,
+      "frames": [
+        303,
+        359
+      ],
+      "initial_fk_offset_mm": 3.8484,
+      "local_gap_mm": 3.039,
+      "outside_local_gap_mm": 10.8413,
+      "end_gap_mm": null,
+      "estimated_peak_travel_mm": 3.981
+    },
+    {
+      "stage": "press_9",
+      "arm": "left",
+      "button": "middle",
+      "peak_frame": 395,
+      "frames": [
+        360,
+        423
+      ],
+      "initial_fk_offset_mm": 12.8612,
+      "local_gap_mm": 3.364,
+      "outside_local_gap_mm": 8.1885,
+      "end_gap_mm": null,
+      "estimated_peak_travel_mm": 3.656
+    },
+    {
+      "stage": "press_10",
+      "arm": "right",
+      "button": "confirm",
+      "peak_frame": 452,
+      "frames": [
+        424,
+        476
+      ],
+      "initial_fk_offset_mm": 2.9243,
+      "local_gap_mm": 3.8858,
+      "outside_local_gap_mm": 10.6529,
+      "end_gap_mm": null,
+      "estimated_peak_travel_mm": 3.1342
+    }
+  ]
+}

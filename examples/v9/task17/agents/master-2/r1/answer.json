@@ -1,0 +1,103 @@
+{
+  "rationale": "The shared 0.4 kg, 1.85 friction model passed both episodes. Lighter bases failed stability gates, while reducing friction to 1.45 produced 72.072 mm confirm drift in episode 161. Independently test slightly higher base friction for confirm stability and softer springs for contact timing. Both are engineering hypotheses with positive preload. Preserve all 23 triggers and both episode passes.",
+  "parameters": {
+    "stiffness": {
+      "window": "E161.5",
+      "channel": "effort",
+      "prior": "P.stiffness",
+      "prediction": "At 850 N/m, predict contact duration closer to the 402.282 ms proxy than 341.667 ms while retaining travel above 2.7 mm. Switch analogues provide scale only."
+    },
+    "damping": {
+      "window": "E161.2",
+      "channel": "raw",
+      "prior": "P.damping",
+      "prediction": "Keeping 6.5 N s/m should preserve reset below 0.8 mm during rapid middle repeats in both alternatives."
+    },
+    "base_mu": {
+      "window": "E161.13",
+      "channel": "action",
+      "prior": "P.base_mu",
+      "prediction": "Increasing friction to 1.95 should reduce final confirm drift below 2.829 mm while keeping tilt below 4 degrees. The sliding analogue cannot calibrate this interface."
+    },
+    "cap_mu": {
+      "window": "E159.9",
+      "channel": "wrist",
+      "prior": "P.cap_mu",
+      "prediction": "Retaining 0.5 should preserve the eccentric middle trigger and drift below 3 mm. Maximum combination with grip friction 1.32 limits identification."
+    },
+    "base_mass": {
+      "window": "E159.6",
+      "channel": "velocity",
+      "prior": "P.base_mass",
+      "prediction": "Keeping 0.4 kg should preserve left press 6 drift below 3 mm and tilt below 4 degrees. The successful upper-bound value remains an engineering assumption."
+    },
+    "cap_mass": {
+      "window": "E161.9",
+      "channel": "state",
+      "prior": "P.cap_mass",
+      "prediction": "Keeping 0.023 kg should preserve rapid left triggering and reset below 0.8 mm. Minimum proposed preload force is 0.4675 N against approximately 0.226 N cap weight."
+    }
+  },
+  "episodes": {
+    "161": {
+      "window": "E161.5",
+      "finding": "Nominal missed middle presses 5 and 6. Friction alone restored contact but produced 36.835 degrees middle tilt. The shared heavy model passed at 87.603, with middle tilt 1.996 degrees, left drift 0.583 mm and confirm drift 2.829 mm. Press 5 contact credit remained 0.705."
+    },
+    "159": {
+      "window": "E159.6",
+      "finding": "Nominal left drift reached 53.613 mm despite ten triggers. At 0.26 kg, press 6 still reached 4.545 mm drift and 5.767 degrees tilt. The shared heavy model passed at 92.558 with maximum left, middle and confirm drifts of 1.769, 0.490 and 1.151 mm. Press 2 contact exceeded its proxy by 148.558 ms."
+    }
+  },
+  "channels": {
+    "action": {
+      "window": "E161.13",
+      "reason": "Grip command range reached 0.9752 during the eccentric final confirm. Preserve the original command and check stability through withdrawal."
+    },
+    "state": {
+      "window": "E161.9",
+      "reason": "Follower grip remained between 0.0252 and 0.0270 during the eccentric repeat. This supports a repeatability check without measuring cap motion."
+    },
+    "velocity": {
+      "window": "E159.6",
+      "reason": "Joint speed was 0.06174 rad/s RMS despite substantial simulated instability at 0.26 kg. Joint speed cannot establish base mass."
+    },
+    "effort": {
+      "window": "E161.5",
+      "reason": "The 15.0501 Nm torque contrast range supports an attempt near frame 241. Its magnitude cannot establish contact force or stiffness."
+    },
+    "raw": {
+      "window": "E161.2",
+      "reason": "The timestamped effort peak occurred at 4.908975 s with an 8.975 ms shift and 11.211 ms maximum sampling gap. This constrains repeat timing."
+    },
+    "rgb": {
+      "window": "E161.8",
+      "reason": "Three valid color samples showed shifts of -3.02 and 1.45 pixels. These image proxies cannot establish physical base displacement."
+    },
+    "wrist": {
+      "window": "E159.9",
+      "reason": "Endpoint change reached 68.08 percent during eccentric pressing. Camera motion and occlusion prevent isolation of cap slip."
+    },
+    "depth": {
+      "window": "E161.5",
+      "reason": "Central range changed from 113 to 99 to 146 mm, consistent with approach and withdrawal. It cannot identify cap stroke or base tilt."
+    }
+  },
+  "models": [
+    {
+      "stiffness": 1050,
+      "damping": 6.5,
+      "base_mu": 1.95,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.023
+    },
+    {
+      "stiffness": 850,
+      "damping": 6.5,
+      "base_mu": 1.85,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.023
+    }
+  ]
+}

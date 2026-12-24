@@ -1,0 +1,13 @@
+{
+  "freeze": "e73fbb6507754c5e714c92aca87bf538b199f6a0d82cc156ddaf29a2788d4e4d",
+  "tests": "62bbfa702f8262fdfb629ee687e0ab56c008ccc0fb33a7bb7185e4a3f99afb16",
+  "total": 13,
+  "turns": 2,
+  "threads": 1,
+  "stages": [
+    "nominal-s0",
+    "expert-r1-s0",
+    "expert-r2-s0",
+    "heldout-s0"
+  ]
+}

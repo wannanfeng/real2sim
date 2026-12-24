@@ -1,0 +1,6 @@
+{
+  "parameters": "{\"count_second\": {\"values\": [{\"text\": \"left\"}]}, \"count_first\": {\"values\": [{\"text\": \"middle\"}]}, \"n_first\": {\"values\": [{\"integer\": \"2\"}]}, \"n_second\": {\"values\": [{\"integer\": \"1\"}]}}",
+  "episode_index": 170,
+  "length": 310,
+  "task_family": "ROBODOJO-REAL-17"
+}

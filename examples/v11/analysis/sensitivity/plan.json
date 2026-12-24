@@ -1,0 +1,87 @@
+{
+  "design": "Development sensitivity on two previously fitted Task 17 scenes. No held-out evaluation or selection.",
+  "prediction": "Lower registration may lose triggers. Higher registration may prevent release or increase drift.",
+  "criteria": "Original episode-specific CRF-v3.1 gates and scores. Also check recorded motion, threshold crossings, releases and base displacement from raw traces. Retain every run. No retuning.",
+  "trials": [
+    {
+      "episode": 157,
+      "lane": 1,
+      "name": "rob-157-m100",
+      "table_mm": 8.08,
+      "candidate_sha": "b2a06f1a7237dd95b57f7722e6655828ff5721d40e95962dc385887700411e99",
+      "baseline_sha": "4c528d41f855627832d054cb105fdfcae75b07103ecf72b925acfd0fa5a9670f"
+    },
+    {
+      "episode": 157,
+      "lane": 1,
+      "name": "rob-157-m050",
+      "table_mm": 8.58,
+      "candidate_sha": "d51f01b51d097458c46ad21bc85435a124b273db483b85389032ef5ed554e23b",
+      "baseline_sha": "4c528d41f855627832d054cb105fdfcae75b07103ecf72b925acfd0fa5a9670f"
+    },
+    {
+      "episode": 157,
+      "lane": 1,
+      "name": "rob-157-p050",
+      "table_mm": 9.58,
+      "candidate_sha": "198aa38f65d8d923c9a95cff912d11f9c9564e10487f678f269249e3e6bd2c9b",
+      "baseline_sha": "4c528d41f855627832d054cb105fdfcae75b07103ecf72b925acfd0fa5a9670f"
+    },
+    {
+      "episode": 157,
+      "lane": 1,
+      "name": "rob-157-p100",
+      "table_mm": 10.08,
+      "candidate_sha": "fc435345ccd5c82e62edb3829a64b09b858b08a15fcde9615574e268bf3fbd87",
+      "baseline_sha": "4c528d41f855627832d054cb105fdfcae75b07103ecf72b925acfd0fa5a9670f"
+    },
+    {
+      "episode": 157,
+      "lane": 1,
+      "name": "rob-157-mean",
+      "table_mm": 8.05,
+      "candidate_sha": "79f67b6407c1f3f7d7730b5f492162a46a9f2ed8f0a1ee8f49c555cb13470209",
+      "baseline_sha": "4c528d41f855627832d054cb105fdfcae75b07103ecf72b925acfd0fa5a9670f"
+    },
+    {
+      "episode": 159,
+      "lane": 2,
+      "name": "rob-159-m100",
+      "table_mm": 6.02,
+      "candidate_sha": "4a34df2249a2c2d960230eb66a25f58b8366eff44f9170b5c8e21365f6f218fd",
+      "baseline_sha": "504eec75ff1c4f602572b635c2940dbbe1b502fd7842a9cbed4508bc0acc5269"
+    },
+    {
+      "episode": 159,
+      "lane": 2,
+      "name": "rob-159-m050",
+      "table_mm": 6.52,
+      "candidate_sha": "8556e375d4d01fd147806c87a11f75df6441ce4f4a476f045b984aa5c14449b8",
+      "baseline_sha": "504eec75ff1c4f602572b635c2940dbbe1b502fd7842a9cbed4508bc0acc5269"
+    },
+    {
+      "episode": 159,
+      "lane": 2,
+      "name": "rob-159-p050",
+      "table_mm": 7.52,
+      "candidate_sha": "d5617455b3ccea0e3fc9008adde14389cc01cf9739be5b1209f778ecf5f7d14b",
+      "baseline_sha": "504eec75ff1c4f602572b635c2940dbbe1b502fd7842a9cbed4508bc0acc5269"
+    },
+    {
+      "episode": 159,
+      "lane": 2,
+      "name": "rob-159-p100",
+      "table_mm": 8.02,
+      "candidate_sha": "03e8ad44e8e8c9cffd8106e11f0ad56e5b02eb092ab3bd013d28cd7e9812f14d",
+      "baseline_sha": "504eec75ff1c4f602572b635c2940dbbe1b502fd7842a9cbed4508bc0acc5269"
+    },
+    {
+      "episode": 159,
+      "lane": 2,
+      "name": "rob-159-mean",
+      "table_mm": 8.05,
+      "candidate_sha": "aa265e015c99769c9f499d99f363f1f305c38fd9acf87e61b6422b0465cc58c8",
+      "baseline_sha": "504eec75ff1c4f602572b635c2940dbbe1b502fd7842a9cbed4508bc0acc5269"
+    }
+  ]
+}

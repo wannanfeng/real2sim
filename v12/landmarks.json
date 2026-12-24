@@ -1,0 +1,15 @@
+{
+  "05-99": [
+    {"object":"rack", "frame":339, "uv":[307,227], "local_z_mm":10, "radius":23},
+    {"object":"white_mug", "frame":650, "uv":[289,222], "local_z_mm":46, "radius":12}
+  ],
+  "39-487": [
+    {"object":"green_bell_pepper", "frame":218, "uv":[259,274], "local_z_mm":44, "radius":14},
+    {"object":"figurine_2", "frame":400, "uv":[286,190], "local_z_mm":16, "radius":7},
+    {"object":"yellow_bell_pepper", "frame":585, "uv":[270,268], "local_z_mm":44, "radius":13},
+    {"object":"green_bell_pepper", "frame":618, "uv":[206,171], "local_z_mm":44, "radius":14},
+    {"object":"yellow_bell_pepper", "frame":814, "uv":[178,171], "local_z_mm":44, "radius":14},
+    {"object":"red_bell_pepper", "frame":1050, "uv":[203,192], "local_z_mm":44, "radius":12},
+    {"object":"black_smartwatch", "frame":1050, "uv":[430,164], "local_z_mm":6, "radius":15}
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "case": "17-173",
+  "values": {
+    "sequence": [
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "max_base_drift_mm": 1.1119110979955646,
+    "max_digit_drift_mm": 0.00030392533599376284,
+    "max_tilt_deg": 1.089261497917402,
+    "reset_after_each": true,
+    "outside_pad_events": 0,
+    "press_1_triggers": [
+      0
+    ],
+    "press_1_other_stroke_mm": 0.0007054671638800792,
+    "press_2_triggers": [
+      0
+    ],
+    "press_2_other_stroke_mm": 0.0007054671638800792,
+    "press_3_triggers": [
+      0
+    ],
+    "press_3_other_stroke_mm": 0.0007054671638800792,
+    "press_4_triggers": [
+      2
+    ],
+    "press_4_other_stroke_mm": 0.0007026586456363794,
+    "press_5_triggers": [],
+    "press_5_other_stroke_mm": 0.0007064111526828236,
+    "press_6_triggers": [
+      1
+    ],
+    "press_6_other_stroke_mm": 0.0007064111526828236,
+    "press_7_triggers": [],
+    "press_7_other_stroke_mm": 0.0007064111526828236,
+    "press_8_triggers": [],
+    "press_8_other_stroke_mm": 0.0007064111526828236,
+    "press_9_triggers": [
+      1
+    ],
+    "press_9_other_stroke_mm": 0.0007064111526828236,
+    "press_10_triggers": [],
+    "press_10_other_stroke_mm": 0.0007064111526828236,
+    "press_11_triggers": [
+      1
+    ],
+    "press_11_other_stroke_mm": 0.0007064111526828236,
+    "press_12_triggers": [
+      2
+    ],
+    "press_12_other_stroke_mm": 0.0006998670180918634,
+    "dynamic_bodies": true,
+    "active_colliders": true,
+    "static_table": true,
+    "joint_topology": true,
+    "slider_0_mm": 5.499999970197678,
+    "slider_1_mm": 5.499999970197678,
+    "slider_2_mm": 5.499999970197678,
+    "body_0_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_1_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_2_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_3_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_4_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_5_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ]
+  },
+  "events": {
+    "press_1": [
+      [
+        "L-left",
+        155.42605059696
+      ]
+    ],
+    "press_2": [
+      [
+        "L-left",
+        212.60644844571138
+      ]
+    ],
+    "press_3": [
+      [
+        "L-left",
+        275.71181803383536
+      ]
+    ],
+    "press_4": [
+      [
+        "R-confirm",
+        382.22195285726104
+      ]
+    ],
+    "press_5": [
+      [
+        "L-middle",
+        474.2423166944968
+      ]
+    ],
+    "press_6": [
+      [
+        "L-middle",
+        521.8865272913804
+      ]
+    ],
+    "press_7": [],
+    "press_8": [],
+    "press_9": [
+      [
+        "L-middle",
+        673.6333071912671
+      ]
+    ],
+    "press_10": [
+      [
+        "L-middle",
+        726.3821564382587
+      ]
+    ],
+    "press_11": [
+      [
+        "L-middle",
+        783.6061931528424
+      ]
+    ],
+    "press_12": [
+      [
+        "R-confirm",
+        859.2627525442143
+      ]
+    ]
+  },
+  "diagnostics": {
+    "hit_frames": [
+      [
+        151.0,
+        0
+      ],
+      [
+        207.875,
+        0
+      ],
+      [
+        271.875,
+        0
+      ],
+      [
+        377.625,
+        2
+      ],
+      [
+        518.0,
+        1
+      ],
+      [
+        669.75,
+        1
+      ],
+      [
+        780.375,
+        1
+      ],
+      [
+        856.25,
+        2
+      ]
+    ],
+    "peak_stroke_mm": [
+      5.561962886414106,
+      5.602070480513222,
+      5.540665485615601
+    ],
+    "command_sha256": "1ac15ea2662ba6e91d4f8a8cd87117c40baa4a5e62a1ed3510d7705b77c2df08",
+    "action_source": "replay",
+    "frames": 901,
+    "tcp_peak_mm": 11.000000000000288,
+    "tcp_rms_mm": 2.5119434883807252,
+    "tcp_peak_deg": 3.1945284701301985e-06,
+    "edited_fraction_vs_follower": 0.31555555555555553,
+    "max_gap_change_mm": 0.0,
+    "params_sha256": "9074a93f001857344680079cf0f0abade3ad4b849bd6d512c456ae3e5b3b0f28",
+    "obs_sha256": "69eb251b25ab7072e3cdd0f399e148fadf1383e4f389d9140269c3265e77ea61",
+    "source": {
+      "states.npz": "b16db5ef97aa1a821974da3ffc49a673a0fafa01fccd54c6c6d726efbc5df8c4",
+      "substeps.npz": "b7b2ff9e809e1cafbee6f378241fd086dc96a8dfc1b2e9ce03de3d47d0de9372",
+      "construction.usdc": "536d53aad52feefe07efc5c50b61e2062eeb6923db3a21e3f5a105bbded262c9"
+    }
+  }
+}

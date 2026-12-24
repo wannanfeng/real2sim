@@ -1,0 +1,4 @@
+group,k,episodes,accepted,physical_pass,exact_observed,exact_instruction,incomplete_sources,errors,crf_mean,crf_min,contact_f1,response,coverage,drift_max_mm,tcp_rms_mean_mm,measured_events,simulated_events,instruction_events,correct_windows,expected_windows
+all_tests,1,9,6,7,7,6,1,0,95.13353687652427,82.10690023956725,1.0,0.9753086419753088,1.0,2.396324935593973,19.10430976396263,111,108,112,108,111
+common,1,7,5,6,6,5,1,0,96.46969566738703,90.65147985837878,1.0,0.9920634920634921,1.0,2.396324935593973,19.468893697811474,89,88,90,88,89
+calibration,1,1,0,0,1,1,0,0,95.07415989481554,95.07415989481554,1.0,1.0,1.0,10.912249848210243,20.664260610177642,13,13,13,13,13

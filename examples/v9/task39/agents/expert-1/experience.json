@@ -1,0 +1,863 @@
+{
+  "episodes": [
+    487
+  ],
+  "rounds": [
+    {
+      "rationale": "Nominal replay scores 83.997 but fails qualification. Red and yellow analog spans exceed the 50 mm proxy by 46.79 and 32.51 mm. Both retain successful grasps. Test reduced band stiffness and reduced lug stiffness independently. These are engineering hypotheses. Retail masses cannot identify rotational coefficients. Preserve the black watch and failed yellow pickup. Pepper release failures remain unresolved.",
+      "parameters": {
+        "digital_k": {
+          "window": "E487.9",
+          "channel": "state",
+          "prior": "P.digital_k",
+          "prediction": "Hold nominal stiffness. Expect black end span above 155 mm with full retention and opposed grasp."
+        },
+        "analog_k": {
+          "window": "E487.11",
+          "channel": "wrist",
+          "prior": "P.analog_k",
+          "prediction": "Model 1 reduces distributed stiffness. Expect red span below 80 mm and yellow span below 82.51 mm without grasp loss."
+        },
+        "analog_d": {
+          "window": "E487.12",
+          "channel": "velocity",
+          "prior": "P.analog_d",
+          "prediction": "Hold damping constant. Test whether either stiffness reduction decreases yellow reopening from the nominal 23.78 mm."
+        },
+        "analog_lug_k": {
+          "window": "E487.12",
+          "channel": "depth",
+          "prior": "P.analog_lug_k",
+          "prediction": "Model 2 softens the lug alone. Expect smaller final spans for both analog watches with full bin retention."
+        }
+      },
+      "episodes": {
+        "487": {
+          "window": "E487.10",
+          "finding": "The failed yellow pickup has minimum grip 0.0236 and nominal false lift 0.026 mm. Preserve this miss and all three successful watch carries. Red and yellow pepper release clearance also failed."
+        }
+      },
+      "channels": {
+        "action": {
+          "window": "E487.10",
+          "reason": "Grip command range 0.973 accompanies the failed pickup. Command excursion alone cannot establish contact."
+        },
+        "state": {
+          "window": "E487.9",
+          "reason": "Minimum grip 0.3872 provides a closure cue consistent with the successful simulated black carry."
+        },
+        "velocity": {
+          "window": "E487.12",
+          "reason": "Arm speed RMS 0.30141 rad/s describes excitation but cannot identify passive joint damping."
+        },
+        "effort": {
+          "window": "E487.11",
+          "reason": "Torque contrast range 16.0047 Nm provides timing context only. It is uncalibrated for contact force."
+        },
+        "raw": {
+          "window": "E487.12",
+          "reason": "Raw effort peak shifts by 2347.909 ms. Avoid inferring release timing from this peak."
+        },
+        "rgb": {
+          "window": "E487.10",
+          "reason": "Endpoint change 25.23% is weaker than the later yellow attempt. Region change cannot establish pickup."
+        },
+        "wrist": {
+          "window": "E487.11",
+          "reason": "Endpoint change 89.89% indicates substantial scene motion. It cannot measure strap folding directly."
+        },
+        "depth": {
+          "window": "E487.12",
+          "reason": "Camera range changes from 87 to 407 mm. This is a motion cue with uncertain object identity."
+        }
+      },
+      "models": [
+        {
+          "digital_k": 0.0193378,
+          "analog_k": 0.0085,
+          "analog_d": 9.2e-05,
+          "analog_lug_k": 0.00016
+        },
+        {
+          "digital_k": 0.0193378,
+          "analog_k": 0.013,
+          "analog_d": 9.2e-05,
+          "analog_lug_k": 9e-05
+        }
+      ]
+    },
+    {
+      "rationale": "Softening the band worsened red and yellow spans to 171.13 and 96.64 mm. Softening only the lug improved them to 78.31 and 72.38 mm, but both failed the 50 mm proxy. Test the positive lower lug stiffness bound while preserving the other coefficients. This is an engineering sensitivity test. Catalog masses cannot establish joint stiffness.",
+      "parameters": {
+        "digital_k": {
+          "window": "E487.9",
+          "channel": "state",
+          "prior": "P.digital_k",
+          "prediction": "Keep nominal stiffness. Expect black span above 155 mm, full retention and zero grasp dropout."
+        },
+        "analog_k": {
+          "window": "E487.11",
+          "channel": "wrist",
+          "prior": "P.analog_k",
+          "prediction": "Keep nominal band stiffness. Expect red span below 78.31 mm with uninterrupted opposed contact during carry."
+        },
+        "analog_d": {
+          "window": "E487.12",
+          "channel": "velocity",
+          "prior": "P.analog_d",
+          "prediction": "Keep nominal damping. Expect yellow reopening after its minimum span to remain below 5 mm."
+        },
+        "analog_lug_k": {
+          "window": "E487.12",
+          "channel": "depth",
+          "prior": "P.analog_lug_k",
+          "prediction": "Reduce lug stiffness alone to 0.00006 N m/rad. Expect red and yellow final spans below 78.31 and 72.38 mm respectively, with full retention."
+        }
+      },
+      "episodes": {
+        "487": {
+          "window": "E487.10",
+          "finding": "The best replay scored 85.914 without qualifying. Preserve the yellow miss with 0.026 mm simulated false lift and all three successful watch carries. Both analog span failures and both pepper release clearance failures remain unresolved."
+        }
+      },
+      "channels": {
+        "action": {
+          "window": "E487.10",
+          "reason": "Grip command range 0.973 accompanied the missed pickup. Command range alone cannot establish grasp."
+        },
+        "state": {
+          "window": "E487.9",
+          "reason": "Minimum normalized grip 0.3872 supports preserving the successful black carry as a control."
+        },
+        "velocity": {
+          "window": "E487.12",
+          "reason": "Arm speed RMS 0.30141 rad/s describes recorded movement but does not identify strap damping."
+        },
+        "effort": {
+          "window": "E487.11",
+          "reason": "Joint torque contrast ranges over 16.0047 Nm. It cannot establish lug stiffness or contact force."
+        },
+        "raw": {
+          "window": "E487.12",
+          "reason": "The 2347.909 ms effort peak shift undermines precise release timing inference from the torque peak."
+        },
+        "rgb": {
+          "window": "E487.10",
+          "reason": "Endpoint change of 25.23% is lower than the successful retry's 49.59%. Object identity remains uncertain."
+        },
+        "wrist": {
+          "window": "E487.11",
+          "reason": "Endpoint change of 89.89% provides motion context without directly measuring the red strap span."
+        },
+        "depth": {
+          "window": "E487.12",
+          "reason": "Camera range increased from 87 to 407 mm. The region cannot independently establish object height or folding."
+        }
+      },
+      "models": [
+        {
+          "digital_k": 0.0193378,
+          "analog_k": 0.013,
+          "analog_d": 9.2e-05,
+          "analog_lug_k": 6e-05
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "index": 3,
+    "model": {
+      "digital_k": 0.0193378,
+      "analog_k": 0.013,
+      "analog_d": 9.2e-05,
+      "analog_lug_k": 6e-05
+    },
+    "passes": 0,
+    "mean": 88.0531971803056,
+    "minimum": 88.0531971803056,
+    "qualified": false,
+    "trials": [
+      "expert-1-r2-m1-ep487"
+    ]
+  },
+  "trials": [
+    {
+      "id": "nominal-ep487",
+      "episode": 487,
+      "model": {
+        "digital_k": 0.0193378,
+        "analog_k": 0.013,
+        "analog_d": 9.2e-05,
+        "analog_lug_k": 0.00016
+      },
+      "score": 83.997,
+      "failed": [
+        "body_6_end_span_mm",
+        "body_7_end_span_mm",
+        "yellow_place_post_release_clear",
+        "red_place_post_release_clear",
+        "dynamics/red_right_end_span",
+        "dynamics/yellow_left_end_span"
+      ],
+      "status": "provisional",
+      "diagnostics": {
+        "black_right": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 299.9188620597124,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 41.07045694196677,
+          "surface_p95_mm": 0.16586071882019726,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 224.758056238483,
+          "end_span_mm": 205.60208570363048,
+          "minimum_span_after_release_mm": 189.76708659715888
+        },
+        "yellow_left_miss": {
+          "dual_part_fraction": 0.0,
+          "opposed_fraction": 0.0,
+          "opposed_normal_fraction": null,
+          "longest_dropout_ms": 433.3333333333333,
+          "peak_lift_mm": 0.025860033929347992,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 33.565767965557434,
+          "surface_p95_mm": 0.1688237426977644
+        },
+        "red_right": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 301.48362228646874,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 34.811410683858114,
+          "surface_p95_mm": 0.08998508854781724,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 214.79065801358342,
+          "end_span_mm": 96.79230751749368,
+          "minimum_span_after_release_mm": 86.33203047138493
+        },
+        "yellow_left": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 312.89922120049596,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 34.54584379592275,
+          "surface_p95_mm": 0.21571981421240718,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 214.79164520689446,
+          "end_span_mm": 82.50728889333811,
+          "minimum_span_after_release_mm": 58.72750133587654
+        }
+      },
+      "probes": {
+        "black_right_wrong_pinch_ms": 0.0,
+        "black_right_released": 1,
+        "black_right_surface_error": 0.16586071882019726,
+        "black_right_two_pad_duty": 1.0,
+        "black_right_opposed": 1.0,
+        "black_right_opposed_normals": 1.0,
+        "black_right_dropout": 0.0,
+        "black_right_lift": 299.9188620597124,
+        "black_right_carry_width": 41.07045694196677,
+        "black_right_carry_height": 299.9188620597124,
+        "black_right_bin_retention": 1.0,
+        "black_right_end_span": 205.60208570363048,
+        "yellow_left_miss_wrong_pinch_ms": 0.0,
+        "yellow_left_miss_released": 1,
+        "yellow_left_miss_surface_error": 0.1688237426977644,
+        "yellow_left_miss_false_lift": 0.025860033929347992,
+        "red_right_wrong_pinch_ms": 0.0,
+        "red_right_released": 1,
+        "red_right_surface_error": 0.08998508854781724,
+        "red_right_two_pad_duty": 1.0,
+        "red_right_opposed": 1.0,
+        "red_right_opposed_normals": 1.0,
+        "red_right_dropout": 0.0,
+        "red_right_lift": 301.48362228646874,
+        "red_right_carry_width": 34.811410683858114,
+        "red_right_carry_height": 301.48362228646874,
+        "red_right_bin_retention": 1.0,
+        "red_right_end_span": 96.79230751749368,
+        "yellow_left_wrong_pinch_ms": 0.0,
+        "yellow_left_released": 1,
+        "yellow_left_surface_error": 0.21571981421240718,
+        "yellow_left_two_pad_duty": 1.0,
+        "yellow_left_opposed": 1.0,
+        "yellow_left_opposed_normals": 1.0,
+        "yellow_left_dropout": 0.0,
+        "yellow_left_lift": 312.89922120049596,
+        "yellow_left_carry_width": 34.54584379592275,
+        "yellow_left_carry_height": 312.89922120049596,
+        "yellow_left_bin_retention": 1.0,
+        "yellow_left_end_span": 82.50728889333811
+      },
+      "stages": {
+        "green_transfer": [
+          1.0,
+          0.95
+        ],
+        "bear_first": [
+          1.0,
+          0.993
+        ],
+        "bear_second": [
+          1.0,
+          1.0
+        ],
+        "green_place": [
+          1.0,
+          0.933
+        ],
+        "yellow_transfer": [
+          1.0,
+          0.987
+        ],
+        "yellow_place": [
+          1.0,
+          0.82
+        ],
+        "red_transfer": [
+          1.0,
+          0.893
+        ],
+        "red_place": [
+          1.0,
+          0.789
+        ],
+        "black_right": [
+          1.0,
+          0.97
+        ],
+        "yellow_left_miss": [
+          1.0,
+          1.0
+        ],
+        "red_right": [
+          1.0,
+          0.989
+        ],
+        "yellow_left": [
+          1.0,
+          0.979
+        ]
+      }
+    },
+    {
+      "id": "expert-1-r1-m1-ep487",
+      "episode": 487,
+      "model": {
+        "digital_k": 0.0193378,
+        "analog_k": 0.0085,
+        "analog_d": 9.2e-05,
+        "analog_lug_k": 0.00016
+      },
+      "score": 82.245,
+      "failed": [
+        "body_6_end_span_mm",
+        "body_7_end_span_mm",
+        "yellow_place_post_release_clear",
+        "red_place_post_release_clear",
+        "dynamics/red_right_end_span",
+        "dynamics/yellow_left_end_span"
+      ],
+      "status": "provisional",
+      "diagnostics": {
+        "black_right": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 299.88556867465377,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 41.13261884413387,
+          "surface_p95_mm": 0.16568307084426406,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 224.75430430740104,
+          "end_span_mm": 208.38383627824217,
+          "minimum_span_after_release_mm": 194.27831036272167
+        },
+        "yellow_left_miss": {
+          "dual_part_fraction": 0.0,
+          "opposed_fraction": 0.0,
+          "opposed_normal_fraction": null,
+          "longest_dropout_ms": 433.3333333333333,
+          "peak_lift_mm": 0.029023736715316772,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 33.56698876138343,
+          "surface_p95_mm": 0.12931734425588204
+        },
+        "red_right": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 301.48754781112075,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 34.811470571415285,
+          "surface_p95_mm": 0.08986163844548781,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 214.76656194949314,
+          "end_span_mm": 171.1329972408042,
+          "minimum_span_after_release_mm": 92.7737538199685
+        },
+        "yellow_left": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 312.45615100488067,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 34.56435463392911,
+          "surface_p95_mm": 0.1945097671770986,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 214.76803703334585,
+          "end_span_mm": 96.64439522312422,
+          "minimum_span_after_release_mm": 56.018251902697465
+        }
+      },
+      "probes": {
+        "black_right_wrong_pinch_ms": 0.0,
+        "black_right_released": 1,
+        "black_right_surface_error": 0.16568307084426406,
+        "black_right_two_pad_duty": 1.0,
+        "black_right_opposed": 1.0,
+        "black_right_opposed_normals": 1.0,
+        "black_right_dropout": 0.0,
+        "black_right_lift": 299.88556867465377,
+        "black_right_carry_width": 41.13261884413387,
+        "black_right_carry_height": 299.88556867465377,
+        "black_right_bin_retention": 1.0,
+        "black_right_end_span": 208.38383627824217,
+        "yellow_left_miss_wrong_pinch_ms": 0.0,
+        "yellow_left_miss_released": 1,
+        "yellow_left_miss_surface_error": 0.12931734425588204,
+        "yellow_left_miss_false_lift": 0.029023736715316772,
+        "red_right_wrong_pinch_ms": 0.0,
+        "red_right_released": 1,
+        "red_right_surface_error": 0.08986163844548781,
+        "red_right_two_pad_duty": 1.0,
+        "red_right_opposed": 1.0,
+        "red_right_opposed_normals": 1.0,
+        "red_right_dropout": 0.0,
+        "red_right_lift": 301.48754781112075,
+        "red_right_carry_width": 34.811470571415285,
+        "red_right_carry_height": 301.48754781112075,
+        "red_right_bin_retention": 1.0,
+        "red_right_end_span": 171.1329972408042,
+        "yellow_left_wrong_pinch_ms": 0.0,
+        "yellow_left_released": 1,
+        "yellow_left_surface_error": 0.1945097671770986,
+        "yellow_left_two_pad_duty": 1.0,
+        "yellow_left_opposed": 1.0,
+        "yellow_left_opposed_normals": 1.0,
+        "yellow_left_dropout": 0.0,
+        "yellow_left_lift": 312.45615100488067,
+        "yellow_left_carry_width": 34.56435463392911,
+        "yellow_left_carry_height": 312.45615100488067,
+        "yellow_left_bin_retention": 1.0,
+        "yellow_left_end_span": 96.64439522312422
+      },
+      "stages": {
+        "green_transfer": [
+          1.0,
+          0.95
+        ],
+        "bear_first": [
+          1.0,
+          0.993
+        ],
+        "bear_second": [
+          1.0,
+          1.0
+        ],
+        "green_place": [
+          1.0,
+          0.933
+        ],
+        "yellow_transfer": [
+          1.0,
+          0.987
+        ],
+        "yellow_place": [
+          1.0,
+          0.82
+        ],
+        "red_transfer": [
+          1.0,
+          0.893
+        ],
+        "red_place": [
+          1.0,
+          0.789
+        ],
+        "black_right": [
+          1.0,
+          0.969
+        ],
+        "yellow_left_miss": [
+          1.0,
+          1.0
+        ],
+        "red_right": [
+          1.0,
+          0.989
+        ],
+        "yellow_left": [
+          1.0,
+          0.979
+        ]
+      }
+    },
+    {
+      "id": "expert-1-r1-m2-ep487",
+      "episode": 487,
+      "model": {
+        "digital_k": 0.0193378,
+        "analog_k": 0.013,
+        "analog_d": 9.2e-05,
+        "analog_lug_k": 9e-05
+      },
+      "score": 85.914,
+      "failed": [
+        "body_6_end_span_mm",
+        "body_7_end_span_mm",
+        "yellow_place_post_release_clear",
+        "red_place_post_release_clear",
+        "dynamics/red_right_end_span",
+        "dynamics/yellow_left_end_span"
+      ],
+      "status": "provisional",
+      "diagnostics": {
+        "black_right": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 299.8609784990549,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 41.10891211221876,
+          "surface_p95_mm": 0.16799289315888025,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 224.75503087804896,
+          "end_span_mm": 209.94640384207943,
+          "minimum_span_after_release_mm": 196.51567997633916
+        },
+        "yellow_left_miss": {
+          "dual_part_fraction": 0.0,
+          "opposed_fraction": 0.0,
+          "opposed_normal_fraction": null,
+          "longest_dropout_ms": 433.3333333333333,
+          "peak_lift_mm": 0.025991350412368774,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 33.565813099594784,
+          "surface_p95_mm": 0.17040707437463573
+        },
+        "red_right": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 301.48189328610897,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 34.81136643232524,
+          "surface_p95_mm": 0.08990222520978969,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 214.78908974640288,
+          "end_span_mm": 78.3083929146425,
+          "minimum_span_after_release_mm": 75.34523962382508
+        },
+        "yellow_left": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 312.90366081520915,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 34.54933876187663,
+          "surface_p95_mm": 0.21905080127841198,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 214.7918339050692,
+          "end_span_mm": 72.38349490188344,
+          "minimum_span_after_release_mm": 69.05825347843214
+        }
+      },
+      "probes": {
+        "black_right_wrong_pinch_ms": 0.0,
+        "black_right_released": 1,
+        "black_right_surface_error": 0.16799289315888025,
+        "black_right_two_pad_duty": 1.0,
+        "black_right_opposed": 1.0,
+        "black_right_opposed_normals": 1.0,
+        "black_right_dropout": 0.0,
+        "black_right_lift": 299.8609784990549,
+        "black_right_carry_width": 41.10891211221876,
+        "black_right_carry_height": 299.8609784990549,
+        "black_right_bin_retention": 1.0,
+        "black_right_end_span": 209.94640384207943,
+        "yellow_left_miss_wrong_pinch_ms": 0.0,
+        "yellow_left_miss_released": 1,
+        "yellow_left_miss_surface_error": 0.17040707437463573,
+        "yellow_left_miss_false_lift": 0.025991350412368774,
+        "red_right_wrong_pinch_ms": 0.0,
+        "red_right_released": 1,
+        "red_right_surface_error": 0.08990222520978969,
+        "red_right_two_pad_duty": 1.0,
+        "red_right_opposed": 1.0,
+        "red_right_opposed_normals": 1.0,
+        "red_right_dropout": 0.0,
+        "red_right_lift": 301.48189328610897,
+        "red_right_carry_width": 34.81136643232524,
+        "red_right_carry_height": 301.48189328610897,
+        "red_right_bin_retention": 1.0,
+        "red_right_end_span": 78.3083929146425,
+        "yellow_left_wrong_pinch_ms": 0.0,
+        "yellow_left_released": 1,
+        "yellow_left_surface_error": 0.21905080127841198,
+        "yellow_left_two_pad_duty": 1.0,
+        "yellow_left_opposed": 1.0,
+        "yellow_left_opposed_normals": 1.0,
+        "yellow_left_dropout": 0.0,
+        "yellow_left_lift": 312.90366081520915,
+        "yellow_left_carry_width": 34.54933876187663,
+        "yellow_left_carry_height": 312.90366081520915,
+        "yellow_left_bin_retention": 1.0,
+        "yellow_left_end_span": 72.38349490188344
+      },
+      "stages": {
+        "green_transfer": [
+          1.0,
+          0.95
+        ],
+        "bear_first": [
+          1.0,
+          0.993
+        ],
+        "bear_second": [
+          1.0,
+          1.0
+        ],
+        "green_place": [
+          1.0,
+          0.933
+        ],
+        "yellow_transfer": [
+          1.0,
+          0.987
+        ],
+        "yellow_place": [
+          1.0,
+          0.82
+        ],
+        "red_transfer": [
+          1.0,
+          0.893
+        ],
+        "red_place": [
+          1.0,
+          0.789
+        ],
+        "black_right": [
+          1.0,
+          0.97
+        ],
+        "yellow_left_miss": [
+          1.0,
+          1.0
+        ],
+        "red_right": [
+          1.0,
+          0.989
+        ],
+        "yellow_left": [
+          1.0,
+          0.979
+        ]
+      }
+    },
+    {
+      "id": "expert-1-r2-m1-ep487",
+      "episode": 487,
+      "model": {
+        "digital_k": 0.0193378,
+        "analog_k": 0.013,
+        "analog_d": 9.2e-05,
+        "analog_lug_k": 6e-05
+      },
+      "score": 88.053,
+      "failed": [
+        "body_7_end_span_mm",
+        "yellow_place_post_release_clear",
+        "red_place_post_release_clear",
+        "dynamics/yellow_left_end_span"
+      ],
+      "status": "provisional",
+      "diagnostics": {
+        "black_right": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 299.8929084278643,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 41.06228961789705,
+          "surface_p95_mm": 0.16415874308806677,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 224.75970617744053,
+          "end_span_mm": 201.72308722793522,
+          "minimum_span_after_release_mm": 199.42895686703156
+        },
+        "yellow_left_miss": {
+          "dual_part_fraction": 0.0,
+          "opposed_fraction": 0.0,
+          "opposed_normal_fraction": null,
+          "longest_dropout_ms": 433.3333333333333,
+          "peak_lift_mm": 0.026352237910032272,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 33.565801732128385,
+          "surface_p95_mm": 0.13175901338995813
+        },
+        "red_right": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 301.483859308064,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 34.81136421972252,
+          "surface_p95_mm": 0.08997700467923869,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 214.7861781873943,
+          "end_span_mm": 29.187357035786423,
+          "minimum_span_after_release_mm": 29.11237667158531
+        },
+        "yellow_left": {
+          "dual_part_fraction": 1.0,
+          "opposed_fraction": 1.0,
+          "opposed_normal_fraction": 1.0,
+          "longest_dropout_ms": 0.0,
+          "peak_lift_mm": 312.91802739724517,
+          "other_pinch_ms": 0.0,
+          "post_release_clear": true,
+          "carry_width_mm": 34.56411075421342,
+          "surface_p95_mm": 0.1803401963933507,
+          "retained_fraction": 1.0,
+          "initial_span_mm": 214.79173728727451,
+          "end_span_mm": 78.64910724578687,
+          "minimum_span_after_release_mm": 35.71094096869606
+        }
+      },
+      "probes": {
+        "black_right_wrong_pinch_ms": 0.0,
+        "black_right_released": 1,
+        "black_right_surface_error": 0.16415874308806677,
+        "black_right_two_pad_duty": 1.0,
+        "black_right_opposed": 1.0,
+        "black_right_opposed_normals": 1.0,
+        "black_right_dropout": 0.0,
+        "black_right_lift": 299.8929084278643,
+        "black_right_carry_width": 41.06228961789705,
+        "black_right_carry_height": 299.8929084278643,
+        "black_right_bin_retention": 1.0,
+        "black_right_end_span": 201.72308722793522,
+        "yellow_left_miss_wrong_pinch_ms": 0.0,
+        "yellow_left_miss_released": 1,
+        "yellow_left_miss_surface_error": 0.13175901338995813,
+        "yellow_left_miss_false_lift": 0.026352237910032272,
+        "red_right_wrong_pinch_ms": 0.0,
+        "red_right_released": 1,
+        "red_right_surface_error": 0.08997700467923869,
+        "red_right_two_pad_duty": 1.0,
+        "red_right_opposed": 1.0,
+        "red_right_opposed_normals": 1.0,
+        "red_right_dropout": 0.0,
+        "red_right_lift": 301.483859308064,
+        "red_right_carry_width": 34.81136421972252,
+        "red_right_carry_height": 301.483859308064,
+        "red_right_bin_retention": 1.0,
+        "red_right_end_span": 29.187357035786423,
+        "yellow_left_wrong_pinch_ms": 0.0,
+        "yellow_left_released": 1,
+        "yellow_left_surface_error": 0.1803401963933507,
+        "yellow_left_two_pad_duty": 1.0,
+        "yellow_left_opposed": 1.0,
+        "yellow_left_opposed_normals": 1.0,
+        "yellow_left_dropout": 0.0,
+        "yellow_left_lift": 312.91802739724517,
+        "yellow_left_carry_width": 34.56411075421342,
+        "yellow_left_carry_height": 312.91802739724517,
+        "yellow_left_bin_retention": 1.0,
+        "yellow_left_end_span": 78.64910724578687
+      },
+      "stages": {
+        "green_transfer": [
+          1.0,
+          0.95
+        ],
+        "bear_first": [
+          1.0,
+          0.993
+        ],
+        "bear_second": [
+          1.0,
+          1.0
+        ],
+        "green_place": [
+          1.0,
+          0.933
+        ],
+        "yellow_transfer": [
+          1.0,
+          0.987
+        ],
+        "yellow_place": [
+          1.0,
+          0.82
+        ],
+        "red_transfer": [
+          1.0,
+          0.893
+        ],
+        "red_place": [
+          1.0,
+          0.789
+        ],
+        "black_right": [
+          1.0,
+          0.97
+        ],
+        "yellow_left_miss": [
+          1.0,
+          1.0
+        ],
+        "red_right": [
+          1.0,
+          0.989
+        ],
+        "yellow_left": [
+          1.0,
+          0.979
+        ]
+      }
+    }
+  ]
+}

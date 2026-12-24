@@ -1,0 +1,185 @@
+{
+  "available": 96,
+  "expected": 96,
+  "windows": 12,
+  "channels": {
+    "action": 12,
+    "state": 12,
+    "velocity": 12,
+    "effort": 12,
+    "raw": 12,
+    "rgb": 12,
+    "wrist": 12,
+    "depth": 12
+  },
+  "matrix": [
+    {
+      "stage": "rack_approach",
+      "object": "rack",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "rack_grasp",
+      "object": "rack",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "rack_carry",
+      "object": "rack",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "rack_place",
+      "object": "rack",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "white_grasp",
+      "object": "white_mug",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "white_carry",
+      "object": "white_mug",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "white_thread",
+      "object": "white_mug",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "white_release",
+      "object": "white_mug",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "pink_grasp",
+      "object": "pink_mug",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "pink_carry",
+      "object": "pink_mug",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "pink_thread",
+      "object": "pink_mug",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "pink_release",
+      "object": "pink_mug",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    }
+  ]
+}

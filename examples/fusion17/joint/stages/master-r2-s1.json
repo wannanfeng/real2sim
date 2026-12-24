@@ -1,0 +1,168 @@
+{
+  "jobs": [
+    {
+      "id": "master-2-r2-m1-ep159",
+      "episode": 159,
+      "model": {
+        "stiffness": 1350,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "master-3-r2-m1-ep159",
+      "episode": 159,
+      "model": {
+        "stiffness": 900,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    }
+  ],
+  "records": [
+    {
+      "id": "master-2-r2-m1-ep159",
+      "episode": 159,
+      "control": "direct",
+      "model_sha256": "e83aa73b128299a368543cd798375e8e40523b026cea6b2f902e23c8e4f1589b",
+      "score_sha256": "4074989df41ac28d5629b5cc0c4438d9bff95a5b975c7c4a67feac356cba5403",
+      "observation_sha256": "f7a18587b6bfc44c86a75e0b1f24a188ae9d758f62eba35f5965bdf21132940a",
+      "elapsed_s": 8.719145979732275
+    },
+    {
+      "id": "master-3-r2-m1-ep159",
+      "episode": 159,
+      "control": "direct",
+      "model_sha256": "30ba185b03e9abb025516c0f01af6da25818a6aae1b974c9c0b16a4fb8e8aa69",
+      "score_sha256": "fb47486aabdac713b3cf7b9f0ef9157e05bbfe54a28a5cd2f921c1075e901fea",
+      "observation_sha256": "9975614a71720446da1ab4f64f313fdb977220cbbf159d57311e1cdbae045580",
+      "elapsed_s": 8.06675829552114
+    }
+  ],
+  "rows": [
+    {
+      "id": "master-2-r2-m1-ep159",
+      "episode": 159,
+      "control": "direct",
+      "error": null,
+      "score": 98.80037914474107,
+      "physical_pass": true,
+      "accepted": true,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [],
+      "contact_f1": 1.0,
+      "response": 1.0,
+      "base_drift_mm": 1.0666915515521822,
+      "issued": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "command_sha256": "69500d9a945bc5235b287fec4da1ec8363a920c7a62a832d37aedde9af7bee91",
+      "tcp_peak_mm": 53.41556816961133,
+      "tcp_rms_mm": 18.51680291952062,
+      "outcome_sha256": "4074989df41ac28d5629b5cc0c4438d9bff95a5b975c7c4a67feac356cba5403",
+      "seconds": 8.719145979732275
+    },
+    {
+      "id": "master-3-r2-m1-ep159",
+      "episode": 159,
+      "control": "direct",
+      "error": null,
+      "score": 98.82532398400912,
+      "physical_pass": true,
+      "accepted": true,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [],
+      "contact_f1": 1.0,
+      "response": 1.0,
+      "base_drift_mm": 1.6504732963735629,
+      "issued": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "command_sha256": "69500d9a945bc5235b287fec4da1ec8363a920c7a62a832d37aedde9af7bee91",
+      "tcp_peak_mm": 53.41556816961133,
+      "tcp_rms_mm": 18.51680291952062,
+      "outcome_sha256": "fb47486aabdac713b3cf7b9f0ef9157e05bbfe54a28a5cd2f921c1075e901fea",
+      "seconds": 8.06675829552114
+    }
+  ]
+}

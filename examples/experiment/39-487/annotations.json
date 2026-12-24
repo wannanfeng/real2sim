@@ -1,0 +1,305 @@
+{
+  "task": 39,
+  "episode": 487,
+  "frames": 1398,
+  "events": [
+    {
+      "id": "green_transfer",
+      "object": 2,
+      "side": 1,
+      "start": 72,
+      "end": 216,
+      "close": [
+        88,
+        100
+      ],
+      "carry": [
+        106,
+        145
+      ],
+      "release": [
+        152,
+        164
+      ],
+      "expected_part": "body",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 72.40684824585915,
+      "tcp_rise_mm": 157.9493878368677
+    },
+    {
+      "id": "bear_first",
+      "object": 0,
+      "side": 0,
+      "start": 198,
+      "end": 405,
+      "close": [
+        235,
+        247
+      ],
+      "carry": [
+        253,
+        366
+      ],
+      "release": [
+        373,
+        385
+      ],
+      "expected_part": "body",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 20.07893728762865,
+      "tcp_rise_mm": 231.77650788505366
+    },
+    {
+      "id": "bear_second",
+      "object": 1,
+      "side": 1,
+      "start": 245,
+      "end": 457,
+      "close": [
+        286,
+        298
+      ],
+      "carry": [
+        304,
+        408
+      ],
+      "release": [
+        415,
+        427
+      ],
+      "expected_part": "body",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 19.41361143440008,
+      "tcp_rise_mm": 250.946768002777
+    },
+    {
+      "id": "green_place",
+      "object": 2,
+      "side": 0,
+      "start": 456,
+      "end": 580,
+      "close": [
+        468,
+        480
+      ],
+      "carry": [
+        486,
+        528
+      ],
+      "release": [
+        535,
+        547
+      ],
+      "expected_part": "body",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 63.16921536326409,
+      "tcp_rise_mm": 255.70945200985074
+    },
+    {
+      "id": "yellow_transfer",
+      "object": 3,
+      "side": 1,
+      "start": 477,
+      "end": 608,
+      "close": [
+        499,
+        511
+      ],
+      "carry": [
+        517,
+        553
+      ],
+      "release": [
+        560,
+        572
+      ],
+      "expected_part": "body",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 70.63038296699524,
+      "tcp_rise_mm": 103.66061936021914
+    },
+    {
+      "id": "yellow_place",
+      "object": 3,
+      "side": 0,
+      "start": 604,
+      "end": 767,
+      "close": [
+        620,
+        632
+      ],
+      "carry": [
+        638,
+        708
+      ],
+      "release": [
+        715,
+        727
+      ],
+      "expected_part": "body",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 69.35596867203712,
+      "tcp_rise_mm": 272.69763603456107
+    },
+    {
+      "id": "red_transfer",
+      "object": 4,
+      "side": 1,
+      "start": 651,
+      "end": 797,
+      "close": [
+        673,
+        685
+      ],
+      "carry": [
+        691,
+        737
+      ],
+      "release": [
+        744,
+        756
+      ],
+      "expected_part": "body",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 63.31035178899766,
+      "tcp_rise_mm": 162.949312878857
+    },
+    {
+      "id": "red_place",
+      "object": 4,
+      "side": 0,
+      "start": 803,
+      "end": 953,
+      "close": [
+        829,
+        841
+      ],
+      "carry": [
+        847,
+        901
+      ],
+      "release": [
+        908,
+        920
+      ],
+      "expected_part": "body",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 64.82088149785996,
+      "tcp_rise_mm": 210.76879022551083
+    },
+    {
+      "id": "black_right",
+      "object": 5,
+      "side": 1,
+      "start": 832,
+      "end": 1022,
+      "close": [
+        858,
+        870
+      ],
+      "carry": [
+        876,
+        966
+      ],
+      "release": [
+        973,
+        985
+      ],
+      "expected_part": "case",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 37.460292211174966,
+      "tcp_rise_mm": 301.7687301265657
+    },
+    {
+      "id": "yellow_left_miss",
+      "object": 7,
+      "side": 0,
+      "start": 1014,
+      "end": 1128,
+      "close": [
+        1040,
+        1052
+      ],
+      "carry": null,
+      "release": [
+        1080,
+        1092
+      ],
+      "expected_part": "case",
+      "outcome": "failed",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 33.72576820850372,
+      "tcp_rise_mm": 18.986246541181277
+    },
+    {
+      "id": "red_right",
+      "object": 6,
+      "side": 1,
+      "start": 1086,
+      "end": 1277,
+      "close": [
+        1131,
+        1143
+      ],
+      "carry": [
+        1149,
+        1221
+      ],
+      "release": [
+        1228,
+        1240
+      ],
+      "expected_part": "case",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 36.77919715940953,
+      "tcp_rise_mm": 299.7249224905001
+    },
+    {
+      "id": "yellow_left",
+      "object": 7,
+      "side": 0,
+      "start": 1140,
+      "end": 1397,
+      "close": [
+        1165,
+        1177
+      ],
+      "carry": [
+        1183,
+        1296
+      ],
+      "release": [
+        1303,
+        1315
+      ],
+      "expected_part": "case",
+      "outcome": "transport",
+      "evidence": "Recorded wrist and follower landmarks, 30 Hz. Closing and opening are window estimates.",
+      "gap_mm": 37.434303116798404,
+      "tcp_rise_mm": 310.36129752567086
+    }
+  ],
+  "obs_sha256": "b12f70dc7390e39e3a385c4b1990e8bb262707aec9ca5e5218bd8182d623bbd2",
+  "target_bins": {
+    "5": 10,
+    "6": 10,
+    "7": 10
+  },
+  "other_target_bins": {
+    "0": 9,
+    "1": 9,
+    "2": 8,
+    "3": 8,
+    "4": 8
+  }
+}

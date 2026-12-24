@@ -1,0 +1,100 @@
+{
+  "protocol": "bcef12d5b92e95895c1ce23ff9c796515749611b955c5d6255767bde8b8811b6",
+  "calls": [
+    {
+      "meta": {
+        "thread_digest": "e649432cad232c0fed19cba0a2a3753074926ef20efe3d59d203098a15c0901a",
+        "model": "cli-default",
+        "transport": "codex-exec",
+        "sandbox": "readOnly",
+        "turn_digest": "4677be11642aeb876408c8142c4c5c46a930f91568f7edba816ddfd5b2316579",
+        "usage": {
+          "input_tokens": 22078,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 677,
+          "reasoning_output_tokens": 0
+        },
+        "seconds": 21.505,
+        "tools": [],
+        "resumed": false
+      },
+      "request": "1c51704edfb9ec0294ca9c3900cccaca7f9ba049593fde0caa9d27485422b90e",
+      "response": "1c31b1b4ce88bd9c34079087e1f1736bc952fc85bc8f036767faf956eefef58a",
+      "correction": null,
+      "attempt": 0,
+      "agent": "expert-1",
+      "round": 1,
+      "cited": [
+        "action",
+        "depth",
+        "effort",
+        "raw",
+        "rgb",
+        "state",
+        "velocity",
+        "wrist"
+      ],
+      "deferred": []
+    },
+    {
+      "meta": {
+        "thread_digest": "e649432cad232c0fed19cba0a2a3753074926ef20efe3d59d203098a15c0901a",
+        "model": "cli-default",
+        "transport": "codex-exec",
+        "sandbox": "readOnly",
+        "turn_digest": "036a66c67b2e86d8fafdf0e9637ef771ee9747cbc0ca1bab228d2a07b1a6a852",
+        "usage": {
+          "input_tokens": 56410,
+          "cached_input_tokens": 22075,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 1329,
+          "reasoning_output_tokens": 0
+        },
+        "seconds": 25.895,
+        "tools": [],
+        "resumed": true
+      },
+      "request": "7ecc1cc6247d15c37bd1c8fcbb72e3c95f7c9d0ea4d405ebebb8a0949590d1e0",
+      "response": "8f4b726cba98dc72042b057e33c6b4883b3bb9ab7d09ee0cef5977eccf9e5da3",
+      "correction": null,
+      "attempt": 0,
+      "agent": "expert-1",
+      "round": 2,
+      "cited": [
+        "action",
+        "depth",
+        "effort",
+        "raw",
+        "rgb",
+        "state",
+        "velocity",
+        "wrist"
+      ],
+      "deferred": []
+    }
+  ],
+  "calibration": "2dcc30ec90297461707bcfb9c78b49af1adc6103707cba53b6d5a843c6118cb2",
+  "threads": {
+    "expert-1": "e649432cad232c0fed19cba0a2a3753074926ef20efe3d59d203098a15c0901a"
+  },
+  "chosen": {
+    "1": {
+      "index": 3,
+      "model": {
+        "digital_k": 0.0193378,
+        "analog_k": 0.013,
+        "analog_d": 9.2e-05,
+        "analog_lug_k": 6e-05
+      },
+      "passes": 0,
+      "mean": 88.0531971803056,
+      "minimum": 88.0531971803056,
+      "qualified": false,
+      "trials": [
+        "expert-1-r2-m1-ep487"
+      ]
+    }
+  },
+  "experiences": "fa5e2d6bd870c39063ab191298495e2daed6a484020ccf0a7b6928861d516d1b"
+}

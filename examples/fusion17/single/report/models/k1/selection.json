@@ -1,0 +1,65 @@
+{
+  "calibration": [
+    161
+  ],
+  "selected": 1,
+  "model": {
+    "stiffness": 1050.0,
+    "damping": 6.5,
+    "base_mu": 2.0,
+    "cap_mu": 0.5,
+    "base_mass": 0.4,
+    "cap_mass": 0.023
+  },
+  "models": [
+    {
+      "stiffness": 1050.0,
+      "damping": 6.5,
+      "base_mu": 1.12,
+      "cap_mu": 0.5,
+      "base_mass": 0.132,
+      "cap_mass": 0.023
+    },
+    {
+      "stiffness": 1050.0,
+      "damping": 6.5,
+      "base_mu": 2.0,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.023
+    },
+    {
+      "stiffness": 1200.0,
+      "damping": 9.0,
+      "base_mu": 1.95,
+      "cap_mu": 0.5,
+      "base_mass": 0.36,
+      "cap_mass": 0.016
+    },
+    {
+      "stiffness": 500.0,
+      "damping": 4.5,
+      "base_mu": 2.0,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.016
+    }
+  ],
+  "calibration_ids": [
+    [
+      "nominal-ep161"
+    ],
+    [
+      "expert-1-r1-m1-ep161"
+    ],
+    [
+      "expert-1-r1-m2-ep161"
+    ],
+    [
+      "expert-1-r2-m1-ep161"
+    ]
+  ],
+  "owner": "expert-1",
+  "control": "direct",
+  "freeze": "e73fbb6507754c5e714c92aca87bf538b199f6a0d82cc156ddaf29a2788d4e4d"
+}

@@ -1,0 +1,26 @@
+{
+  "rationale": "The 161 expert's winner passes both episodes, whereas the 159 winner fails middle drift and tilt in 161. Retain the jointly successful base and cap properties. Candidate 1 isolates increased damping using the 159 expert's successful setting. Candidate 2 independently tests moderately increased stiffness while preserving the jointly successful damping. Both target greater transient stability without sacrificing the 23 intended triggers and successful resets. Neither proposal has been replayed. The coefficients are calibration hypotheses, with no claim of physical identifiability.",
+  "evidence": {
+    "base": "Nominal 161 middle displacement reaches (+0.054784, -0.068811) m and confirm reaches (-0.027496, -0.052046) m. Nominal 159 left reaches (-0.012233, -0.052198) m, while middle moves (-0.011449, -0.018854) m in one attempt. These signed movements support substantially increased sliding resistance. The 161 base-only revision recovers every trigger but leaves 0.005300 m middle drift and 0.12303 rad tilt. The lighter, lower-friction combination worsens these to 0.023519 m and 0.54280 rad. In 159, increasing base mass alone from 0.390 to 0.400 kg slightly worsens left and middle stability while improving confirm. Favor 0.390\u20130.400 kg and friction 2.0, retaining 0.400 kg because the joint winner passes both episodes. Its 161 middle peak drift of 0.002624 m despite final XY displacement of (-0.000336, 0.000013) m indicates residual transient rocking.",
+    "cap": "The 0.016 kg cap combination performs well in 159, particularly on left, but transfers to 161 with middle drift of 0.003310 m and tilt of 0.07877 rad, exceeding both limits. The 0.045 kg combination reduces those values to 0.002624 m and 0.06791 rad while keeping 161 confirm drift at 0.002168 m. Its 159 left drift increases to 0.002277 m, although confirm improves to 0.000926 m and all guards pass. Retain 0.045 kg to protect the more restrictive middle response. The independent contribution of cap inertia remains weakly established because drive and base properties changed concurrently. Retain cap friction 0.5 because the fixed grip coefficient determines effective friction at 1.32.",
+    "drive": "The jointly successful 1450 N/m and 6.5 N\u00b7s/m combination preserves timing and release in both episodes, with simulated travel of 0.005552\u20130.005591 m against a 0.0027 m threshold. The 1050 N/m and 9 N\u00b7s/m combination passes 159 but leaves excessive middle rocking in 161. The 800 N/m combination produces severe instability in 161 despite successful triggering. Candidate 1 tests whether 9 N\u00b7s/m damping improves transient suppression with the heavier cap and proven stiffness. Candidate 2 tests 1650 N/m to reduce compression and bottoming transients, retaining 6.5 N\u00b7s/m to isolate stiffness. Their respective preload forces of 0.7975 and 0.9075 N exceed the 0.44145 N cap weight. Increased transmitted forces, delayed triggering, residual rocking and simulated travel beyond the nominal stroke remain concerns. Load proxies provide no direct switch or displacement measurements."
+  },
+  "models": [
+    {
+      "stiffness": 1450,
+      "damping": 9,
+      "base_mu": 2,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.045
+    },
+    {
+      "stiffness": 1650,
+      "damping": 6.5,
+      "base_mu": 2,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.045
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "jobs": [
+    {
+      "id": "expert-1-r2-m1-ep161",
+      "episode": 161,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "expert-3-r2-m1-ep173",
+      "episode": 173,
+      "model": {
+        "stiffness": 480.0,
+        "damping": 2.5,
+        "base_mu": 1.85,
+        "cap_mu": 0.5,
+        "base_mass": 0.24,
+        "cap_mass": 0.023
+      },
+      "control": "direct",
+      "visual": false
+    }
+  ],
+  "records": [
+    {
+      "id": "expert-1-r2-m1-ep161",
+      "episode": 161,
+      "control": "direct",
+      "model_sha256": "7fad21386b19f27996e02d140b6ce7b3c19727613c7dc5aa36a305cd8ffd6285",
+      "score_sha256": "5e2dbd89477c61cc45adc33e935429bb9ab811254bab1bcc560547eca6bda87c",
+      "observation_sha256": "e4709091a3a3d3f3c3ac13441ce17438b7d0c6510a31271ce288c9d0545ce7fd",
+      "elapsed_s": 9.127205077558756
+    },
+    {
+      "id": "expert-3-r2-m1-ep173",
+      "episode": 173,
+      "control": "direct",
+      "model_sha256": "db293968aa41734a8ecd73556055dfd04b20746f9858908a1139f4a4a315b1ef",
+      "score_sha256": "d5126d2cd0b900e8cc27fb651668d0945a2fcd14ab5ff293bb53b56a14b89b90",
+      "observation_sha256": "ec56239dba746e9a2450da60a8143a1239a5c8a187a5cb7edae401b7a0da1348",
+      "elapsed_s": 11.050934171304107
+    }
+  ],
+  "rows": [
+    {
+      "id": "expert-1-r2-m1-ep161",
+      "episode": 161,
+      "control": "direct",
+      "error": null,
+      "score": 96.42293065314915,
+      "physical_pass": true,
+      "accepted": true,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [],
+      "contact_f1": 1.0,
+      "response": 1.0,
+      "base_drift_mm": 2.6241408241736615,
+      "issued": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "observed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "simulated": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "command_sha256": "41ebd697042911075cb41b696d90db05ff9bfae44655fd93746274cdb93f5c59",
+      "tcp_peak_mm": 72.46133738121051,
+      "tcp_rms_mm": 20.664260610177642,
+      "outcome_sha256": "5e2dbd89477c61cc45adc33e935429bb9ab811254bab1bcc560547eca6bda87c",
+      "seconds": 9.127205077558756
+    },
+    {
+      "id": "expert-3-r2-m1-ep173",
+      "episode": 173,
+      "control": "direct",
+      "error": null,
+      "score": 82.4035648708438,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "max_base_drift_mm",
+        "max_tilt_deg",
+        "sequence",
+        "press_7_triggers",
+        "press_8_triggers"
+      ],
+      "contact_f1": 1.0,
+      "response": 0.8333333333333334,
+      "base_drift_mm": 3.406974944220437,
+      "issued": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "command_sha256": "6e7511e65f6434a29f7110f68cc49a86eea29df600c27762356c67f285ac39bc",
+      "tcp_peak_mm": 46.74787736881472,
+      "tcp_rms_mm": 17.139729071462714,
+      "outcome_sha256": "d5126d2cd0b900e8cc27fb651668d0945a2fcd14ab5ff293bb53b56a14b89b90",
+      "seconds": 11.050934171304107
+    }
+  ]
+}

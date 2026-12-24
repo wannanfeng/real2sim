@@ -1,0 +1,115 @@
+{
+  "links": [
+    {
+      "parameter": "stiffness",
+      "window": "E173.7",
+      "stage": "press_7",
+      "object": "middle",
+      "channel": "effort",
+      "measured": {
+        "j2_minus_j3_max_Nm": -15.5759,
+        "peak_frame": 567,
+        "range_Nm": 8.182
+      },
+      "prior": "P.stiffness",
+      "prediction": "Reducing stiffness to 450 N/m should increase simulated travel from 1.8104 and 1.8480 mm toward or above 2.7 mm on presses 7 and 8."
+    },
+    {
+      "parameter": "damping",
+      "window": "E173.11",
+      "stage": "press_11",
+      "object": "middle",
+      "channel": "velocity",
+      "measured": {
+        "speed_rms_rad_s": 0.25146,
+        "max_abs_rad_s": 1.1404
+      },
+      "prior": "P.damping",
+      "prediction": "Retaining 6.5 N s/m should allow reset below 0.8 mm after press 11 despite reduced stiffness."
+    },
+    {
+      "parameter": "base_mu",
+      "window": "E173.10",
+      "stage": "press_10",
+      "object": "middle",
+      "channel": "action",
+      "measured": {
+        "leader_joint_change_rms_rad": 0.0566,
+        "grip_cmd_range_01": 0.0022,
+        "tracking_rms_rad": 0.03543
+      },
+      "prior": "P.base_mu",
+      "prediction": "Retaining 1.95 should preserve the recovered press 10 trigger and keep its drift below 3 mm."
+    },
+    {
+      "parameter": "cap_mu",
+      "window": "E173.8",
+      "stage": "press_8",
+      "object": "middle",
+      "channel": "rgb",
+      "measured": {
+        "approach_mad_rgb8": 7.36,
+        "exit_mad_rgb8": 7.26,
+        "endpoint_change_pct": 1.97,
+        "cap_valid_samples": 2,
+        "cap_dx_px": -0.4,
+        "cap_dy_px": 0.13
+      },
+      "prior": "P.cap_mu",
+      "prediction": "Retaining 0.5 should preserve press 8 contact because the fixed grip friction dominates the maximum combiner."
+    },
+    {
+      "parameter": "base_mass",
+      "window": "E173.2",
+      "stage": "press_2",
+      "object": "left",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.04731,
+        "grip_min_01": 0.0254,
+        "grip_max_01": 0.0272
+      },
+      "prior": "P.base_mass",
+      "prediction": "Increasing base mass to 0.32 kg should reduce press 2 tilt below 6.698 degrees and drift below 4.737 mm. Test against the 4 degree and 3 mm guards."
+    },
+    {
+      "parameter": "cap_mass",
+      "window": "E173.4",
+      "stage": "press_4",
+      "object": "confirm",
+      "channel": "velocity",
+      "measured": {
+        "speed_rms_rad_s": 0.32067,
+        "max_abs_rad_s": 1.5963
+      },
+      "prior": "P.cap_mass",
+      "prediction": "Retaining 0.023 kg leaves positive preload. Confirm presses 4 and 12 should trigger and reset below 0.8 mm."
+    }
+  ],
+  "used": [
+    "action",
+    "depth",
+    "effort",
+    "raw",
+    "rgb",
+    "state",
+    "velocity",
+    "wrist"
+  ],
+  "deferred": [],
+  "evidence_sha256": "5cdfccf3232320e55be1363fe9a39716f75dbd87d95d7b622e9fa82ef8f04e07",
+  "scope": "References verified. Model attention and causal explanations are not directly observable.",
+  "prior_checks": [
+    {
+      "warnings": [
+        "Cap-to-pad friction dominated by pad setting"
+      ],
+      "diagnostics": {
+        "preload_N": 0.24750000000000003,
+        "spring_at_trigger_N": 1.4625,
+        "weight_N": 0.22563,
+        "effective_cap_pad_mu": 1.32
+      }
+    }
+  ]
+}

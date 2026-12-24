@@ -1,0 +1,155 @@
+{
+  "rationale": "The refined replay already reaches the 0.90 evidence ceiling. Preserve its static XY registration and zero yaw. Model 1 raises the entire station by 0.04 mm relative to that replay to test the narrow press 5 travel margin. Model 2 independently softens the spring at the passing height to test post-contact travel. Both retain positive preload. Neither alternative is verified.",
+  "parameters": {
+    "stiffness": {
+      "window": "E159.5",
+      "channel": "effort",
+      "prior": "P.stiffness",
+      "prediction": "Reducing 455 to 420 N/m should increase press 5 travel after contact. Its 2.7155 mm baseline barely clears the trigger."
+    },
+    "damping": {
+      "window": "E159.6",
+      "channel": "velocity",
+      "prior": "P.damping",
+      "prediction": "Retain 4.4 N s/m and check that release remains distinct before press 7, with reset below 0.8 mm."
+    },
+    "base_mu": {
+      "window": "E159.9",
+      "channel": "state",
+      "prior": "P.base_mu",
+      "prediction": "Retain 1.12 and expect eccentric middle contact to remain below 3 mm drift. Sliding analogues lack material confirmation."
+    },
+    "cap_mu": {
+      "window": "E159.9",
+      "channel": "state",
+      "prior": "P.cap_mu",
+      "prediction": "Retain 0.5. The fixed 1.32 grip maximum should mask lower cap friction values during pad contact."
+    },
+    "base_mass": {
+      "window": "E159.8",
+      "channel": "state",
+      "prior": "P.base_mass",
+      "prediction": "Retain 0.132 kg and expect confirm tilt below 4 degrees. Small simulated drift cannot identify base mass."
+    },
+    "cap_mass": {
+      "window": "E159.5",
+      "channel": "effort",
+      "prior": "P.cap_mass",
+      "prediction": "Retain 0.019 kg. Even the softer spring supplies 0.231 N preload against approximately 0.186 N weight, supporting full reset."
+    },
+    "table_mm": {
+      "window": "E159.5",
+      "channel": "state",
+      "prior": "P.table_mm",
+      "prediction": "At 7.05 mm expect greater press 5 travel than at 7.01 mm while preserving distinct contacts for presses 6 and 7."
+    },
+    "left_dx_mm": {
+      "window": "E159.4",
+      "channel": "state",
+      "prior": "P.left_dx_mm",
+      "prediction": "Keep -3 mm. The resulting 381.6 mm center accommodates the opposing press 1 and press 4 sweeps. Both should trigger."
+    },
+    "left_dy_mm": {
+      "window": "E159.7",
+      "channel": "state",
+      "prior": "P.left_dy_mm",
+      "prediction": "Keep +8 mm despite the lower-Y press 7 pad sweep. The passing replay predicts a separate contact near frame 281."
+    },
+    "middle_dx_mm": {
+      "window": "E159.9",
+      "channel": "state",
+      "prior": "P.middle_dx_mm",
+      "prediction": "Keep +9 mm. The 616.5 mm center preserves eccentric engagement with the 600.657 mm TCP and should avoid excessive stroke."
+    },
+    "middle_dy_mm": {
+      "window": "E159.9",
+      "channel": "state",
+      "prior": "P.middle_dy_mm",
+      "prediction": "Keep +6 mm with the oblique finger axis and 332.527\u2013335.005 mm low-pad Y coordinates. Expect travel above 2.7 mm."
+    },
+    "confirm_dx_mm": {
+      "window": "E159.8",
+      "channel": "state",
+      "prior": "P.confirm_dx_mm",
+      "prediction": "Keep zero X residual. Both confirm TCP positions lie about 6 mm below the registered X center and should retain contact."
+    },
+    "confirm_dy_mm": {
+      "window": "E159.10",
+      "channel": "state",
+      "prior": "P.confirm_dy_mm",
+      "prediction": "Keep zero Y residual. Both pad sweeps approach the 331.6 mm center closely. Expect the final confirm trigger near frame 452."
+    }
+  },
+  "episodes": {
+    "159": {
+      "window": "E159.6",
+      "finding": "Nominal missed all ten contacts, leaving all six response coefficients unidentified from that trial. At 7.2 mm presses 6 and 7 triggered but failed contact matching. The 7.01 mm refinement recovered all ten, including eccentric press 9 and both confirms. Press 5 has only 0.0155 mm travel margin. Press 1 contact remains long at 737.5 ms against a 242.2 ms proxy. The simultaneous middle reset change prevents isolating height effects across trials."
+    }
+  },
+  "channels": {
+    "action": {
+      "window": "E159.10",
+      "reason": "The 0.9731 leader grip command range differs from follower opening. Use it only to interpret the final withdrawal."
+    },
+    "state": {
+      "window": "E159.9",
+      "reason": "Measured follower motion defines the eccentric middle sweep. Preserve exact commands and the registered zero yaw for all three buttons."
+    },
+    "velocity": {
+      "window": "E159.6",
+      "reason": "The 0.06174 rad/s RMS supports examining slow repeated contact and release timing without changing robot motion."
+    },
+    "effort": {
+      "window": "E159.5",
+      "reason": "The 10.9306 Nm contrast range anchors the attempt at frame 228. It cannot calibrate spring force or switch state."
+    },
+    "raw": {
+      "window": "E159.6",
+      "reason": "The irregular samples show a 6.203 ms peak shift, much smaller than the earlier simulated contact timing error."
+    },
+    "rgb": {
+      "window": "E159.4",
+      "reason": "Three valid cap samples and 0.69 percent endpoint change provide limited support for stability. They cannot establish a new pose."
+    },
+    "wrist": {
+      "window": "E159.7",
+      "reason": "The 79.29 percent endpoint change supports withdrawal timing. Occlusion and camera motion prevent independent button localization."
+    },
+    "depth": {
+      "window": "E159.9",
+      "reason": "The 149 to 98 to 213 mm range supports approach and departure. Camera range cannot determine worktop height or object identity."
+    }
+  },
+  "models": [
+    {
+      "stiffness": 455,
+      "damping": 4.4,
+      "base_mu": 1.12,
+      "cap_mu": 0.5,
+      "base_mass": 0.132,
+      "cap_mass": 0.019,
+      "table_mm": 7.05,
+      "left_dx_mm": -3,
+      "left_dy_mm": 8,
+      "middle_dx_mm": 9,
+      "middle_dy_mm": 6,
+      "confirm_dx_mm": 0,
+      "confirm_dy_mm": 0
+    },
+    {
+      "stiffness": 420,
+      "damping": 4.4,
+      "base_mu": 1.12,
+      "cap_mu": 0.5,
+      "base_mass": 0.132,
+      "cap_mass": 0.019,
+      "table_mm": 7.01,
+      "left_dx_mm": -3,
+      "left_dy_mm": 8,
+      "middle_dx_mm": 9,
+      "middle_dy_mm": 6,
+      "confirm_dx_mm": 0,
+      "confirm_dy_mm": 0
+    }
+  ]
+}

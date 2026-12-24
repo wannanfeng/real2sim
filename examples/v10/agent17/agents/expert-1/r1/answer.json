@@ -1,0 +1,99 @@
+{
+  "rationale": "Nominal replay scores 1.207 with no triggers. Twelve attempts lack target contact. Only press 5 produces a brief impulse. All six coefficients remain unidentifiable from the missed contacts. Test softer springs and increased base inertia independently. Both preserve positive preload. Neither is expected to recover missing contact.",
+  "parameters": {
+    "stiffness": {
+      "window": "E161.5",
+      "channel": "effort",
+      "prior": "P.stiffness",
+      "prediction": "Reducing stiffness to 550 N/m should increase travel under compressive loading. The 0.3025 N preload exceeds cap weight. The torque contrast cannot establish spring force."
+    },
+    "damping": {
+      "window": "E161.2",
+      "channel": "velocity",
+      "prior": "P.damping",
+      "prediction": "Retain 6.5 N s/m. Without renewed contact, repeat travel should remain below 2.7 mm and reset below 0.8 mm."
+    },
+    "base_mu": {
+      "window": "E161.5",
+      "channel": "state",
+      "prior": "P.base_mu",
+      "prediction": "Retain 1.12. Expect drift below 3 mm in both tests. The sliding analogue cannot establish this tabletop coefficient."
+    },
+    "cap_mu": {
+      "window": "E161.8",
+      "channel": "rgb",
+      "prior": "P.cap_mu",
+      "prediction": "Retain 0.5. The maximum combiner should mask values below grip friction 1.32. The eccentric miss should persist."
+    },
+    "base_mass": {
+      "window": "E161.5",
+      "channel": "raw",
+      "prior": "P.base_mass",
+      "prediction": "Increasing base mass to 0.18 kg should reduce the 0.268 mm drift if the late impulse remains comparable."
+    },
+    "cap_mass": {
+      "window": "E161.3",
+      "channel": "effort",
+      "prior": "P.cap_mass",
+      "prediction": "Retain 0.023 kg. Both models should maintain positive restoring force at rest and reset below 0.8 mm. Switch analogues cannot identify mass."
+    }
+  },
+  "episodes": {
+    "161": {
+      "window": "E161.5",
+      "finding": "All 13 attempts failed contact credit and triggering, including rapid repeats and both confirms. Press 5 alone contacted at frame 259 versus effort peak 241, lasting 4.167 ms against a 402.282 ms proxy with only 0.0008 mm travel. Drift and tilt remained within guards."
+    }
+  },
+  "channels": {
+    "action": {
+      "window": "E161.13",
+      "reason": "Leader grip range 0.9752 highlights command divergence during eccentric confirmation. Replay uses follower state exclusively."
+    },
+    "state": {
+      "window": "E161.5",
+      "reason": "Follower grip stayed within 0.0234 to 0.0236 during the sole simulated target contact."
+    },
+    "velocity": {
+      "window": "E161.2",
+      "reason": "Joint speed RMS 0.1886 rad/s accompanies a rapid repeat with zero simulated contact. Cap velocity is unavailable."
+    },
+    "effort": {
+      "window": "E161.5",
+      "reason": "The 15.0501 Nm contrast range and frame 241 peak provide attempt timing only. Press 3 also peaked without simulated contact."
+    },
+    "raw": {
+      "window": "E161.5",
+      "reason": "Timestamped effort peak at 8.052192 s shifts by 18.859 ms, much less than the 18-frame simulated contact delay."
+    },
+    "rgb": {
+      "window": "E161.8",
+      "reason": "Three valid color samples show a pixel shift of (-3.02, 1.45). This cannot establish base displacement or contact."
+    },
+    "wrist": {
+      "window": "E161.13",
+      "reason": "The 96.36 percent endpoint change may include withdrawal and occlusion. It cannot verify confirmation."
+    },
+    "depth": {
+      "window": "E161.7",
+      "reason": "Camera range changes from 170 to 104 to 272 mm despite zero simulated contact. Region depth cannot establish cap travel."
+    }
+  },
+  "models": [
+    {
+      "stiffness": 550,
+      "damping": 6.5,
+      "base_mu": 1.12,
+      "cap_mu": 0.5,
+      "base_mass": 0.132,
+      "cap_mass": 0.023
+    },
+    {
+      "stiffness": 1050,
+      "damping": 6.5,
+      "base_mu": 1.12,
+      "cap_mu": 0.5,
+      "base_mass": 0.18,
+      "cap_mass": 0.023
+    }
+  ]
+}

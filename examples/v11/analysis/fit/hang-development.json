@@ -1,0 +1,5482 @@
+{
+  "episode": 99,
+  "development_only": true,
+  "recommended": "traction16",
+  "completed": [
+    {
+      "name": "cap14",
+      "score": 0.0706819856681946,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3",
+        "initial/readback"
+      ],
+      "receipt_sha256": "bd94b2249a6f89fad6aa0aa802dde19545b48892f327f57c7c643f8bcb8d03d5",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.0798611111111111,
+          "final_pad_frame": 138.625,
+          "max_lift_mm": 0.00015509630260268636,
+          "end_xyz_mm": [
+            879.6909790039062,
+            433.1180419921875,
+            13.99993896484375
+          ],
+          "center_error_mm": 315.83731148849176,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.04954511149401242,
+            0.4152412625089994
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 578.0,
+          "max_lift_mm": 87.58406448727158,
+          "end_xyz_mm": [
+            538.3347778320312,
+            371.8691101074219,
+            14.10743236541748
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            2.777738401007241,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 918.25,
+          "max_lift_mm": 314.72471221368966,
+          "end_xyz_mm": [
+            576.5848388671875,
+            287.5796813964844,
+            14.107256889343262
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "cap18",
+      "score": 0.09000414922392053,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/pink_rest_u",
+        "dynamics/pink_rest_v",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3",
+        "initial/readback"
+      ],
+      "receipt_sha256": "736a1b96c80c7d09dbce7330a1ec8d9f7e485b1632c824cf98dfeaaf0c9876e8",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.3194444444444444,
+          "final_pad_frame": 139.5,
+          "max_lift_mm": 0.014582298057089105,
+          "end_xyz_mm": [
+            881.0074462890625,
+            432.6088562011719,
+            18.00027847290039
+          ],
+          "center_error_mm": 316.85936908192065,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.05151448884942056,
+            0.4169435292353114
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 596.5625,
+          "max_lift_mm": 84.48846368542604,
+          "end_xyz_mm": [
+            538.8276977539062,
+            357.0904235839844,
+            18.10746955871582
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            1.8923521761313964,
+            1.4983025607762102e-05,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 966.5625,
+          "max_lift_mm": 366.42306330771333,
+          "end_xyz_mm": [
+            735.1283569335938,
+            235.22283935546875,
+            50.60249710083008
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            44.89040723269534,
+            61.66489401253469
+          ]
+        }
+      }
+    },
+    {
+      "name": "center16",
+      "score": 0.10191308725656344,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/pink_rest_u",
+        "dynamics/pink_rest_v",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3"
+      ],
+      "receipt_sha256": "07aa7c57c978a9875bb4a37c95e8c9d08e9ca47737c917373ec8e4e066b24695",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.4930555555555556,
+          "final_pad_frame": 139.375,
+          "max_lift_mm": 0.0811793136990353,
+          "end_xyz_mm": [
+            877.6629028320312,
+            439.1559753417969,
+            16.000001907348633
+          ],
+          "center_error_mm": 316.3435463893683,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.053337184327574505,
+            0.41825319647830383
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 578.0,
+          "max_lift_mm": 85.00752977997537,
+          "end_xyz_mm": [
+            600.40283203125,
+            341.8960266113281,
+            48.70740509033203
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            6.940869591286599,
+            0.6305126423256695,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 983.0,
+          "max_lift_mm": 368.1420465919685,
+          "end_xyz_mm": [
+            656.8475341796875,
+            245.35894775390625,
+            398.02325439453125
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            56.98933041754543,
+            35.448350074633595
+          ]
+        }
+      }
+    },
+    {
+      "name": "center18",
+      "score": 0.11031652656372558,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/pink_rest_v",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3"
+      ],
+      "receipt_sha256": "c409314e83adbb4df9b39df63a37c6272af1679de833e45c89f925f1733d0435",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.53125,
+          "final_pad_frame": 139.875,
+          "max_lift_mm": 0.262507283911539,
+          "end_xyz_mm": [
+            877.5303344726562,
+            438.102783203125,
+            18.000301361083984
+          ],
+          "center_error_mm": 315.8001369718236,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.05377779608625133,
+            0.4188329548756826
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 597.25,
+          "max_lift_mm": 87.68072438599339,
+          "end_xyz_mm": [
+            539.6031494140625,
+            347.8751220703125,
+            18.107690811157227
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            0.5972254251977915,
+            -0.29613531523585834,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 919.3125,
+          "max_lift_mm": 308.65912047034965,
+          "end_xyz_mm": [
+            464.5663146972656,
+            297.28509521484375,
+            46.035648345947266
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            1.790980468585019,
+            3.2490368658960165
+          ]
+        }
+      }
+    },
+    {
+      "name": "post16",
+      "score": 0.09484839334819219,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3",
+        "initial/readback"
+      ],
+      "receipt_sha256": "135392bd188c48666c5f6bae7720a922082bc6b65e95967d6c766dacc5466017",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.24305555555555555,
+          "final_pad_frame": 139.0625,
+          "max_lift_mm": 0.1335061235498074,
+          "end_xyz_mm": [
+            874.2825317382812,
+            444.5841979980469,
+            16.00006675720215
+          ],
+          "center_error_mm": 315.49367273729166,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.055499735567195785,
+            0.42022938187182035
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 593.8125,
+          "max_lift_mm": 87.02462585189133,
+          "end_xyz_mm": [
+            561.81298828125,
+            361.98638916015625,
+            16.107481002807617
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            3.0712545871701025,
+            0.05065178211384591,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 919.3125,
+          "max_lift_mm": 315.00350929725823,
+          "end_xyz_mm": [
+            569.548095703125,
+            257.7384338378906,
+            16.107763290405273
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "post18",
+      "score": 0.09037561310877698,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/pink_rest_u",
+        "dynamics/pink_rest_v",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3",
+        "initial/readback"
+      ],
+      "receipt_sha256": "9e4a46c68224599a2367d2c033ad1c91e283969e5a65117352a488706b8138a3",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.4861111111111111,
+          "final_pad_frame": 139.75,
+          "max_lift_mm": 0.09947954870207454,
+          "end_xyz_mm": [
+            878.6451416015625,
+            438.5400390625,
+            18.000185012817383
+          ],
+          "center_error_mm": 316.9968135841926,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.05424035288262985,
+            0.4190056625194245
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 596.5625,
+          "max_lift_mm": 84.48846368542604,
+          "end_xyz_mm": [
+            538.8276977539062,
+            357.0904235839844,
+            18.10746955871582
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            1.8923521761313964,
+            1.4983025607762102e-05,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 983.0,
+          "max_lift_mm": 372.6547021916236,
+          "end_xyz_mm": [
+            660.0499877929688,
+            252.30270385742188,
+            407.006103515625
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            57.429742987357145,
+            35.02851569000413
+          ]
+        }
+      }
+    },
+    {
+      "name": "tilt138",
+      "score": 0.09016262408495927,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/pink_rest_u",
+        "dynamics/pink_rest_v",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3",
+        "initial/readback"
+      ],
+      "receipt_sha256": "8469697d890e1666913ee4d3f576b7c89f3978d3c010ea718e39c3e6c04f8a71",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.4270833333333333,
+          "final_pad_frame": 139.4375,
+          "max_lift_mm": 0.35232438112332076,
+          "end_xyz_mm": [
+            880.9415283203125,
+            436.1383972167969,
+            18.003482818603516
+          ],
+          "center_error_mm": 318.1588921878433,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.053405397248411646,
+            0.41817692007126084
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 596.5625,
+          "max_lift_mm": 84.48846368542604,
+          "end_xyz_mm": [
+            538.8276977539062,
+            357.0904235839844,
+            18.10746955871582
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            1.8923521761313964,
+            1.4983025607762102e-05,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 966.5625,
+          "max_lift_mm": 366.42306330771333,
+          "end_xyz_mm": [
+            735.1283569335938,
+            235.22283935546875,
+            50.60249710083008
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            44.89040723269534,
+            61.66489401253469
+          ]
+        }
+      }
+    },
+    {
+      "name": "tilt18",
+      "score": 0.09049750194399148,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/pink_rest_u",
+        "dynamics/pink_rest_v",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3",
+        "initial/readback"
+      ],
+      "receipt_sha256": "a72d3693316044269ea92578ee49aeaaab184ae7c900a0a1a902f73d25ec6426",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.5069444444444444,
+          "final_pad_frame": 139.875,
+          "max_lift_mm": 0.42012724372672494,
+          "end_xyz_mm": [
+            876.4397583007812,
+            438.00299072265625,
+            18.000085830688477
+          ],
+          "center_error_mm": 314.7606198997373,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.053500557470215426,
+            0.41878358211110367
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 596.5625,
+          "max_lift_mm": 84.48846368542604,
+          "end_xyz_mm": [
+            538.8276977539062,
+            357.0904235839844,
+            18.10746955871582
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            1.8923521761313964,
+            1.4983025607762102e-05,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 966.5625,
+          "max_lift_mm": 366.42306330771333,
+          "end_xyz_mm": [
+            735.1283569335938,
+            235.22283935546875,
+            50.60249710083008
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            44.89040723269534,
+            61.66489401253469
+          ]
+        }
+      }
+    },
+    {
+      "name": "traction16",
+      "score": 0.11091482368384614,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3"
+      ],
+      "receipt_sha256": "9b0280b3b03c35392a76a1348c3ab0742b9d3b4a7ff400e291fc6008d4f3b6ea",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.5243055555555556,
+          "final_pad_frame": 139.375,
+          "max_lift_mm": 0.19081143998263173,
+          "end_xyz_mm": [
+            876.7218627929688,
+            440.6047668457031,
+            15.999999046325684
+          ],
+          "center_error_mm": 316.06882179373457,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.05391260306885215,
+            0.4187688635829545
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 576.75,
+          "max_lift_mm": 86.99999659061228,
+          "end_xyz_mm": [
+            607.1222534179688,
+            365.7423095703125,
+            44.03561782836914
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            8.760538886691023,
+            0.22962091489694103,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 919.875,
+          "max_lift_mm": 309.84561522741404,
+          "end_xyz_mm": [
+            554.798828125,
+            246.52000427246094,
+            16.107421875
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            4.613975562506312e-05,
+            6.236530765590942e-06
+          ]
+        }
+      }
+    },
+    {
+      "name": "traction18",
+      "score": 0.11088574862139822,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3"
+      ],
+      "receipt_sha256": "61222e745be1b18fc56983d342b8f14b63645f5fc6e909d6b09fee7c2fd0e256",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.5277777777777778,
+          "final_pad_frame": 139.5,
+          "max_lift_mm": 0.07668389250245866,
+          "end_xyz_mm": [
+            881.6205444335938,
+            433.62750244140625,
+            18.000293731689453
+          ],
+          "center_error_mm": 317.8148414778868,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.0521790607431285,
+            0.4173068708013261
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 578.1875,
+          "max_lift_mm": 83.75669478326401,
+          "end_xyz_mm": [
+            599.7195434570312,
+            362.43597412109375,
+            50.687870025634766
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            9.064641118348135,
+            0.6737262111799396,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 916.4375,
+          "max_lift_mm": 312.89327683578864,
+          "end_xyz_mm": [
+            547.10791015625,
+            335.0597839355469,
+            50.71782302856445
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "wrist16",
+      "score": 0.10947088048543101,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3"
+      ],
+      "receipt_sha256": "375b34f677ce3c3e0e929b6ad613a349ad4303b00ca5c8f6aafdf144e90d9396",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.3854166666666667,
+          "final_pad_frame": 139.1875,
+          "max_lift_mm": 0.10123277383124929,
+          "end_xyz_mm": [
+            879.8080444335938,
+            433.712646484375,
+            15.999995231628418
+          ],
+          "center_error_mm": 316.1738495043331,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.050869777862772025,
+            0.4163676787286761
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 580.875,
+          "max_lift_mm": 83.9614657455839,
+          "end_xyz_mm": [
+            563.73193359375,
+            350.565185546875,
+            16.107458114624023
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            0.003273173968437959,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 918.4375,
+          "max_lift_mm": 307.9638384939171,
+          "end_xyz_mm": [
+            521.7926025390625,
+            226.553955078125,
+            31.101316452026367
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "name": "wrist18",
+      "score": 0.10177717479287801,
+      "status": "provisional",
+      "invalid": [],
+      "failed": [
+        "white_suspended",
+        "pink_suspended",
+        "contact/rack_grasp",
+        "rack_grasp_valid",
+        "contact/rack_carry",
+        "rack_carry_valid",
+        "rack_place_valid",
+        "white_thread_valid",
+        "contact/white_release",
+        "white_release_valid",
+        "pink_thread_valid",
+        "contact/pink_release",
+        "pink_release_valid",
+        "dynamics/rack_turn_deg",
+        "dynamics/rack_recovery_deg",
+        "dynamics/swing_span_1",
+        "dynamics/swing_span_2",
+        "dynamics/swing_span_3",
+        "dynamics/swing_cycles",
+        "dynamics/pink_rest_u",
+        "dynamics/pink_rest_v",
+        "dynamics/rack_pinch_fraction",
+        "dynamics/white_suspension_fraction",
+        "dynamics/pink_suspension_fraction",
+        "dynamics/rack_onset",
+        "dynamics/swing_peak_1",
+        "dynamics/swing_peak_2",
+        "dynamics/swing_peak_3"
+      ],
+      "receipt_sha256": "0912b78faaee286ad26afc10279d0ad454a5950735406ee99170d5c691b10464",
+      "strict": {
+        "verified": true,
+        "source": "observation.state",
+        "episode": 99,
+        "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+        "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+        "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+        "frames": 984,
+        "substeps": 15728,
+        "hz": 480,
+        "dynamic_object_bodies": 3,
+        "max_joint_error_rad": 0.0,
+        "max_grip_error": 0.0,
+        "max_tcp_error_mm": 0.0,
+        "max_driver_error_mm": 0.0,
+        "max_pad_error_mm": 8.429369702178807e-05,
+        "max_rotation_deg": 2.086071183759177e-05,
+        "hold_frames": 0,
+        "interpolation": "linear joint space"
+      },
+      "diagnostics": {
+        "rack": {
+          "bilateral_fraction": 0.4722222222222222,
+          "final_pad_frame": 139.625,
+          "max_lift_mm": 0.053239485680290244,
+          "end_xyz_mm": [
+            879.5885009765625,
+            434.8428649902344,
+            17.999954223632812
+          ],
+          "center_error_mm": 316.4083174961868,
+          "onset_observed": false,
+          "disk_shift_real_px": [
+            -0.3917941769909362,
+            -0.700052175275556
+          ],
+          "disk_shift_sim_px": [
+            -0.05244220172085079,
+            0.417696612793236
+          ],
+          "yaw_real_deg": -18.576460963991565,
+          "yaw_sim_deg": 0.0
+        },
+        "white_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 595.25,
+          "max_lift_mm": 82.97518743008754,
+          "end_xyz_mm": [
+            604.460205078125,
+            243.315673828125,
+            50.602481842041016
+          ],
+          "peg": 1,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_span_px": [
+            23.995409678575413,
+            13.567376984490608,
+            7.745614450412319,
+            5.158501552492254
+          ],
+          "sim_span_px": [
+            0.015201450390463833,
+            6.630441845345558e-06,
+            0.0,
+            0.0
+          ],
+          "peak_observed": [
+            false,
+            false,
+            false
+          ]
+        },
+        "pink_mug": {
+          "bilateral_fraction": 1.0,
+          "final_pad_frame": 925.8125,
+          "max_lift_mm": 308.90912601567805,
+          "end_xyz_mm": [
+            483.4237060546875,
+            186.33651733398438,
+            49.32061004638672
+          ],
+          "peg": 5,
+          "supported_fraction": 0.0,
+          "carry_pinch_fraction": 1.0,
+          "handle_first_frame": null,
+          "handle_impulse_Ns": 0.0,
+          "sustained_to_final_sample": false,
+          "real_rim_span_px": [
+            1.047738146949598,
+            0.7623791599585275
+          ],
+          "sim_rim_span_px": [
+            10.225799861480397,
+            21.510460427374994
+          ]
+        }
+      }
+    }
+  ],
+  "unscored_prefixes": [
+    {
+      "name": "job_01",
+      "request_sha256": "76071c475661baf10b4eb1d083464fd3ff39e73d49d5b505ac5509333dec9c75",
+      "prefix_sha256": "a09c61ee2406149fb619f68c5762b77f71d825306501f8784e9238d6810b6683",
+      "end_frame": 151,
+      "lanes": 12,
+      "max_z_mm": [
+        0.7666155397891998,
+        0.9458169043064117,
+        1.0679095685482025,
+        1.4382406771183014,
+        0.8542529940605164,
+        1.1042646765708923,
+        1.1086791455745697,
+        0.7641382217407227,
+        1.1658996045589447,
+        1.384671002626419,
+        1.029129296541214,
+        1.1291160881519318
+      ],
+      "final_mm": [
+        [
+          880.149781703949,
+          435.9537363052368,
+          -7.748603820800781e-07
+        ],
+        [
+          881.4918994903564,
+          435.4001581668854,
+          2.950429916381836e-06
+        ],
+        [
+          880.6056976318359,
+          435.4887008666992,
+          1.0401010513305664e-05
+        ],
+        [
+          881.901741027832,
+          435.0639283657074,
+          0.0007405579090118408
+        ],
+        [
+          879.6586990356445,
+          436.1255466938019,
+          0.00048723816871643066
+        ],
+        [
+          880.8755874633789,
+          436.963826417923,
+          3.275275230407715e-05
+        ],
+        [
+          879.8784613609314,
+          433.6988925933838,
+          0.00035685300827026367
+        ],
+        [
+          880.5463314056396,
+          435.619592666626,
+          0.0013552308082580566
+        ],
+        [
+          880.2056312561035,
+          436.173677444458,
+          0.0003941059112548828
+        ],
+        [
+          882.7428817749023,
+          435.64748764038086,
+          0.0006287992000579834
+        ],
+        [
+          876.4839172363281,
+          442.3410892486572,
+          3.275275230407715e-05
+        ],
+        [
+          878.3254623413086,
+          441.91598892211914,
+          0.0015340447425842285
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            8.429369702178807e-05,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0003604110068812318,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007158763497748562,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035886748369909214,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00047432762510767594,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251217997429633,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_02",
+      "request_sha256": "568a4d7579c73448fc8ff785788c83c0f240b3107cfad0434953ac723589185c",
+      "prefix_sha256": "5b4a49f375526c8ae444085da1ca3724a5ec3e1101c8479f05c45f6f90639c74",
+      "end_frame": 151,
+      "lanes": 18,
+      "max_z_mm": [
+        0.7037065625190735,
+        0.7805220484733582,
+        1.2082300782203674,
+        1.6287892758846283,
+        0.8570022583007812,
+        1.2533135414123535,
+        0.9454816281795502,
+        0.9520493149757385,
+        1.2050784826278687,
+        1.6256376802921295,
+        0.9449824392795563,
+        1.0879516303539276,
+        0.9351886510848999,
+        0.8497789204120636,
+        1.2130841314792633,
+        1.6289047598838806,
+        1.001353532075882,
+        1.0893039107322693
+      ],
+      "final_mm": [
+        [
+          879.2613744735718,
+          438.35216760635376,
+          -0.0010736584663391113
+        ],
+        [
+          879.3737888336182,
+          438.6151134967804,
+          -3.057718276977539e-05
+        ],
+        [
+          882.8277587890625,
+          435.85455417633057,
+          0.0003680288791656494
+        ],
+        [
+          883.3503723144531,
+          437.55167722702026,
+          -2.3126602172851562e-05
+        ],
+        [
+          879.4832229614258,
+          438.9239549636841,
+          0.0009864270687103271
+        ],
+        [
+          879.8885345458984,
+          441.8230950832367,
+          4.392862319946289e-05
+        ],
+        [
+          880.42151927948,
+          438.5397434234619,
+          6.67572021484375e-06
+        ],
+        [
+          881.2601566314697,
+          437.8824234008789,
+          1.0401010513305664e-05
+        ],
+        [
+          882.4858665466309,
+          437.0732307434082,
+          6.628036499023438e-05
+        ],
+        [
+          883.854866027832,
+          436.33008003234863,
+          -0.00010880827903747559
+        ],
+        [
+          880.7888031005859,
+          438.6892318725586,
+          -0.0003546774387359619
+        ],
+        [
+          881.7300796508789,
+          438.71021270751953,
+          -4.920363426208496e-05
+        ],
+        [
+          881.5431594848633,
+          436.77711486816406,
+          0.0019140243530273438
+        ],
+        [
+          880.9151649475098,
+          437.6864433288574,
+          -0.0004105567932128906
+        ],
+        [
+          881.4716339111328,
+          437.7312660217285,
+          -0.001133263111114502
+        ],
+        [
+          882.7533721923828,
+          437.9534721374512,
+          3.647804260253906e-05
+        ],
+        [
+          879.8360824584961,
+          440.5817985534668,
+          -2.3126602172851562e-05
+        ],
+        [
+          881.0949325561523,
+          439.9251937866211,
+          -0.0006154477596282959
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            8.429369702178807e-05,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0003604110068812318,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007158763497748562,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035886748369909214,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00047432762510767594,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251217997429633,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007177349673981843,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251600758547766,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00033717478808715227,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.000745653867912102,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_03",
+      "request_sha256": "6e1e18f75526e8098c57878061ee5d7aff2c95d1ca1b384c85a7a5b120fa38c8",
+      "prefix_sha256": "8f6271bd6d9b69087119cb46d00531a3bd2bf153ac5dfd0cd0397f06e5c49351",
+      "end_frame": 151,
+      "lanes": 20,
+      "max_z_mm": [
+        1.0470032393932343,
+        1.363686442375183,
+        1.0582573413848877,
+        1.1606134176254272,
+        1.837651401758194,
+        1.030395895242691,
+        1.1855430603027344,
+        1.1775858402252197,
+        1.2370228469371796,
+        1.3752646446228027,
+        0.687564879655838,
+        0.5740962624549866,
+        0.8504867255687714,
+        1.214637577533722,
+        1.0080180764198303,
+        0.7783464789390564,
+        0.7504217028617859,
+        0.7853462994098663,
+        1.0853476524353027,
+        1.2622430622577667
+      ],
+      "final_mm": [
+        [
+          879.4386386871338,
+          440.7482445240021,
+          -8.225440979003906e-06
+        ],
+        [
+          880.8963298797607,
+          439.4190013408661,
+          0.0003121495246887207
+        ],
+        [
+          878.3812522888184,
+          440.18667936325073,
+          1.0401010513305664e-05
+        ],
+        [
+          880.091667175293,
+          439.01655077934265,
+          0.00027489662170410156
+        ],
+        [
+          882.3080062866211,
+          438.5033845901489,
+          -0.00023174285888671875
+        ],
+        [
+          878.5943984985352,
+          441.20123982429504,
+          0.0017091333866119385
+        ],
+        [
+          879.7174096107483,
+          438.0648136138916,
+          -2.3126602172851562e-05
+        ],
+        [
+          879.2934417724609,
+          441.1594867706299,
+          2.9027462005615234e-05
+        ],
+        [
+          880.6667327880859,
+          438.2147789001465,
+          2.950429916381836e-06
+        ],
+        [
+          881.0110092163086,
+          438.42148780822754,
+          0.001597374677658081
+        ],
+        [
+          879.0159225463867,
+          435.23216247558594,
+          0.0005095899105072021
+        ],
+        [
+          878.6277770996094,
+          435.6200695037842,
+          0.0006176233291625977
+        ],
+        [
+          880.0713419914246,
+          435.09721755981445,
+          4.0203332901000977e-05
+        ],
+        [
+          881.8008899688721,
+          435.4705810546875,
+          -0.000567018985748291
+        ],
+        [
+          879.8832893371582,
+          435.9726905822754,
+          -3.057718276977539e-05
+        ],
+        [
+          878.1919479370117,
+          437.00647354125977,
+          -1.5676021575927734e-05
+        ],
+        [
+          878.1270980834961,
+          435.92071533203125,
+          0.0006995797157287598
+        ],
+        [
+          878.6640167236328,
+          435.2254867553711,
+          0.0009454488754272461
+        ],
+        [
+          882.7435970306396,
+          437.24822998046875,
+          0.0017650127410888672
+        ],
+        [
+          878.8418769836426,
+          432.42835998535156,
+          -1.940131187438965e-05
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            8.429369702178807e-05,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0003604110068812318,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007158763497748562,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035886748369909214,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00047432762510767594,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251217997429633,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007177349673981843,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251600758547766,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00033717478808715227,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.000745653867912102,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014305890827187287,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001431830240382153,
+            2.086071183759177e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_04",
+      "request_sha256": "3ae3df14d8b04ffe7895426b18891a6901a73e5ce8e2e45df25e014a35833fe0",
+      "prefix_sha256": "8f643f7f13f1680aff5384f72d3775044a48a07ed66b8461a4a03a41e534d4a2",
+      "end_frame": 151,
+      "lanes": 15,
+      "max_z_mm": [
+        0.2700641453266144,
+        0.7289752066135406,
+        0.7784694135189056,
+        1.475311040878296,
+        0.258117139339447,
+        0.2652473449707031,
+        0.7201350927352905,
+        0.4165835380554199,
+        0.2713642716407776,
+        0.07242259383201599,
+        0.2699337601661682,
+        0.6608657240867615,
+        0.724299967288971,
+        0.2824842631816864,
+        0.06531473994255066
+      ],
+      "final_mm": [
+        [
+          881.3515901565552,
+          435.0106120109558,
+          6.67572021484375e-06
+        ],
+        [
+          880.396842956543,
+          437.4188482761383,
+          -9.390711784362793e-05
+        ],
+        [
+          879.9962997436523,
+          439.8646950721741,
+          -7.748603820800781e-07
+        ],
+        [
+          879.7531127929688,
+          442.91388988494873,
+          -9.763240814208984e-05
+        ],
+        [
+          875.6685256958008,
+          446.9429552555084,
+          2.950429916381836e-06
+        ],
+        [
+          881.5984725952148,
+          434.84264612197876,
+          6.67572021484375e-06
+        ],
+        [
+          880.9901475906372,
+          436.30361557006836,
+          -0.00012743473052978516
+        ],
+        [
+          879.1553974151611,
+          440.5539035797119,
+          2.530217170715332e-05
+        ],
+        [
+          877.3274421691895,
+          444.1828727722168,
+          2.950429916381836e-06
+        ],
+        [
+          875.8277893066406,
+          446.05469703674316,
+          3.275275230407715e-05
+        ],
+        [
+          882.2546005249023,
+          434.42654609680176,
+          -1.195073127746582e-05
+        ],
+        [
+          881.4601898193359,
+          436.7239475250244,
+          -3.4302473068237305e-05
+        ],
+        [
+          877.7326941490173,
+          442.9740905761719,
+          1.4126300811767578e-05
+        ],
+        [
+          877.9001235961914,
+          443.30883026123047,
+          6.67572021484375e-06
+        ],
+        [
+          875.8988380432129,
+          446.2132453918457,
+          7.745623588562012e-05
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            8.429369702178807e-05,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0003604110068812318,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007158763497748562,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035886748369909214,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00047432762510767594,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251217997429633,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007177349673981843,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251600758547766,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00033717478808715227,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.000745653867912102,
+            2.086071183759177e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_05",
+      "request_sha256": "8fd488b4809cfc72df675dbdf8f7b9908452781ccb1ccdb8bc00160c1ddb9383",
+      "prefix_sha256": "c3715411c7a9a052bf9b91cfde85df364275e81ea7816e0a0ede519d934a7acf",
+      "end_frame": 151,
+      "lanes": 20,
+      "max_z_mm": [
+        0.46538856625556946,
+        0.5893811285495758,
+        0.5037143528461456,
+        0.7957100570201874,
+        0.5257792472839355,
+        0.6001397669315338,
+        0.6790972948074341,
+        0.5529589653015137,
+        0.3569565415382385,
+        0.4343680739402771,
+        0.6233893036842346,
+        0.5993611812591553,
+        0.503185361623764,
+        0.5269229114055634,
+        0.42769235372543335,
+        0.4290856122970581,
+        0.4897221624851227,
+        0.6597481369972229,
+        0.48918572068214417,
+        0.37524399161338806
+      ],
+      "final_mm": [
+        [
+          880.4949522018433,
+          433.359295129776,
+          6.67572021484375e-06
+        ],
+        [
+          879.1303634643555,
+          433.5978627204895,
+          0.0007293820381164551
+        ],
+        [
+          879.4522285461426,
+          434.79785323143005,
+          -9.763240814208984e-05
+        ],
+        [
+          876.9721984863281,
+          436.217337846756,
+          0.00014451146125793457
+        ],
+        [
+          879.4431686401367,
+          432.4091076850891,
+          -0.001043856143951416
+        ],
+        [
+          881.4783096313477,
+          430.63294887542725,
+          6.67572021484375e-06
+        ],
+        [
+          880.4813027381897,
+          431.7195415496826,
+          0.0010981857776641846
+        ],
+        [
+          879.0018558502197,
+          435.47797203063965,
+          0.0002599954605102539
+        ],
+        [
+          881.1240196228027,
+          430.8362007141113,
+          0.00031960010528564453
+        ],
+        [
+          880.8956146240234,
+          430.7410717010498,
+          0.000990152359008789
+        ],
+        [
+          880.8698654174805,
+          430.74512481689453,
+          -3.802776336669922e-05
+        ],
+        [
+          879.3697357177734,
+          434.09252166748047,
+          -1.195073127746582e-05
+        ],
+        [
+          880.6683421134949,
+          429.5310974121094,
+          0.00024509429931640625
+        ],
+        [
+          880.8932304382324,
+          429.8868179321289,
+          -3.802776336669922e-05
+        ],
+        [
+          880.8431625366211,
+          431.7913055419922,
+          0.0004909634590148926
+        ],
+        [
+          880.3596496582031,
+          432.7216148376465,
+          1.0401010513305664e-05
+        ],
+        [
+          881.3199996948242,
+          428.4992218017578,
+          0.0007666349411010742
+        ],
+        [
+          880.1784515380859,
+          429.6097755432129,
+          7.745623588562012e-05
+        ],
+        [
+          881.4218640327454,
+          430.6354522705078,
+          1.4126300811767578e-05
+        ],
+        [
+          881.4363479614258,
+          431.40411376953125,
+          0.0003084242343902588
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            8.429369702178807e-05,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0003604110068812318,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007158763497748562,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035886748369909214,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00047432762510767594,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251217997429633,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007177349673981843,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251600758547766,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00033717478808715227,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.000745653867912102,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014305890827187287,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001431830240382153,
+            2.086071183759177e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_06",
+      "request_sha256": "ae835b832ab26663ab9c676d58edf047c01272fe1c3316802404b08b15ba49c2",
+      "prefix_sha256": "162969f4bf002f6403ee8e5465e257acfb208b6fd8d07d593ad83711147661d9",
+      "end_frame": 151,
+      "lanes": 24,
+      "max_z_mm": [
+        1.7997801005840302,
+        1.2080549895763397,
+        1.9006497859954834,
+        1.158102571964264,
+        2.7297764718532562,
+        1.8452360928058624,
+        3.1203955113887787,
+        1.321981817483902,
+        1.186515361070633,
+        1.197363406419754,
+        1.4284655153751373,
+        1.329361617565155,
+        2.301125943660736,
+        2.2259086072444916,
+        2.2005356550216675,
+        1.9443399906158447,
+        1.2300453782081604,
+        1.2286930978298187,
+        1.7765715420246124,
+        1.65341717004776,
+        2.19626647233963,
+        2.395614206790924,
+        2.9667347371578217,
+        2.9775082767009735
+      ],
+      "final_mm": [
+        [
+          883.3103775978088,
+          437.3869597911835,
+          0.00029724836349487305
+        ],
+        [
+          880.9506893157959,
+          435.7072710990906,
+          1.0401010513305664e-05
+        ],
+        [
+          882.5349807739258,
+          436.1779987812042,
+          -0.0002950727939605713
+        ],
+        [
+          880.375862121582,
+          438.49265575408936,
+          -7.748603820800781e-07
+        ],
+        [
+          885.1280212402344,
+          438.41391801834106,
+          0.0015787482261657715
+        ],
+        [
+          884.0723037719727,
+          432.74813890457153,
+          0.0005505681037902832
+        ],
+        [
+          882.9988837242126,
+          451.7700672149658,
+          -0.0009209215641021729
+        ],
+        [
+          881.5970420837402,
+          429.4307231903076,
+          0.00077781081199646
+        ],
+        [
+          879.2719841003418,
+          439.4569396972656,
+          9.608268737792969e-05
+        ],
+        [
+          881.0081481933594,
+          437.64209747314453,
+          0.00026744604110717773
+        ],
+        [
+          881.0901641845703,
+          439.0738010406494,
+          0.0004499852657318115
+        ],
+        [
+          881.8979263305664,
+          435.4250431060791,
+          0.00047978758811950684
+        ],
+        [
+          884.8876953125,
+          440.4559135437012,
+          6.255507469177246e-05
+        ],
+        [
+          886.6081237792969,
+          436.7632865905762,
+          -2.6851892471313477e-05
+        ],
+        [
+          884.4680786132812,
+          434.4058036804199,
+          0.00027489662170410156
+        ],
+        [
+          886.0549926757812,
+          433.0177307128906,
+          0.0010274052619934082
+        ],
+        [
+          878.849983215332,
+          441.5116310119629,
+          3.275275230407715e-05
+        ],
+        [
+          881.3848495483398,
+          437.7455711364746,
+          0.0015340447425842285
+        ],
+        [
+          881.4274072647095,
+          442.13390350341797,
+          0.0013999342918395996
+        ],
+        [
+          883.2802772521973,
+          438.88187408447266,
+          -1.5676021575927734e-05
+        ],
+        [
+          884.3226432800293,
+          442.6698684692383,
+          0.00018548965454101562
+        ],
+        [
+          886.7521286010742,
+          440.3963088989258,
+          -7.155537605285645e-05
+        ],
+        [
+          889.8334503173828,
+          444.04029846191406,
+          0.0008523166179656982
+        ],
+        [
+          890.2225494384766,
+          441.64180755615234,
+          -0.0004515349864959717
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            8.429369702178807e-05,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0003604110068812318,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007158763497748562,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035886748369909214,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00047432762510767594,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251217997429633,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014320628376882033,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007177349673981843,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251600758547766,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00033717478808715227,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.000745653867912102,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014419520382169418,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014305890827187287,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001431830240382153,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001431830240382153,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014755159610420796,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014755159610420796,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014755159610420796,
+            2.086071183759177e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_07",
+      "request_sha256": "be4111798f90c3140dedab9a153f222637b5c38d90d5a701e82665ac07aae004",
+      "prefix_sha256": "c17727d10c2048e161d4beb037b2c35732ec7f73ff4858ac4507a3d8abfdf121",
+      "end_frame": 151,
+      "lanes": 6,
+      "max_z_mm": [
+        0.8675075769424438,
+        1.5960775017738342,
+        1.613947719335556,
+        1.5433460175991058,
+        1.5279978215694427,
+        1.5433460175991058
+      ],
+      "final_mm": [
+        [
+          880.3816437721252,
+          435.90888381004333,
+          0.0005878210067749023
+        ],
+        [
+          883.9807510375977,
+          436.8268549442291,
+          0.0004499852657318115
+        ],
+        [
+          884.0861320495605,
+          436.32614612579346,
+          -0.0004776120185852051
+        ],
+        [
+          882.7619552612305,
+          438.310444355011,
+          0.0002897977828979492
+        ],
+        [
+          882.7495574951172,
+          436.32638454437256,
+          0.0026553571224212646
+        ],
+        [
+          882.6971054077148,
+          438.3132755756378,
+          0.00015941262245178223
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            8.429369702178807e-05,
+            2.086071183759177e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0003601028315304092,
+            1.703730878473493e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007154109408949496,
+            1.7149689414421274e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0013709068298339844,
+            1.808665106326384e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0013709068298339844,
+            1.808665106326384e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0013709068298339844,
+            1.808665106326384e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_08",
+      "request_sha256": "16cf6641ef7e0f865088ce7fb709ce3340282dee80f424db68cf90e3b2bbd8a4",
+      "prefix_sha256": "2f29e78bc4a0841cb5223cb7f5e03b2c26e317b4f8fe42013a9370a6f31b7f35",
+      "end_frame": 151,
+      "lanes": 25,
+      "max_z_mm": [
+        1.8210813105106354,
+        2.4248689115047455,
+        2.2121958136558533,
+        1.8710635304450989,
+        1.638843834400177,
+        1.85173299908638,
+        2.1148688793182373,
+        1.8154784739017487,
+        1.5756405591964722,
+        1.37204971909523,
+        1.4928385317325592,
+        2.2723070979118347,
+        1.7133608162403107,
+        1.4196514785289764,
+        1.368644803762436,
+        1.3473994731903076,
+        1.8799967765808105,
+        1.6155272424221039,
+        1.5511505007743835,
+        1.9722275137901306,
+        1.2058570683002472,
+        2.4026922583580017,
+        1.5728093385696411,
+        1.642423838376999,
+        1.4741375744342804
+      ],
+      "final_mm": [
+        [
+          884.1115236282349,
+          438.1522834300995,
+          -0.0007532835006713867
+        ],
+        [
+          888.2806301116943,
+          439.7519826889038,
+          0.00014451146125793457
+        ],
+        [
+          888.1053924560547,
+          437.5295341014862,
+          6.255507469177246e-05
+        ],
+        [
+          885.1699829101562,
+          434.27300453186035,
+          -2.6851892471313477e-05
+        ],
+        [
+          885.2806091308594,
+          432.5287938117981,
+          0.00537109375
+        ],
+        [
+          882.0066452026367,
+          440.33488631248474,
+          0.0005356669425964355
+        ],
+        [
+          883.0040693283081,
+          437.3455047607422,
+          -0.00020566582679748535
+        ],
+        [
+          884.5500946044922,
+          438.3707046508789,
+          0.00024509429931640625
+        ],
+        [
+          884.4866752624512,
+          436.6919994354248,
+          0.0004201829433441162
+        ],
+        [
+          882.7915191650391,
+          436.34986877441406,
+          0.004044890403747559
+        ],
+        [
+          881.5946578979492,
+          438.4019374847412,
+          0.00017431378364562988
+        ],
+        [
+          880.5971145629883,
+          438.3995532989502,
+          1.0401010513305664e-05
+        ],
+        [
+          883.9010000228882,
+          436.9320869445801,
+          -0.0007942616939544678
+        ],
+        [
+          883.6078643798828,
+          435.01758575439453,
+          -0.0024445652961730957
+        ],
+        [
+          883.3231925964355,
+          431.8833351135254,
+          0.0008970201015472412
+        ],
+        [
+          880.5198669433594,
+          440.17505645751953,
+          0.0027559399604797363
+        ],
+        [
+          883.5601806640625,
+          440.1869773864746,
+          -4.175305366516113e-05
+        ],
+        [
+          882.7438354492188,
+          437.1223449707031,
+          0.00011098384857177734
+        ],
+        [
+          884.1544389724731,
+          437.1795654296875,
+          7.745623588562012e-05
+        ],
+        [
+          888.0622386932373,
+          434.85069274902344,
+          -0.0012897253036499023
+        ],
+        [
+          880.3772926330566,
+          439.44263458251953,
+          0.0027857422828674316
+        ],
+        [
+          880.4607391357422,
+          443.4366226196289,
+          6.255507469177246e-05
+        ],
+        [
+          883.3951950073242,
+          436.5091323852539,
+          0.0004648864269256592
+        ],
+        [
+          883.1806182861328,
+          435.6718063354492,
+          0.0005133152008056641
+        ],
+        [
+          886.8435621261597,
+          434.99183654785156,
+          -4.500150680541992e-06
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            7.300048299977714e-05,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0003591767189858541,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007158763497748562,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014311322216442788,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014311322216442788,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014311322216442788,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00036378370570342843,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0003875018246157719,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007330402062087562,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007178896349934283,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251217997429633,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00033717478808715227,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007539457464619588,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014502627379206596,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014502627379206596,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014502627379206596,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014317526995497123,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014354699347963685,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014416440275249272,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0019599417504617433,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0019599417504617433,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0019599417504617433,
+            1.886677523919697e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014317526995497123,
+            1.886677523919697e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_09",
+      "request_sha256": "0c340f1b13557ec870143692f5199a830e71321f85ed88c7b865aa21e06cfb60",
+      "prefix_sha256": "43518d0d651385bf1cfb56bdca9414becdf70e0b5c46408b59d96365ad1ff2f1",
+      "end_frame": 151,
+      "lanes": 25,
+      "max_z_mm": [
+        17.615824162960052,
+        4.1548378467559814,
+        4.134866565465927,
+        3.442864090204239,
+        5.789551109075546,
+        4.768877446651459,
+        2.9461860358715057,
+        3.0333801805973053,
+        3.1296826601028442,
+        7.482393801212311,
+        4.142641246318817,
+        3.9958312809467316,
+        3.9162404537200928,
+        5.20408821105957,
+        10.029173612594604,
+        3.6196924448013306,
+        3.199684590101242,
+        3.8678638339042664,
+        4.049345076084137,
+        2.3789733350276947,
+        3.310754120349884,
+        3.5715616941452026,
+        2.661015063524246,
+        2.759847015142441,
+        4.664632648229599
+      ],
+      "final_mm": [
+        [
+          894.703209400177,
+          462.6413583755493,
+          0.00016313791275024414
+        ],
+        [
+          895.7748413085938,
+          438.7434422969818,
+          -1.5676021575927734e-05
+        ],
+        [
+          886.713981628418,
+          454.71081137657166,
+          1.4126300811767578e-05
+        ],
+        [
+          891.1590576171875,
+          445.7000494003296,
+          0.0007368326187133789
+        ],
+        [
+          886.8741989135742,
+          461.54913306236267,
+          2.950429916381836e-06
+        ],
+        [
+          889.3470764160156,
+          444.6909725666046,
+          0.0012173950672149658
+        ],
+        [
+          892.3085927963257,
+          441.5106773376465,
+          -4.500150680541992e-06
+        ],
+        [
+          890.5119895935059,
+          441.11108779907227,
+          0.0018097162246704102
+        ],
+        [
+          892.1442031860352,
+          435.37330627441406,
+          -0.0008426904678344727
+        ],
+        [
+          886.9724273681641,
+          457.1359157562256,
+          5.137920379638672e-05
+        ],
+        [
+          889.7809982299805,
+          441.70188903808594,
+          0.0002637207508087158
+        ],
+        [
+          883.3456039428711,
+          459.04064178466797,
+          6.255507469177246e-05
+        ],
+        [
+          893.9976692199707,
+          429.3985366821289,
+          0.0012322962284088135
+        ],
+        [
+          889.8568153381348,
+          441.7405128479004,
+          0.0002301931381225586
+        ],
+        [
+          888.9880180358887,
+          455.4905891418457,
+          -2.3126602172851562e-05
+        ],
+        [
+          889.8963928222656,
+          447.9255676269531,
+          -1.940131187438965e-05
+        ],
+        [
+          888.8301849365234,
+          445.16944885253906,
+          -4.920363426208496e-05
+        ],
+        [
+          895.9684371948242,
+          442.40760803222656,
+          -3.057718276977539e-05
+        ],
+        [
+          892.6530480384827,
+          431.9791793823242,
+          0.0015265941619873047
+        ],
+        [
+          889.1193866729736,
+          434.7362518310547,
+          0.0005989968776702881
+        ],
+        [
+          889.2097473144531,
+          440.26851654052734,
+          0.00043508410453796387
+        ],
+        [
+          887.8574371337891,
+          450.4384994506836,
+          -0.00014606118202209473
+        ],
+        [
+          887.7334594726562,
+          439.3930435180664,
+          8.863210678100586e-05
+        ],
+        [
+          890.4647827148438,
+          439.5751953125,
+          0.0020183324813842773
+        ],
+        [
+          898.9587426185608,
+          411.6363525390625,
+          -8.64565372467041e-05
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            7.300048299977714e-05,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035886748369909214,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007158763497748562,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430511474609375,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430511474609375,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430511474609375,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035886748369909214,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00047426910587667075,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007330402062087562,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014582596412734685,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014582596412734685,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014582596412734685,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007152945413593643,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251217997429633,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00033717478808715227,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007545345366699794,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014435680161396687,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014435680161396687,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014435680161396687,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430899473063609,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430899473063609,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014457198435932597,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014758357093053627,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014758357093053627,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014758357093053627,
+            1.8227018431512596e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430899473063609,
+            1.8227018431512596e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_10",
+      "request_sha256": "840fabae8189dadaf70771208f38bbb8ce830add025ad8b0728039699a2a1d6c",
+      "prefix_sha256": "8dd22db396c1ea179b7d371e6420e9210fba09d1369de797f0890f78c8c641a9",
+      "end_frame": 109,
+      "lanes": 12,
+      "max_z_mm": [
+        1.4126300811767578e-05,
+        4.392862319946289e-05,
+        1.0401010513305664e-05,
+        1.0401010513305664e-05,
+        1.0401010513305664e-05,
+        1.7851591110229492e-05,
+        1.4126300811767578e-05,
+        1.0401010513305664e-05,
+        1.7851591110229492e-05,
+        2.9027462005615234e-05,
+        1.0401010513305664e-05,
+        1.7851591110229492e-05
+      ],
+      "final_mm": [
+        [
+          876.9998550415039,
+          437.00000643730164,
+          1.4126300811767578e-05
+        ],
+        [
+          877.000093460083,
+          437.00000643730164,
+          -3.057718276977539e-05
+        ],
+        [
+          876.9998550415039,
+          437.00000643730164,
+          1.0401010513305664e-05
+        ],
+        [
+          876.9998550415039,
+          437.00000643730164,
+          1.0401010513305664e-05
+        ],
+        [
+          876.9998550415039,
+          437.00000643730164,
+          1.0401010513305664e-05
+        ],
+        [
+          876.9998550415039,
+          437.00000643730164,
+          -4.500150680541992e-06
+        ],
+        [
+          876.9998550415039,
+          437.000036239624,
+          1.4126300811767578e-05
+        ],
+        [
+          877.000093460083,
+          437.000036239624,
+          -1.195073127746582e-05
+        ],
+        [
+          876.9998550415039,
+          437.000036239624,
+          1.7851591110229492e-05
+        ],
+        [
+          876.9998550415039,
+          437.000036239624,
+          -2.3126602172851562e-05
+        ],
+        [
+          876.9998550415039,
+          437.000036239624,
+          2.950429916381836e-06
+        ],
+        [
+          876.9998550415039,
+          437.000036239624,
+          1.7851591110229492e-05
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            7.300048299977714e-05,
+            1.703730878473493e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035824821234259926,
+            1.8760783388731628e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007155661108221394,
+            2.0342364584810553e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014010261623314808,
+            1.7823049902554523e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430666686618144,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430511474609375,
+            1.7500370294501644e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035886748369909214,
+            1.760007167036572e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00038078225669803135,
+            1.7420574467587604e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007589359032062795,
+            1.9548443052862085e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            1.9060869720166925e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.1423701678618375e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014459502066025978,
+            1.8051495979419008e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_11",
+      "request_sha256": "d756289d6acd0e98345e6066f5199d3d7891cff39464859f4a3e8b199c28fee5",
+      "prefix_sha256": "297a3f9f1c2f844cf9b1278db5cce8632d218be09ce50a60c014652bb889ee5a",
+      "end_frame": 151,
+      "lanes": 25,
+      "max_z_mm": [
+        1.9338383972644806,
+        2.106397569179535,
+        1.6049436926841736,
+        1.8726877570152283,
+        1.6647830307483673,
+        2.573228597640991,
+        3.8973904848098755,
+        1.548654556274414,
+        1.483610987663269,
+        1.5005424320697784,
+        1.6323469281196594,
+        2.220082253217697,
+        1.3814411759376526,
+        1.3489454686641693,
+        1.410017877817154,
+        1.899960607290268,
+        1.5738710463047028,
+        1.4327905774116516,
+        1.3107537925243378,
+        1.432704895734787,
+        1.2086733877658844,
+        1.463755190372467,
+        1.3615444004535675,
+        1.2299820482730865,
+        1.3179473280906677
+      ],
+      "final_mm": [
+        [
+          883.1522464752197,
+          439.7575557231903,
+          -0.0005409419536590576
+        ],
+        [
+          886.4119052886963,
+          435.6808364391327,
+          6.255507469177246e-05
+        ],
+        [
+          883.9311599731445,
+          436.2330436706543,
+          0.00035312771797180176
+        ],
+        [
+          885.4598999023438,
+          434.40818786621094,
+          -9.390711784362793e-05
+        ],
+        [
+          884.4814300537109,
+          432.8002333641052,
+          5.137920379638672e-05
+        ],
+        [
+          885.9376907348633,
+          440.30219316482544,
+          0.00013706088066101074
+        ],
+        [
+          898.2540965080261,
+          444.09894943237305,
+          0.00018921494483947754
+        ],
+        [
+          883.0194473266602,
+          438.448429107666,
+          0.00017058849334716797
+        ],
+        [
+          883.5382461547852,
+          437.2413158416748,
+          0.0004127323627471924
+        ],
+        [
+          882.8134536743164,
+          436.3672733306885,
+          7.000565528869629e-05
+        ],
+        [
+          881.8550109863281,
+          441.1628246307373,
+          0.0015340447425842285
+        ],
+        [
+          886.5289688110352,
+          439.09382820129395,
+          0.001861870288848877
+        ],
+        [
+          882.3527097702026,
+          435.9602928161621,
+          -9.390711784362793e-05
+        ],
+        [
+          883.5628032684326,
+          436.19537353515625,
+          -3.4302473068237305e-05
+        ],
+        [
+          884.312629699707,
+          432.8594207763672,
+          0.0003941059112548828
+        ],
+        [
+          887.171745300293,
+          440.39297103881836,
+          0.00011098384857177734
+        ],
+        [
+          882.2288513183594,
+          438.24148178100586,
+          0.0003605782985687256
+        ],
+        [
+          881.8178176879883,
+          437.4527931213379,
+          0.0008709430694580078
+        ],
+        [
+          882.8845620155334,
+          436.4786148071289,
+          -0.0010177791118621826
+        ],
+        [
+          885.1253986358643,
+          433.3534240722656,
+          0.0007629096508026123
+        ],
+        [
+          880.7110786437988,
+          439.67247009277344,
+          0.0006399750709533691
+        ],
+        [
+          882.0781707763672,
+          436.6903305053711,
+          0.0006437003612518311
+        ],
+        [
+          881.6823959350586,
+          437.3178482055664,
+          0.00138130784034729
+        ],
+        [
+          881.9780349731445,
+          434.9708557128906,
+          0.0017091333866119385
+        ],
+        [
+          883.5591673851013,
+          433.37440490722656,
+          0.00014823675155639648
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            7.300048299977714e-05,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035894481749671413,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007164964246851985,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00036378370570342843,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0004470348358154297,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007330402062087562,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007177349673981843,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251217997429633,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00033717478808715227,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0009281880558966062,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014156103134155273,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001415923987319979,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430899473063609,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014860873596745116,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014860873596745116,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014860873596745116,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014156103134155273,
+            2.1331846645737807e-05
+          ]
+        }
+      ]
+    },
+    {
+      "name": "job_12",
+      "request_sha256": "21f917e0fb73cfaeccc6ddca6b3fe4d3e7b058b31e056f92a094f8a93ae266b0",
+      "prefix_sha256": "e633729fa4299f36c114e854dc8e4bcddbf106d4c0683a39cccb43e810c2abe7",
+      "end_frame": 151,
+      "lanes": 27,
+      "max_z_mm": [
+        1.904827207326889,
+        2.685145139694214,
+        1.3023881614208221,
+        0.9948393702507019,
+        1.0782858729362488,
+        1.2710919976234436,
+        1.242649406194687,
+        1.159001737833023,
+        1.2420347332954407,
+        1.5261023342609406,
+        1.4081261157989502,
+        1.4225616157054901,
+        1.327451229095459,
+        1.4074816405773163,
+        1.15388622879982,
+        1.0558440387248993,
+        1.8718539774417877,
+        3.6377831399440765,
+        1.5276886224746704,
+        1.6273475885391235,
+        1.4075927138328552,
+        2.5677933990955353,
+        1.6607746183872223,
+        1.830659031867981,
+        2.127430558204651,
+        1.5008926093578339,
+        3.5013250708580017
+      ],
+      "final_mm": [
+        [
+          880.4635405540466,
+          438.5969638824463,
+          0.0008387863636016846
+        ],
+        [
+          879.1100978851318,
+          436.6559088230133,
+          3.784894943237305e-05
+        ],
+        [
+          882.8120231628418,
+          432.88931250572205,
+          0.0017440319061279297
+        ],
+        [
+          875.1678466796875,
+          440.7685101032257,
+          4.902482032775879e-05
+        ],
+        [
+          880.7258605957031,
+          436.2811744213104,
+          0.0040052831172943115
+        ],
+        [
+          880.3243637084961,
+          438.41642141342163,
+          0.00112190842628479
+        ],
+        [
+          883.2859396934509,
+          443.03011894226074,
+          0.0023102760314941406
+        ],
+        [
+          879.467248916626,
+          433.826208114624,
+          6.765127182006836e-05
+        ],
+        [
+          882.0333480834961,
+          434.751033782959,
+          6.765127182006836e-05
+        ],
+        [
+          880.6362152099609,
+          441.20311737060547,
+          7.44163990020752e-05
+        ],
+        [
+          881.6328048706055,
+          437.4690055847168,
+          0.0003724396228790283
+        ],
+        [
+          882.3862075805664,
+          434.66854095458984,
+          8.931756019592285e-05
+        ],
+        [
+          879.8599243164062,
+          441.8177604675293,
+          0.00043576955795288086
+        ],
+        [
+          883.591890335083,
+          435.69040298461914,
+          0.001639038324356079
+        ],
+        [
+          882.3099136352539,
+          432.79361724853516,
+          -1.4990568161010742e-05
+        ],
+        [
+          877.0761489868164,
+          444.0174102783203,
+          0.002041369676589966
+        ],
+        [
+          883.1624984741211,
+          429.68082427978516,
+          5.206465721130371e-05
+        ],
+        [
+          883.3303451538086,
+          435.9560012817383,
+          0.0029279887676239014
+        ],
+        [
+          882.453978061676,
+          440.8750534057617,
+          2.950429916381836e-06
+        ],
+        [
+          884.3064308166504,
+          437.4580383300781,
+          4.392862319946289e-05
+        ],
+        [
+          883.939266204834,
+          434.539794921875,
+          0.00014823675155639648
+        ],
+        [
+          881.5069198608398,
+          444.3550109863281,
+          0.0037468671798706055
+        ],
+        [
+          883.1682205200195,
+          436.62357330322266,
+          1.0401010513305664e-05
+        ],
+        [
+          884.9725723266602,
+          435.9273910522461,
+          0.00043508410453796387
+        ],
+        [
+          885.5938911437988,
+          446.3787078857422,
+          0.00048723816871643066
+        ],
+        [
+          884.0267658233643,
+          436.34891510009766,
+          1.7851591110229492e-05
+        ],
+        [
+          888.8378143310547,
+          436.02466583251953,
+          2.950429916381836e-06
+        ]
+      ],
+      "readback": [
+        {
+          "driver_mm_deg": [
+            0.0,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            7.300048299977714e-05,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00035894481749671413,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007164964246851985,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014308218817898992,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00011920928955078125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.00036378370570342843,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00016858739404357613,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0004470348358154297,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007330402062087562,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0002384185791015625,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007177349673981843,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00026656007498500225,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0007251217997429633,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.00033717478808715227,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0009281880558966062,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014333027191652118,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014156103134155273,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001415923987319979,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430899473063609,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014860873596745116,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014860873596745116,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0006743495761743045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014860873596745116,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.000476837158203125,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.0014156103134155273,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0004915124923727108,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001415923987319979,
+            2.1331846645737807e-05
+          ]
+        },
+        {
+          "driver_mm_deg": [
+            0.0005331201499700045,
+            3.702056390002496e-06
+          ],
+          "pad_mm_deg": [
+            0.001430899473063609,
+            2.1331846645737807e-05
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": "All complete trials missed the rack lift and both suspensions. The six calibration recipes in recovery are reproduced from source data. No prefix is a scored trial. Jobs 07 to 12 diagnose unit conditioning of the convex cooker. All preserve the world coordinates of the input vertices. No conditioning is used in the recommended trial.",
+  "cooking": "Job 10 compared support against original vertices along hull face normals. The input post and right active pad support losses reached roughly 0.69 and 0.64 mm in the registered cooker. Unit conditioning reduced this to about 0.38 and 0.17 mm. Job 11 still lost the grip. Job 09 briefly raised a rack origin to about 17.6 mm relative to the table, then dropped it. Its worse post approximation was rejected."
+}

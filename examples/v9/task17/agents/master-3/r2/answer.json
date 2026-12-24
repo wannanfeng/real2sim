@@ -1,0 +1,99 @@
+{
+  "rationale": "Test a modest stiffness reduction from 1050 to 950 N/m while retaining the only base configuration that passed both 161 and 159. Aggressive softening improved shallow travel but failed both remaining triggers and destabilized 161. This controlled sensitivity test prioritizes retaining two passes while measuring incremental travel gains. Full recovery remains uncertain.",
+  "parameters": {
+    "stiffness": {
+      "window": "E173.7",
+      "channel": "effort",
+      "prior": "P.stiffness",
+      "prediction": "At 950 N/m, expect presses 7 and 8 to exceed 1.802 and 1.839 mm respectively. Both may remain below 2.7 mm. Switch analogues cannot calibrate stiffness."
+    },
+    "damping": {
+      "window": "E159.6",
+      "channel": "velocity",
+      "prior": "P.damping",
+      "prediction": "Retain 6.5 N s/m and expect reset below 0.8 mm across all seven left presses, with press 6 contact below 602 ms."
+    },
+    "base_mu": {
+      "window": "E161.13",
+      "channel": "action",
+      "prior": "P.base_mu",
+      "prediction": "Retaining 1.85 should preserve both confirm triggers and keep final confirm drift below 3 mm. Sliding analogues cannot identify the actual contact pair."
+    },
+    "cap_mu": {
+      "window": "E173.8",
+      "channel": "rgb",
+      "prior": "P.cap_mu",
+      "prediction": "Retaining 0.5 should preserve eccentric middle contact for at least 250 ms. Fixed grip friction can mask lower cap coefficients."
+    },
+    "base_mass": {
+      "window": "E161.5",
+      "channel": "state",
+      "prior": "P.base_mass",
+      "prediction": "At 0.4 kg, expect press 5 drift below 3 mm and tilt below 4 degrees. The previous softening failures make this the principal stability check."
+    },
+    "cap_mass": {
+      "window": "E173.8",
+      "channel": "raw",
+      "prior": "P.cap_mass",
+      "prediction": "Retaining 0.023 kg gives 0.5225 N preload against approximately 0.226 N cap weight. Expect reset below 0.8 mm after both shallow contacts."
+    }
+  },
+  "episodes": {
+    "161": {
+      "window": "E161.5",
+      "finding": "The 1050 N/m heavy-base replay passed at 87.603. At 450 and 185 N/m, press 5 tilt reached 28.807 and 22.215 degrees respectively. Both alternatives retained all triggers but failed stability. Confirm stability also deteriorated."
+    },
+    "159": {
+      "window": "E159.6",
+      "finding": "Both previous alternatives passed at 92.898 and 94.101. The light-cap alternative increased press 6 reset to 0.0529 mm, still within tolerance. Preserve seven left triggers, eccentric middle contact and both confirms."
+    },
+    "173": {
+      "window": "E173.7",
+      "finding": "The 450 N/m trial reached 2.162 and 2.216 mm on presses 7 and 8. Even the 185 N/m light-cap trial reached only 2.369 and 2.446 mm despite approximately 0.035 mm drift. Both missed triggers persist. Preserve the other ten triggers, including recovered press 10."
+    }
+  },
+  "channels": {
+    "action": {
+      "window": "E161.13",
+      "reason": "Grip command range reached 0.9752 during the final eccentric confirm. Its stability margin was narrow in the passing replay."
+    },
+    "state": {
+      "window": "E161.5",
+      "reason": "Follower joint change was 0.04562 rad RMS with grip between 0.0234 and 0.0236. Base motion remains unmeasured."
+    },
+    "velocity": {
+      "window": "E159.6",
+      "reason": "Joint speed was 0.06174 rad/s RMS during the repeat with the largest light-cap reset residual. Cap velocity remains unknown."
+    },
+    "effort": {
+      "window": "E173.7",
+      "reason": "The 8.182 Nm contrast range supports attempt timing near frame 567 without establishing contact force or hardware activation."
+    },
+    "raw": {
+      "window": "E173.8",
+      "reason": "The raw effort peak occurred at 20.625068 s, 74.932 ms before the anchor. This limits precise transient alignment."
+    },
+    "rgb": {
+      "window": "E173.8",
+      "reason": "Two valid color samples shifted by -0.4 and 0.13 pixels. These image proxies cannot determine physical stroke or friction."
+    },
+    "wrist": {
+      "window": "E173.10",
+      "reason": "Endpoint change reached 48.95 percent during the recovered attempt. Camera motion and occlusion prevent direct contact identification."
+    },
+    "depth": {
+      "window": "E173.7",
+      "reason": "Central range changed from 151 to 91 to 182 mm. Approach and withdrawal are plausible, but cap displacement remains unidentified."
+    }
+  },
+  "models": [
+    {
+      "stiffness": 950,
+      "damping": 6.5,
+      "base_mu": 1.85,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.023
+    }
+  ]
+}

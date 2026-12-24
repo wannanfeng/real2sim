@@ -1,0 +1,1292 @@
+{
+  "task": 17,
+  "shots": [
+    1
+  ],
+  "calibration": [
+    159
+  ],
+  "roles": {
+    "expert-1": [
+      159
+    ]
+  },
+  "tests": [],
+  "panels": {
+    "1": []
+  },
+  "focus": 159,
+  "version": "EvidenceReplay-11",
+  "code": {
+    "assets/i2rt/LICENSE": "7cd0a0224a287ebd6c45703eb6623d264c7810f8958d65de8f99e87ccd9f4891",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/base.stl": "d95a5aa0c06a5ef6da02788b0df5a14e4202c1ae8eb2771a7f6f8947e3a490c7",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/gripper.stl": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_left.stl": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_right.stl": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/gripper.stl": "e0dad958755f0a9d58e6bea4f16fed2849146ae81c0dbd45487aff308cb49e58",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link1.stl": "41f7dfbd0471a0f96884c73782e82927f2bbc6aced9b55c0111da1b52d6e0c50",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link2.stl": "067b51567a95a631d50fc02515bd045a2eb7f2f34489d5aec31d9f3f6ce58b30",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link3.stl": "9650a114393881b54a68822ba3fb48fcd3318023ebecaf251e4f7804e91f801c",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link4.stl": "42740ce2bb8693760a35dc6e9e8fe0981999c02d6bf167a465c9936acf41c557",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link5.stl": "f70eb1191d6a1ccbb748a46fe8ba541f38094c9829fd1859300e70360c5a07c7",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_left.stl": "281354d77e4914ccd994b6c71fecce49a91527701f268d318f801769a6913685",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_right.stl": "070925233d4b742c05c4d5508e951deba5947c2fabfa336a4e33db599c70ac3a",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/yam.urdf": "c0967cf85c4904a142c3aa2bb7453af609354ee94997900040fd0b3e1b756bb8",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/yam.xml": "36203fe5c845afbd201d3cea4c94f6e4b8e1a2929038c1e4aa22ad30e076322e",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/gripper.stl": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_left.stl": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_right.stl": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.urdf": "f714394c9826415d774e73eded9b6ec1012583cbbeebba5ad7a15c8a393e8061",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.xml": "8ce9f8ab63302cffcb03696258e5775583a2fbf6669ddf28b6455d450b8e28cf",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/gripper.stl": "d949c401186197d842ca8f9b23bfcbf24bed8461b421df06093c65e4ead21f5d",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_left.stl": "03d94f53d7b5e9e1871ea6f3925c68d7a2f894b08e0c575fa0b9ed4024684ff7",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_right.stl": "8f620aae9c15e00e2ea4e5bf5e9a49e7edb2d23128b8955cfacc0da8da45c72f",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.urdf": "94cff3d4b9db42b86b9a6f8264848aabddff04604ac457d6a48c10dc69c2525d",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.xml": "92a2eb7ad827b5567298583185109b05a16f8924524cc7f7c834281ff4dbaa9f",
+    "assets/i2rt/i2rt/robot_models/station/assets/d405_top.stl": "480453e27beb82122615d2f898623573bf50f202f54305c2407e69770c2ea173",
+    "assets/i2rt/i2rt/robot_models/station/assets/d405_wrist_linear_4310.stl": "f01bcd92b447c3a44c1ad9345367628d4157fe4c07b545ccbf9bc4ae81115112",
+    "assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.urdf": "5f7b5beee13c2df1986ac6e434c63e9fb9e381d33740d764556298a2a18919be",
+    "assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.xml": "1c5180d39121a8ba92bb3ff526cc7681ef137b010297a7ff713695e2745edabd",
+    "assets/se3labs/0.0.4/se3labs-0.0.4-py3-none-any.whl": "99c0a1e212579daa097697104904c58ad17cc158e5f1eb1dba379c6dd8e7387f",
+    "experiments/candidate.py": "efd9c95d047af71ebc00441a6bb4954122d62c160568ee951b1e3032cec7b531",
+    "experiments/extract.py": "f309406ce0effd25b2458ea4d855f05780a9dc7a190cf24d463f59b9c291f39d",
+    "experiments/io.py": "5d58a0950dfd029ff948dd95e6e56e1e4e2db2f768eef5b71010e613c0344b42",
+    "experiments/metric.py": "df6e1924fe590e23c2a8bf459a9ba808ba681031045e3fbe45a345d1e9fe984b",
+    "experiments/protocols.py": "ea1e1ff1318d9816e16b84316a1e6479b3e0ded6a6b9c58af1c6b5299b0458cf",
+    "experiments/scene.py": "08cd7cf9d165c8b28681fa676ff4058a9605b7a8ee456b8851cdfd26993f9b80",
+    "multidemo/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "multidemo/author.py": "910fe5514c3a066b802e951eda3548d0d11cea7b312321df7a9c9e558b3a5f67",
+    "multidemo/cli.py": "4844f2905264f66b165f0c78ff689b8b4e99c76cba7e466dded0dc5f87a39b5e",
+    "multidemo/contract.py": "bb8bb15b6259ae3fef6bee826640578824b320bbd93203fee8af503259457700",
+    "multidemo/controller.py": "08705648a404cbe3c6626be103f3b83d95f0b696e961d352cad3516276a0c829",
+    "multidemo/physx.py": "a49e72a14b2647174b6a9f939bcf9d81d72ca1b15de2bf1deefbfc38c363366f",
+    "multidemo/press_data.py": "55ed112b8b590f0245d813aa8c51a1ffd251fcba6496e04d6e4abca858207ad7",
+    "multidemo/sampling.py": "6b992ec108930520032b7a93d32480755e9279b07d71a321f94bbea07faff0ba",
+    "scripts/real2sim/adapt.py": "02ce160a300aea63e29986a39b69caa3703c9d7d6e73a3fed2c38a3120e4a488",
+    "scripts/real2sim/arm21.py": "d5ab6a3205595ecef5edd747aeb3a35b155251000f47a33e3c683645b371a528",
+    "scripts/real2sim/audit_objects.py": "c5670d35a168023c1ff7c1d34a3eeac744f4dd07f8eab06288b6a187659a1fcf",
+    "scripts/real2sim/calibrate.py": "036c37b4fce291504547df562ff8f7b6f6e77a12963908a390cc2d275d79999e",
+    "scripts/real2sim/cameras.json": "075ef22bf2ad980cf57b68a97e91f5daed0552cfe3c02b7e3460f9d6a7fc8f5e",
+    "scripts/real2sim/common.py": "9ca056fd4f752b5d88d35e8b08e8ff0792c89295caa52720ad197b84b2acd718",
+    "scripts/real2sim/compare_runs.py": "2391f13002c1e22249b395ff2747e77955ea284c3a0330925a738f14afb3eeb3",
+    "scripts/real2sim/compose.py": "e01898682031c91c77be23599d9246538a33ecae0b9f49ba9bdf9c02ac66d1e5",
+    "scripts/real2sim/demo.json": "c8f4217289c520c9e43c29f1c037ce40b6d62a8c1e6701b349237beff834c118",
+    "scripts/real2sim/distribute.py": "ab6ba644e16daf6815921eb4f6a531a7eaf6e08e1e20b9828653e567317ca678",
+    "scripts/real2sim/evaluate.py": "762761242b1b055d7c37c10d5787cce59ce82067c2a055c5588a23f4c4d3cdcc",
+    "scripts/real2sim/geometry19.py": "5b4d4cc5133758015745d56159faa6670a6b63491e1b688f32a47516d3c6158d",
+    "scripts/real2sim/layout.json": "d7531ec08552ca7eb6509c5c65a882928a1a54f52dd9d6d02d1f739956f17985",
+    "scripts/real2sim/make_scene.py": "18c0081cbb97b46d763342ff2c58aa7554f44a700945613d2ee92ac5b9d58239",
+    "scripts/real2sim/model16.py": "53a97da68bb5c089d7e92afac8d47b1839e4841ce832dfcc92280fda597fa567",
+    "scripts/real2sim/physics17.py": "a96d63e6ef3d1b574eeedf6d536bc051aae29eefc5915a8fd1dfdc00f2416c29",
+    "scripts/real2sim/policy17.py": "835b6703bff470de0d9ac68dfdd57ad6f113f629f2bd682a6dbb717f29f396c3",
+    "scripts/real2sim/prepare.py": "fef009cce20f9719ecb1b95d36ce7eb06b9707f894bd6de30011b312d325cd12",
+    "scripts/real2sim/press_env.py": "bf258b221b0425362d231f09f3ffc89e20fecaabd64decbc3e82dfc44369c37f",
+    "scripts/real2sim/rays.npz": "8a43c02bd0427c6899446cd1092444c12ebc594d656f6c09ee196a6077f3766a",
+    "scripts/real2sim/replay.py": "df563e79ea9f3e089fc3b4b4fd62f8fbb3ca7a7417545593e6d3767eebfe7950",
+    "scripts/real2sim/review.py": "3b3d3edff36ccbf0fa9da90fc688c61a7326d6c03b2e65087bca13807ef47fc1",
+    "scripts/real2sim/run_press.py": "1703e2c949abcf4bd8d2af272c2bbb5b937f0294ce55521776d30e86eeba3617",
+    "scripts/real2sim/solve21.py": "3b8068e99836bc2da9aeb43433746071283f8370d229f35b0eed4bdcb2b0e72d",
+    "scripts/real2sim/station.json": "1ed47ad983146dd6c0e06c6b211aa28e60d7f60154a2b65dd00df7fdb99ebcb0",
+    "scripts/real2sim/station.py": "ae45af6830c821313cae936e0e8440954b9c1c792ac15b08ae18fa852b49c658",
+    "scripts/real2sim/studio.py": "8d4c5e3616fa8327459cabfd5388fef0496517eaa4423dd867ca6589bdfe66c5",
+    "scripts/real2sim/validations.py": "0ba345cd0b4854076fe460af32dc6ac156a58fc80aa1ff851ed533ac144cb1e1",
+    "scripts/real2sim/views.py": "65283e8ab7fb8ad1f62dbd29579e8b51448c9111a2039e9957502b062e1409f7",
+    "scripts/real2sim/world.json": "fb4413187eca8af1783a07a232970d020d58390e6406bc2a4cf04ba66db291dd",
+    "scripts/real2sim/yam.py": "757207c43818edd092d1530000e338d780c57ca9fc965f53d0fdb99ceb9f8d7c",
+    "examples/study17/evidence.json": "8ec386495abf1cc0fbe08c0fec217ebde430845209284f6f325664ed96c73833",
+    "examples/study17/packets/159/anchors.json": "04a18fbb27ae717289185dfc155a3fb7b5ee5d05818efe21757f9a4ea7eba9d4",
+    "examples/study17/packets/159/digits.json": "3cb0e81c5181325c1f9fd7f8f87276dd2aa37399bf03b56d10edaa8a0e09c682",
+    "examples/study17/packets/159/initial.npy": "1f5c4defe88c8df397b08ee5aab298cc59b764bc5e04cce77afea69f582e8b07",
+    "examples/study17/packets/159/layout.json": "506877773acfea557ac6e830e07f59ea482d700fd16ec9403f98277d565071a6",
+    "examples/study17/packets/159/metadata.json": "be60174b76fd089fbb6338449b914b02dddb5110cd1a0695a58d201a23d184ca",
+    "examples/study17/packets/159/obs.npz": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3",
+    "examples/study17/packets/159/reference.json": "82316078d30e53d474570acf50ec56b7e7b3529ea1fe7a744215c588198fd988",
+    "examples/study17/packets/159/sources.json": "6d6d0c34a46a3ed9e8a46d64878a57ae65083513f359fce1acd579ac81f83567",
+    "experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/archive.py": "8e0079f68eecfc70cdf055981ce6d20340eba09a59ed42a2f8983f40daa0f585",
+    "experiments/case_parts.py": "7795dc66966045f9a4b3e34d21f8bcc67695166c504af07cf22b5b2df4d3df59",
+    "experiments/cooked.py": "e0e3d2002f4bd64a139b158dfa5892574dbc91acda2df41a9163a4d7646d8393",
+    "experiments/cover.py": "4d4b0718446fcce60dfdedebd74cd806dcf5f00e59d1f157f945ce52247ff689",
+    "experiments/harness.py": "d84c879963509c76613c22eaaf84387ee540e630000cc454b4487e92c334220d",
+    "experiments/new_press.py": "d1c469bdbb2a425258e32a0beb5a172a21842b270c41972e17f6840e8cb16506",
+    "experiments/physics_priors.json": "c818e03d9a92a369c2d0f3367abf2bb3680dbc46a4cb678c0f5900453de85a3d",
+    "experiments/postflight.py": "cce41ca67239af937576718f65a16abe735f2d89f573cc87bb8180cabc448e2d",
+    "experiments/priors.py": "9b5901b7b54861972d84222601815ac78e43546c32c802c89fe51a7c0b120887",
+    "experiments/regression.py": "11721b02e8deb2cca175c0bcb4a0a48a1bbb8ab9780e371e1957e059fc3afda3",
+    "experiments/report.py": "4bdc0cefb50463a50ecbdadd8835096a0788beeb658799cbe71806345cbde825",
+    "experiments/runner.py": "1da2e80d2a3920dc4e368ed3246e7f4c1c85c2c83be2d49f999ab57cb2b6b87b",
+    "experiments/surface.py": "04b7f46a91e3b6906f05fdb0b72ccd4a6840874342b2b6288a830147ff00c5ea",
+    "experiments/tip_geometry.py": "f487b121df99085f7c3741c832242fbe5f23ff1af80ed41baf19852eeb5e5212",
+    "experiments/transfer.py": "5942d652f036b3b3f6905fd88070f0db038c1da757d0ede81ad05ed25c31a18c",
+    "experiments/trial_inputs.py": "e29a1fbc5dc756bf5cdb5dc5a3f4697f266179488f9884e42f0431718b73e3eb",
+    "experiments/watch.py": "abebc2682270418995d64444b029e8b06046d1bb4a5ad119985296bc450985c9",
+    "experiments/worker.py": "c226834713f76bd95ccc48cf678d171b953b2f156f11d6a4a40cbbe38a05f98b",
+    "v11/__init__.py": "ca2f67693bd7dd394338135847b3f77d5b62c246a8a50dfd9c14e05efef52015",
+    "v11/agent.py": "b249304dd0bcd9cf4fc027b984c3da8100a5790ff8d65b4106653d2605f83afe",
+    "v11/cli.py": "f64dbd3c924ecf9b90d14961c06fa5bfb35d29fe59766a7b351003f82c60d392",
+    "v11/driver.py": "b284fd544bb8922c92b9610d2e29b896ba72da931c3972768e25abe5de87d250",
+    "v11/environment.py": "c6a0e1eb6074c16d9b02bb1c163a4f1371b2f85db9254c99d0a0b027a4fec4c6",
+    "v11/evidence.py": "f2445524837e8b22e23320b3c7dd78b0f529f7f95e70bb5c180fe2e2c95ab9d5",
+    "v11/fit_press.py": "b323775998ee92f1adc466360856896affa0b6fc2286f922ebd0e19199fd5142",
+    "v11/hang.py": "3caa92e0e1d2f00cccb434470547266ebef51c759129b55013d309880401ce0e",
+    "v11/materials.py": "06807cbcbd755323b47ca6cd1cbd5e9dae0f4ac60a7b528e26a23093f423ac81",
+    "v11/metric.py": "c9e23da409a35401bde888f1d3640a9c22bc551f9ff9dfdc9468bf533b8bf547",
+    "v11/press.py": "127216a859d945ebe8c81f33f6bda4d6a0253778c17e4fdc18c13b7a02ac9cf8",
+    "v11/priors.py": "e9a7b0e8793a984644f9ded95b374ecfe143397f7f8d79e0db50a896909ff394",
+    "v11/registration.py": "d11e87ad466ff08f81eca9dc96297ac3b19ca84a4da2476e1875564f773c7db1",
+    "v11/scene.py": "af1429132d23ddae55e3d8098588016dda829aa2f36e45bda00e4288e35255e5",
+    "v11/seeding.py": "7f4d36ca88db14388e3af3d60a443c16c83368e1f45e2d2fb7e1493bcc440a49",
+    "v11/sensors.py": "ab2e5333bdb618ec2eeba860e4b20f90ecf688d243faab096562725245914c13",
+    "v11/strict.py": "2b63b9908f6d78bbc66114becdbcfe564edcb9f1a995bdce9ace26789b3aed14",
+    "v11/watch.py": "2faea8bc5a357b3c3530eb96ec486701ebd92d6c75c2ed22d432e1e44ccc1760",
+    "v11/worker.py": "cc6d1a00cbaa1f650ab09b6562d4e6267f4c36eafd8c644d5b0c30e0ace4b775",
+    "v9/__init__.py": "ca2f67693bd7dd394338135847b3f77d5b62c246a8a50dfd9c14e05efef52015",
+    "v9/metric.py": "49e49c937b399a66220de808c62d10abe03b7999017d432f6c026dbe19cd450e"
+  },
+  "priors": {
+    "task": 17,
+    "parameters": {
+      "stiffness": {
+        "default": 1050,
+        "lo": 150.0,
+        "hi": 5000.0,
+        "unit": "N/m",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.stiffness",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "switch_force_N"
+        ]
+      },
+      "damping": {
+        "default": 6.5,
+        "lo": 0.5,
+        "hi": 30.0,
+        "unit": "N s/m",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.damping",
+        "origin": "engineering",
+        "locked": false,
+        "references": []
+      },
+      "base_mu": {
+        "default": 1.12,
+        "lo": 0.1,
+        "hi": 2.0,
+        "unit": "1",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.base_mu",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "sliding_pair_dynamic_mu"
+        ]
+      },
+      "cap_mu": {
+        "default": 0.5,
+        "lo": 0.1,
+        "hi": 2.0,
+        "unit": "1",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.cap_mu",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "pad_pair_static_mu"
+        ]
+      },
+      "base_mass": {
+        "default": 0.132,
+        "lo": 0.04,
+        "hi": 0.4,
+        "unit": "kg",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.base_mass",
+        "origin": "engineering",
+        "locked": false,
+        "references": []
+      },
+      "cap_mass": {
+        "default": 0.023,
+        "lo": 0.01,
+        "hi": 0.07,
+        "unit": "kg",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.cap_mass",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "switch_force_N"
+        ]
+      },
+      "table_mm": {
+        "object": "station",
+        "unit": "mm",
+        "lo": -14.0,
+        "hi": 14.0,
+        "default": 0.0,
+        "origin": "registration",
+        "locked": false,
+        "prior_id": "P.table_mm",
+        "source": "Static search envelope around registered overhead landmarks. Use matched FK, camera and load evidence to narrow it.",
+        "references": []
+      },
+      "left_dx_mm": {
+        "object": "left",
+        "unit": "mm",
+        "lo": -20.0,
+        "hi": 20.0,
+        "default": 0.0,
+        "origin": "registration",
+        "locked": false,
+        "prior_id": "P.left_dx_mm",
+        "source": "Static search envelope around registered overhead landmarks. Use matched FK, camera and load evidence to narrow it.",
+        "references": []
+      },
+      "left_dy_mm": {
+        "object": "left",
+        "unit": "mm",
+        "lo": -20.0,
+        "hi": 20.0,
+        "default": 0.0,
+        "origin": "registration",
+        "locked": false,
+        "prior_id": "P.left_dy_mm",
+        "source": "Static search envelope around registered overhead landmarks. Use matched FK, camera and load evidence to narrow it.",
+        "references": []
+      },
+      "middle_dx_mm": {
+        "object": "middle",
+        "unit": "mm",
+        "lo": -20.0,
+        "hi": 20.0,
+        "default": 0.0,
+        "origin": "registration",
+        "locked": false,
+        "prior_id": "P.middle_dx_mm",
+        "source": "Static search envelope around registered overhead landmarks. Use matched FK, camera and load evidence to narrow it.",
+        "references": []
+      },
+      "middle_dy_mm": {
+        "object": "middle",
+        "unit": "mm",
+        "lo": -20.0,
+        "hi": 20.0,
+        "default": 0.0,
+        "origin": "registration",
+        "locked": false,
+        "prior_id": "P.middle_dy_mm",
+        "source": "Static search envelope around registered overhead landmarks. Use matched FK, camera and load evidence to narrow it.",
+        "references": []
+      },
+      "confirm_dx_mm": {
+        "object": "confirm",
+        "unit": "mm",
+        "lo": -20.0,
+        "hi": 20.0,
+        "default": 0.0,
+        "origin": "registration",
+        "locked": false,
+        "prior_id": "P.confirm_dx_mm",
+        "source": "Static search envelope around registered overhead landmarks. Use matched FK, camera and load evidence to narrow it.",
+        "references": []
+      },
+      "confirm_dy_mm": {
+        "object": "confirm",
+        "unit": "mm",
+        "lo": -20.0,
+        "hi": 20.0,
+        "default": 0.0,
+        "origin": "registration",
+        "locked": false,
+        "prior_id": "P.confirm_dy_mm",
+        "source": "Static search envelope around registered overhead landmarks. Use matched FK, camera and load evidence to narrow it.",
+        "references": []
+      }
+    },
+    "analogues": {
+      "pad_pair_static_mu": {
+        "unit": "1",
+        "observations": [
+          0.688,
+          0.692
+        ],
+        "limits": "Effective pair, dry analogue only. YAM tip composition, finish, normal force and humidity are not identified. The prior is a weak starting proposal.",
+        "urls": [
+          "https://www.eng.yale.edu/grablab/pubs/Spiers_RAL2018.pdf"
+        ]
+      },
+      "sliding_pair_dynamic_mu": {
+        "unit": "1",
+        "observations": [
+          0.15,
+          0.13,
+          0.16,
+          0.12,
+          0.28,
+          0.24,
+          0.29,
+          0.28
+        ],
+        "limits": "Sliding contact in a tabletop pushing experiment. Inapplicable to finger static friction or rolling resistance. Pair materials and speed must be checked.",
+        "urls": [
+          "https://arxiv.org/pdf/1604.04038"
+        ]
+      },
+      "switch_force_N": {
+        "unit": "N",
+        "observations": [
+          0.6963,
+          1.3925,
+          0.9807
+        ],
+        "urls": [
+          "https://orin.com/access/orby/",
+          "https://www.ablenetinc.com/content/html/Downloads/Switch_Downloads/ablenet_switch_grid.pdf"
+        ],
+        "items": [
+          "AbleNet Jelly Bean Twist",
+          "AbleNet Buddy Button",
+          "Origin Instruments Orby"
+        ],
+        "limits": "Different switches. Compare order of magnitude only. Actuation force cannot identify spring stiffness or cap mass."
+      }
+    },
+    "catalog_sha256": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+    "policy": "Official then independently measured values lock fields. Other values are engineering hypotheses. Analogues cannot override locked settings.",
+    "assumptions": [
+      "Require k times preload to exceed cap weight at rest for this positive-preload model.",
+      "At fixed grip_mu=1.32 the max combiner can make lower cap friction unidentifiable.",
+      "Boundaries are engineering limits. Do not infer true base mass from suppressed drift.",
+      "Do not mistake a search envelope for a measured range. Reject changes unsupported by the observed contact geometry."
+    ],
+    "fixed": {
+      "physics_hz": 240,
+      "button_ids": [
+        "left",
+        "middle",
+        "confirm"
+      ],
+      "scope": "Three free bases and three caps share six coefficients. Digits are passive approximations.",
+      "state": "Real attempts use follower effort and proximity. No hardware switch readings.",
+      "action_source": "Exact 30 Hz follower state and linearly interpolated substeps.",
+      "offset": [
+        [
+          0.046,
+          -0.051,
+          -0.00931
+        ],
+        [
+          -0.054,
+          -0.053,
+          -0.0047
+        ]
+      ],
+      "follow": [
+        1,
+        1
+      ],
+      "rate": 4,
+      "grip_rate": [
+        1.05338,
+        1.03799
+      ],
+      "number_mass": 0.018,
+      "table_mu": 0.58,
+      "grip_mu": 1.32,
+      "pad_spring": 3000,
+      "transverse": 1550,
+      "pad_limit": 7.5,
+      "trans_limit": 15,
+      "iterations": [
+        32,
+        4
+      ],
+      "preload_mm": 0.55,
+      "stroke_mm": 5.5,
+      "threshold_mm": 2.7,
+      "release_mm": 0.8
+    },
+    "registration": {
+      "physics": [
+        "stiffness",
+        "damping",
+        "base_mu",
+        "cap_mu",
+        "base_mass",
+        "cap_mass"
+      ],
+      "radius_mm": 20.0,
+      "fields": {
+        "table_mm": [
+          -1,
+          2
+        ],
+        "left_dx_mm": [
+          0,
+          0
+        ],
+        "left_dy_mm": [
+          0,
+          1
+        ],
+        "middle_dx_mm": [
+          1,
+          0
+        ],
+        "middle_dy_mm": [
+          1,
+          1
+        ],
+        "confirm_dx_mm": [
+          2,
+          0
+        ],
+        "confirm_dy_mm": [
+          2,
+          1
+        ]
+      },
+      "objects": [
+        "left",
+        "middle",
+        "confirm"
+      ],
+      "interpretation": "XY and yaw are constant residuals on each recording's F0 poses. One Z moves the whole support surface. Units are mm and degrees. Complete all fields. A given world uses the same values on every recording."
+    }
+  },
+  "physical_prior": {
+    "task": 17,
+    "parameters": {
+      "stiffness": {
+        "default": 1050,
+        "lo": 150.0,
+        "hi": 5000.0,
+        "unit": "N/m",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.stiffness",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "switch_force_N"
+        ]
+      },
+      "damping": {
+        "default": 6.5,
+        "lo": 0.5,
+        "hi": 30.0,
+        "unit": "N s/m",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.damping",
+        "origin": "engineering",
+        "locked": false,
+        "references": []
+      },
+      "base_mu": {
+        "default": 1.12,
+        "lo": 0.1,
+        "hi": 2.0,
+        "unit": "1",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.base_mu",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "sliding_pair_dynamic_mu"
+        ]
+      },
+      "cap_mu": {
+        "default": 0.5,
+        "lo": 0.1,
+        "hi": 2.0,
+        "unit": "1",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.cap_mu",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "pad_pair_static_mu"
+        ]
+      },
+      "base_mass": {
+        "default": 0.132,
+        "lo": 0.04,
+        "hi": 0.4,
+        "unit": "kg",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.base_mass",
+        "origin": "engineering",
+        "locked": false,
+        "references": []
+      },
+      "cap_mass": {
+        "default": 0.023,
+        "lo": 0.01,
+        "hi": 0.07,
+        "unit": "kg",
+        "object": "all_buttons",
+        "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json.",
+        "prior_id": "P.cap_mass",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "switch_force_N"
+        ]
+      }
+    },
+    "analogues": {
+      "pad_pair_static_mu": {
+        "unit": "1",
+        "observations": [
+          0.688,
+          0.692
+        ],
+        "limits": "Effective pair, dry analogue only. YAM tip composition, finish, normal force and humidity are not identified. The prior is a weak starting proposal.",
+        "urls": [
+          "https://www.eng.yale.edu/grablab/pubs/Spiers_RAL2018.pdf"
+        ]
+      },
+      "sliding_pair_dynamic_mu": {
+        "unit": "1",
+        "observations": [
+          0.15,
+          0.13,
+          0.16,
+          0.12,
+          0.28,
+          0.24,
+          0.29,
+          0.28
+        ],
+        "limits": "Sliding contact in a tabletop pushing experiment. Inapplicable to finger static friction or rolling resistance. Pair materials and speed must be checked.",
+        "urls": [
+          "https://arxiv.org/pdf/1604.04038"
+        ]
+      },
+      "switch_force_N": {
+        "unit": "N",
+        "observations": [
+          0.6963,
+          1.3925,
+          0.9807
+        ],
+        "urls": [
+          "https://orin.com/access/orby/",
+          "https://www.ablenetinc.com/content/html/Downloads/Switch_Downloads/ablenet_switch_grid.pdf"
+        ],
+        "items": [
+          "AbleNet Jelly Bean Twist",
+          "AbleNet Buddy Button",
+          "Origin Instruments Orby"
+        ],
+        "limits": "Different switches. Compare order of magnitude only. Actuation force cannot identify spring stiffness or cap mass."
+      }
+    },
+    "catalog_sha256": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+    "policy": "Official then independently measured values lock fields. Other values are engineering hypotheses. Analogues cannot override locked settings.",
+    "assumptions": [
+      "Require k times preload to exceed cap weight at rest for this positive-preload model.",
+      "At fixed grip_mu=1.32 the max combiner can make lower cap friction unidentifiable.",
+      "Boundaries are engineering limits. Do not infer true base mass from suppressed drift."
+    ],
+    "fixed": {
+      "physics_hz": 240,
+      "button_ids": [
+        "left",
+        "middle",
+        "confirm"
+      ],
+      "scope": "Three free bases and three caps share six coefficients. Digits are passive approximations.",
+      "state": "Real attempts use follower effort and proximity. No hardware switch readings.",
+      "action_source": "Exact 30 Hz follower state and linearly interpolated substeps.",
+      "offset": [
+        [
+          0.046,
+          -0.051,
+          -0.00931
+        ],
+        [
+          -0.054,
+          -0.053,
+          -0.0047
+        ]
+      ],
+      "follow": [
+        1,
+        1
+      ],
+      "rate": 4,
+      "grip_rate": [
+        1.05338,
+        1.03799
+      ],
+      "number_mass": 0.018,
+      "table_mu": 0.58,
+      "grip_mu": 1.32,
+      "pad_spring": 3000,
+      "transverse": 1550,
+      "pad_limit": 7.5,
+      "trans_limit": 15,
+      "iterations": [
+        32,
+        4
+      ],
+      "preload_mm": 0.55,
+      "stroke_mm": 5.5,
+      "threshold_mm": 2.7,
+      "release_mm": 0.8
+    }
+  },
+  "reset": null,
+  "pose_limits": [
+    20.0,
+    14.0,
+    0.0
+  ],
+  "evidence": {
+    "159": {
+      "state_hash": "caca941d7da94c96b4e86b8af96bd28f215dcd5fb831cb92739e4137d1c080c6",
+      "command_hash": "545092a8d0584bf49f94af064af04bbd6482770aa83933e7f5786b697508c91f",
+      "frames": 488,
+      "sha256": "cfa78287a68a68437299878428c8a66e152ec5e1fd6e343a5901554fc830d2fc",
+      "coverage": "ee9e35247f92050777d25d58f0a685c2f09bbf30daf6aff9f580874d32cd05c8",
+      "case": {
+        "task": 17,
+        "episode": 159,
+        "stream": "strict-state",
+        "windows": [
+          {
+            "id": "press_1",
+            "start": 107,
+            "end": 144,
+            "arm": "left",
+            "object": "left",
+            "button": 0,
+            "peak_frame": 131,
+            "off_center_mm": 6.527878191558023
+          },
+          {
+            "id": "press_2",
+            "start": 145,
+            "end": 169,
+            "arm": "left",
+            "object": "left",
+            "button": 0,
+            "peak_frame": 158,
+            "off_center_mm": 11.179091008104805
+          },
+          {
+            "id": "press_3",
+            "start": 170,
+            "end": 193,
+            "arm": "left",
+            "object": "left",
+            "button": 0,
+            "peak_frame": 182,
+            "off_center_mm": 3.4775559099251017
+          },
+          {
+            "id": "press_4",
+            "start": 194,
+            "end": 216,
+            "arm": "left",
+            "object": "left",
+            "button": 0,
+            "peak_frame": 205,
+            "off_center_mm": 9.306418365051334
+          },
+          {
+            "id": "press_5",
+            "start": 217,
+            "end": 241,
+            "arm": "left",
+            "object": "left",
+            "button": 0,
+            "peak_frame": 228,
+            "off_center_mm": 6.3609895045234826
+          },
+          {
+            "id": "press_6",
+            "start": 242,
+            "end": 268,
+            "arm": "left",
+            "object": "left",
+            "button": 0,
+            "peak_frame": 256,
+            "off_center_mm": 2.6018731109304314
+          },
+          {
+            "id": "press_7",
+            "start": 269,
+            "end": 302,
+            "arm": "left",
+            "object": "left",
+            "button": 0,
+            "peak_frame": 281,
+            "off_center_mm": 6.426055922375544
+          },
+          {
+            "id": "press_8",
+            "start": 303,
+            "end": 359,
+            "arm": "right",
+            "object": "confirm",
+            "button": 2,
+            "peak_frame": 325,
+            "off_center_mm": 3.8484114511054406
+          },
+          {
+            "id": "press_9",
+            "start": 360,
+            "end": 423,
+            "arm": "left",
+            "object": "middle",
+            "button": 1,
+            "peak_frame": 395,
+            "off_center_mm": 12.861218134883478
+          },
+          {
+            "id": "press_10",
+            "start": 424,
+            "end": 476,
+            "arm": "right",
+            "object": "confirm",
+            "button": 2,
+            "peak_frame": 452,
+            "off_center_mm": 2.924314333982102
+          }
+        ],
+        "parameters": {
+          "stiffness": {
+            "default": 1050,
+            "lo": 150.0,
+            "hi": 5000.0,
+            "unit": "N/m",
+            "object": "all_buttons",
+            "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json."
+          },
+          "damping": {
+            "default": 6.5,
+            "lo": 0.5,
+            "hi": 30.0,
+            "unit": "N s/m",
+            "object": "all_buttons",
+            "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json."
+          },
+          "base_mu": {
+            "default": 1.12,
+            "lo": 0.1,
+            "hi": 2.0,
+            "unit": "1",
+            "object": "all_buttons",
+            "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json."
+          },
+          "cap_mu": {
+            "default": 0.5,
+            "lo": 0.1,
+            "hi": 2.0,
+            "unit": "1",
+            "object": "all_buttons",
+            "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json."
+          },
+          "base_mass": {
+            "default": 0.132,
+            "lo": 0.04,
+            "hi": 0.4,
+            "unit": "kg",
+            "object": "all_buttons",
+            "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json."
+          },
+          "cap_mass": {
+            "default": 0.023,
+            "lo": 0.01,
+            "hi": 0.07,
+            "unit": "kg",
+            "object": "all_buttons",
+            "source": "Task 17 engineering range in experiments/candidate.py. Nominal from world.json."
+          }
+        },
+        "fixed": {
+          "physics_hz": 240,
+          "button_ids": [
+            "left",
+            "middle",
+            "confirm"
+          ],
+          "scope": "Three free bases and three caps share six coefficients. Digits are passive approximations.",
+          "state": "Real attempts use follower effort and proximity. No hardware switch readings.",
+          "action_source": "Exact 30 Hz follower state and linearly interpolated substeps.",
+          "offset": [
+            [
+              0.046,
+              -0.051,
+              -0.00931
+            ],
+            [
+              -0.054,
+              -0.053,
+              -0.0047
+            ]
+          ],
+          "follow": [
+            1,
+            1
+          ],
+          "rate": 4,
+          "grip_rate": [
+            1.05338,
+            1.03799
+          ],
+          "number_mass": 0.018,
+          "table_mu": 0.58,
+          "grip_mu": 1.32,
+          "pad_spring": 3000,
+          "transverse": 1550,
+          "pad_limit": 7.5,
+          "trans_limit": 15,
+          "iterations": [
+            32,
+            4
+          ],
+          "preload_mm": 0.55,
+          "stroke_mm": 5.5,
+          "threshold_mm": 2.7,
+          "release_mm": 0.8
+        },
+        "reset_layout": [
+          [
+            384.6,
+            328.1,
+            0.4,
+            0.0
+          ],
+          [
+            607.5,
+            338.0,
+            0.4,
+            0.0
+          ],
+          [
+            814.5,
+            331.6,
+            0.4,
+            0.0
+          ],
+          [
+            368.6,
+            497.0,
+            0.4,
+            0.0
+          ],
+          [
+            582.3,
+            503.0,
+            0.4,
+            0.0
+          ]
+        ],
+        "geometry_evidence": {
+          "press_1": {
+            "frame": 131,
+            "anchor": "effort peak",
+            "tcp_mm": [
+              394.911,
+              332.801,
+              42.581
+            ],
+            "axis": [
+              0.9945,
+              -0.104,
+              0.0122
+            ],
+            "nominal_opening_mm": 2.5086,
+            "pad_low_mm": [
+              [
+                391.136,
+                327.801,
+                41.255
+              ],
+              [
+                396.108,
+                327.299,
+                41.313
+              ]
+            ]
+          },
+          "press_2": {
+            "frame": 158,
+            "anchor": "effort peak",
+            "tcp_mm": [
+              390.529,
+              326.313,
+              42.511
+            ],
+            "axis": [
+              0.9943,
+              -0.1041,
+              -0.0215
+            ],
+            "nominal_opening_mm": 2.4757,
+            "pad_low_mm": [
+              [
+                388.147,
+                321.107,
+                41.644
+              ],
+              [
+                393.017,
+                320.763,
+                41.536
+              ]
+            ]
+          },
+          "press_3": {
+            "frame": 182,
+            "anchor": "effort peak",
+            "tcp_mm": [
+              383.906,
+              330.755,
+              42.198
+            ],
+            "axis": [
+              0.9955,
+              -0.0897,
+              -0.0309
+            ],
+            "nominal_opening_mm": 2.5303,
+            "pad_low_mm": [
+              [
+                381.597,
+                325.817,
+                41.516
+              ],
+              [
+                386.496,
+                325.214,
+                41.365
+              ]
+            ]
+          },
+          "press_4": {
+            "frame": 205,
+            "anchor": "effort peak",
+            "tcp_mm": [
+              373.186,
+              336.64,
+              43.442
+            ],
+            "axis": [
+              0.9916,
+              -0.0954,
+              -0.0879
+            ],
+            "nominal_opening_mm": 2.4689,
+            "pad_low_mm": [
+              [
+                370.896,
+                331.707,
+                42.891
+              ],
+              [
+                375.837,
+                331.225,
+                42.457
+              ]
+            ]
+          },
+          "press_5": {
+            "frame": 228,
+            "anchor": "effort peak",
+            "tcp_mm": [
+              381.621,
+              340.056,
+              43.672
+            ],
+            "axis": [
+              0.9918,
+              -0.1164,
+              -0.0535
+            ],
+            "nominal_opening_mm": 2.5457,
+            "pad_low_mm": [
+              [
+                379.205,
+                335.194,
+                42.929
+              ],
+              [
+                384.211,
+                334.488,
+                42.659
+              ]
+            ]
+          },
+          "press_6": {
+            "frame": 256,
+            "anchor": "effort peak",
+            "tcp_mm": [
+              382.418,
+              331.058,
+              42.574
+            ],
+            "axis": [
+              0.9923,
+              -0.1161,
+              -0.0431
+            ],
+            "nominal_opening_mm": 2.4379,
+            "pad_low_mm": [
+              [
+                380.021,
+                326.152,
+                42.113
+              ],
+              [
+                384.987,
+                325.565,
+                41.904
+              ]
+            ]
+          },
+          "press_7": {
+            "frame": 281,
+            "anchor": "effort peak",
+            "tcp_mm": [
+              384.842,
+              327.632,
+              42.203
+            ],
+            "axis": [
+              0.9926,
+              -0.118,
+              -0.027
+            ],
+            "nominal_opening_mm": 2.4759,
+            "pad_low_mm": [
+              [
+                382.427,
+                322.72,
+                41.848
+              ],
+              [
+                387.288,
+                322.295,
+                41.714
+              ]
+            ]
+          },
+          "press_8": {
+            "frame": 325,
+            "anchor": "effort peak",
+            "tcp_mm": [
+              808.371,
+              336.917,
+              44.105
+            ],
+            "axis": [
+              0.9896,
+              -0.1274,
+              -0.0666
+            ],
+            "nominal_opening_mm": 2.1981,
+            "pad_low_mm": [
+              [
+                806.008,
+                331.799,
+                43.062
+              ],
+              [
+                810.674,
+                331.184,
+                42.752
+              ]
+            ]
+          },
+          "press_9": {
+            "frame": 395,
+            "anchor": "effort peak",
+            "tcp_mm": [
+              600.657,
+              337.996,
+              41.505
+            ],
+            "axis": [
+              0.8441,
+              -0.5253,
+              0.1071
+            ],
+            "nominal_opening_mm": 2.4854,
+            "pad_low_mm": [
+              [
+                594.988,
+                335.005,
+                39.694
+              ],
+              [
+                599.409,
+                332.527,
+                40.229
+              ]
+            ]
+          },
+          "press_10": {
+            "frame": 452,
+            "anchor": "effort peak",
+            "tcp_mm": [
+              808.752,
+              335.997,
+              43.027
+            ],
+            "axis": [
+              0.9998,
+              -0.0075,
+              -0.0157
+            ],
+            "nominal_opening_mm": 2.1981,
+            "pad_low_mm": [
+              [
+                807.038,
+                330.849,
+                42.623
+              ],
+              [
+                811.64,
+                330.967,
+                42.549
+              ]
+            ]
+          }
+        },
+        "obs_sha256": "6537c6b6bdf088c3e8e50821d9b95f7a177287a6597f6713111bc3836c8248c3"
+      },
+      "challenge": {
+        "press_1": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "press_2": {
+          "weight": 2.0,
+          "reasons": [
+            "same button within 1 s"
+          ]
+        },
+        "press_3": {
+          "weight": 2.0,
+          "reasons": [
+            "same button within 1 s"
+          ]
+        },
+        "press_4": {
+          "weight": 2.0,
+          "reasons": [
+            "same button within 1 s"
+          ]
+        },
+        "press_5": {
+          "weight": 2.0,
+          "reasons": [
+            "same button within 1 s"
+          ]
+        },
+        "press_6": {
+          "weight": 2.0,
+          "reasons": [
+            "same button within 1 s"
+          ]
+        },
+        "press_7": {
+          "weight": 2.0,
+          "reasons": [
+            "same button within 1 s"
+          ]
+        },
+        "press_8": {
+          "weight": 2.0,
+          "reasons": [
+            "confirm"
+          ]
+        },
+        "press_9": {
+          "weight": 2.0,
+          "reasons": [
+            "eccentric >=12 mm"
+          ]
+        },
+        "press_10": {
+          "weight": 2.0,
+          "reasons": [
+            "confirm"
+          ]
+        }
+      }
+    }
+  },
+  "metric": {
+    "version": "CRF-v3.1",
+    "weights": {
+      "geometry": 0.1,
+      "initial": 0.1,
+      "contact": 0.2,
+      "motion": 0.2,
+      "dynamics": 0.2,
+      "physical": 0.15,
+      "goal": 0.05
+    },
+    "pass_at": 0.8,
+    "aggregation": [
+      0.6,
+      0.25,
+      0.15
+    ],
+    "tail_fraction": 0.2,
+    "critical_weight": 2.0,
+    "initial_position_mm": 2.0,
+    "initial_rotation_deg": 2.0,
+    "registered_initial_factor": 0.95,
+    "no_initial_cap": 0.75,
+    "unverified_physical_cap": 0.9,
+    "press_drift_mm": 3.0,
+    "press_tilt_deg": 4.0,
+    "missed_trigger_cap": 0.49,
+    "missed_grasp_cap": 0.49,
+    "interaction_cap": 0.69,
+    "geometric_floor": 1e-06,
+    "residual_power": 4,
+    "max_robot_position_error_mm": 0.01,
+    "max_robot_rotation_error_deg": 0.005,
+    "policy": "Require verified measured follower commands. Use quartic residuals and v2 stage priorities and lower-tail pooling. Pool response and protection equally for motion. Renormalize available weights in the geometric mean. Floor zero credits for provisional ranking only. Scale by the tightest interaction factor, then apply evidence and press ceilings. Invalid trials score zero. Acceptance covers observed replay evidence only."
+  },
+  "turns": [
+    2,
+    1
+  ],
+  "known": {},
+  "motion": {
+    "source": "observation.state",
+    "mode": "strict-state",
+    "rate_hz": 30,
+    "interpolation": "piecewise linear at physics substeps, exact recorded knots",
+    "joint_error_rad": 0.0,
+    "gripper_error": 0.0,
+    "hold_frames": 0,
+    "max_position_error_mm": 0.01,
+    "max_rotation_error_deg": 0.005,
+    "robot": "Kinematic FK shells and four kinematic collision pads. No reaction-driven robot drift.",
+    "objects": "Dynamic PhysX bodies. No prescribed trajectories, assistance, overrides or resets."
+  },
+  "physical_reference": [],
+  "selection": "Pass count, lower press overtravel beyond 5.5 mm, mean CRF-v3.1, minimum CRF-v3.1, earlier candidate. Invalid candidates cannot win.",
+  "policy": "Only authorized calibration evidence per role. No edits to motions or scoring. No test-driven changes."
+}

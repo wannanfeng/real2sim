@@ -1,0 +1,3 @@
+role,round,cited,deferred,parameters,attempt,resumed,seconds
+expert-1,r1,"[""action"", ""depth"", ""effort"", ""raw"", ""rgb"", ""state"", ""velocity"", ""wrist""]",[],13,1,False,35.564
+expert-1,r2,"[""action"", ""depth"", ""effort"", ""raw"", ""rgb"", ""state"", ""velocity"", ""wrist""]",[],13,1,True,39.122

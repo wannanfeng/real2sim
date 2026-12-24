@@ -1,0 +1,44 @@
+{
+  "layout": [
+    [
+      380.9,
+      342.1,
+      0.4,
+      0.0
+    ],
+    [
+      598.0,
+      349.6,
+      0.4,
+      0.0
+    ],
+    [
+      822.6,
+      319.8,
+      0.4,
+      0.0
+    ],
+    [
+      375.1,
+      497.0,
+      0.4,
+      0.0
+    ],
+    [
+      588.8,
+      502.9,
+      0.4,
+      0.0
+    ]
+  ],
+  "table_mm": 12.0,
+  "model": {
+    "stiffness": 455,
+    "damping": 4.4,
+    "base_mu": 1.12,
+    "cap_mu": 0.5,
+    "base_mass": 0.132,
+    "cap_mass": 0.019
+  },
+  "evidence": "E161. Static fit from registered overhead F0 centers, 240 Hz measured FK sweep and J2 minus J3 load peaks. Update the common plane from observed peak and end strokes, and use lateral alignment for isolated travel outside the slider range. Keep the same physical model. All robot and solver inputs remain locked."
+}

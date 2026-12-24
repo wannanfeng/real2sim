@@ -1,0 +1,118 @@
+{
+  "case": "20-238",
+  "values": {
+    "insertion_integrity": false,
+    "lift_min_mm": 13.091794215142727,
+    "lift_max_mm": 13.091794215142727,
+    "left_holds_after": false,
+    "post_transfer_tilt_deg": 90.55751410336212,
+    "seated_through_end": false,
+    "before_drift_mm": 0.025384276867076064,
+    "unwanted_arm_hits": true,
+    "end_speed_mm_s": 0.0,
+    "peak_cable_gap_mm": 0.1552073065756345,
+    "outlet": 1,
+    "end_tilt_deg": 90.55753803591855,
+    "end_strip_xy_mm": [
+      623.924732208252,
+      224.219411611557
+    ],
+    "drag_delta_mm": [
+      136.09513640403748,
+      -156.61472082138062
+    ],
+    "drag_yaw_deg": 8.259835410935208,
+    "drag_plug_xy_mm": [
+      419.1195070743561,
+      148.00746738910675
+    ],
+    "turn_delta_mm": [
+      175.9890615940094,
+      -9.312987327575684
+    ],
+    "turn_yaw_deg": -9.737136229457649,
+    "turn_plug_xy_mm": [
+      581.8907618522644,
+      104.80809211730957
+    ],
+    "seat_delta_mm": [
+      -4.659295082092285,
+      -20.33737301826477
+    ],
+    "seat_yaw_deg": 1.0613515509036096,
+    "seat_plug_xy_mm": [
+      580.619752407074,
+      104.63819652795792
+    ],
+    "dynamic_bodies": true,
+    "active_colliders": true,
+    "static_table": true,
+    "joint_topology": true,
+    "socket_walls": 48,
+    "leaves": 24,
+    "seat_plane": true,
+    "slot_entries_mm_ok": true,
+    "blade_-1_mm": [
+      1.5,
+      6.0,
+      15.59999942779541
+    ],
+    "blade_1_mm": [
+      1.5,
+      6.0,
+      15.59999942779541
+    ]
+  },
+  "events": {
+    "drag": [
+      [
+        "L-strip",
+        182.0
+      ]
+    ],
+    "acquire": [],
+    "turn": [
+      [
+        "L-strip",
+        340.0
+      ]
+    ],
+    "transfer": [],
+    "seat": [
+      [
+        "L-strip",
+        608.5
+      ]
+    ],
+    "withdraw": []
+  },
+  "diagnostics": {
+    "insertion": {
+      "passed": false,
+      "entered": null,
+      "failures": [
+        "no_two_pin_entry"
+      ]
+    },
+    "blade_depth_mm": [
+      16.639873494011464,
+      16.48377680463905
+    ],
+    "min_tail_depth_mm": 16.48377680463905,
+    "command_sha256": "630e6290bf8930586ddfe047f909a8d2577dd7dd14cc84f4699968bc17ffe261",
+    "action_source": "direct",
+    "frames": 694,
+    "tcp_peak_mm": 125.28069803703958,
+    "tcp_rms_mm": 33.73345492241365,
+    "tcp_peak_deg": 23.965392150077022,
+    "edited_fraction_vs_follower": 1.0,
+    "max_gap_change_mm": 51.80298449210822,
+    "params_sha256": "be369db1289b9df6411806f2cf0590891efdfdb9f3e892d2950d7aa9a3fc18f2",
+    "obs_sha256": "ec9d187d04691edfe9f59098affdd8d27d958da9f993fa110cf9ae84c126c74a",
+    "source": {
+      "states.npz": "a54a55311722abff3bf4623a313c0415b827694d64116f244247dfde60a345c3",
+      "substeps.npz": "b2f59ce5640322156e1e6d824c8fad4d01b8bf62d1b121f134b6178c8e59388a",
+      "construction.usdc": "8bb3321f8e3f148c45e12fe3ddd96b1ae46db93b3603a793b2f6bc7523335a3d"
+    }
+  }
+}

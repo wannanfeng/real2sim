@@ -1,0 +1,2004 @@
+{
+  "task": 39,
+  "episode": 487,
+  "records": [
+    {
+      "id": "R1.action",
+      "stage": "green_transfer",
+      "object": "green_bell_pepper",
+      "arm": "right",
+      "frames": [
+        72,
+        144,
+        216
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.89899,
+        "grip_cmd_range_01": 0.9752,
+        "tracking_rms_rad": 0.03556
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R1.state",
+      "stage": "green_transfer",
+      "object": "green_bell_pepper",
+      "arm": "right",
+      "frames": [
+        72,
+        144,
+        216
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.87877,
+        "grip_min_01": 0.7638,
+        "grip_max_01": 0.999
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R1.velocity",
+      "stage": "green_transfer",
+      "object": "green_bell_pepper",
+      "arm": "right",
+      "frames": [
+        72,
+        144,
+        216
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.35926,
+        "max_abs_rad_s": 1.572
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R1.effort",
+      "stage": "green_transfer",
+      "object": "green_bell_pepper",
+      "arm": "right",
+      "frames": [
+        72,
+        144,
+        216
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -4.3731,
+        "peak_frame": 90,
+        "range_Nm": 19.293
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R1.raw",
+      "stage": "green_transfer",
+      "object": "green_bell_pepper",
+      "arm": "right",
+      "frames": [
+        72,
+        144,
+        216
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 2362,
+        "max_gap_ms": 10.428,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.6288,
+        "effort_peak_Nm": -4.294,
+        "effort_peak_s": 2.987446,
+        "peak_shift_ms": -12.554
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R1.rgb",
+      "stage": "green_transfer",
+      "object": "green_bell_pepper",
+      "arm": "right",
+      "frames": [
+        72,
+        144,
+        216
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 25.65,
+        "exit_mad_rgb8": 21.79,
+        "endpoint_change_pct": 28.58
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R1.wrist",
+      "stage": "green_transfer",
+      "object": "green_bell_pepper",
+      "arm": "right",
+      "frames": [
+        72,
+        144,
+        216
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 15.89,
+        "exit_mad_rgb8": 23.0,
+        "endpoint_change_pct": 67.39
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R1.depth",
+      "stage": "green_transfer",
+      "object": "green_bell_pepper",
+      "arm": "right",
+      "frames": [
+        72,
+        144,
+        216
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 151.0,
+        "anchor_mm": 142.0,
+        "end_mm": 305.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R2.action",
+      "stage": "bear_first",
+      "object": "figurine_2",
+      "arm": "left",
+      "frames": [
+        198,
+        301,
+        405
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.81694,
+        "grip_cmd_range_01": 0.9686,
+        "tracking_rms_rad": 0.03369
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R2.state",
+      "stage": "bear_first",
+      "object": "figurine_2",
+      "arm": "left",
+      "frames": [
+        198,
+        301,
+        405
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.80503,
+        "grip_min_01": 0.2031,
+        "grip_max_01": 0.994
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R2.velocity",
+      "stage": "bear_first",
+      "object": "figurine_2",
+      "arm": "left",
+      "frames": [
+        198,
+        301,
+        405
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.27057,
+        "max_abs_rad_s": 1.3455
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R2.effort",
+      "stage": "bear_first",
+      "object": "figurine_2",
+      "arm": "left",
+      "frames": [
+        198,
+        301,
+        405
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -9.1312,
+        "peak_frame": 226,
+        "range_Nm": 21.6399
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R2.raw",
+      "stage": "bear_first",
+      "object": "figurine_2",
+      "arm": "left",
+      "frames": [
+        198,
+        301,
+        405
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 3365,
+        "max_gap_ms": 12.563,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.4188,
+        "effort_peak_Nm": -9.0667,
+        "effort_peak_s": 7.55158,
+        "peak_shift_ms": 18.247
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R2.rgb",
+      "stage": "bear_first",
+      "object": "figurine_2",
+      "arm": "left",
+      "frames": [
+        198,
+        301,
+        405
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 19.92,
+        "exit_mad_rgb8": 34.71,
+        "endpoint_change_pct": 40.03
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R2.wrist",
+      "stage": "bear_first",
+      "object": "figurine_2",
+      "arm": "left",
+      "frames": [
+        198,
+        301,
+        405
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 24.26,
+        "exit_mad_rgb8": 63.44,
+        "endpoint_change_pct": 93.9
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R2.depth",
+      "stage": "bear_first",
+      "object": "figurine_2",
+      "arm": "left",
+      "frames": [
+        198,
+        301,
+        405
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 110.0,
+        "anchor_mm": 200.0,
+        "end_mm": 178.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R3.action",
+      "stage": "bear_second",
+      "object": "figurine_1",
+      "arm": "right",
+      "frames": [
+        245,
+        351,
+        457
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.29441,
+        "grip_cmd_range_01": 0.9752,
+        "tracking_rms_rad": 0.03987
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R3.state",
+      "stage": "bear_second",
+      "object": "figurine_1",
+      "arm": "right",
+      "frames": [
+        245,
+        351,
+        457
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.28425,
+        "grip_min_01": 0.1976,
+        "grip_max_01": 0.9948
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R3.velocity",
+      "stage": "bear_second",
+      "object": "figurine_1",
+      "arm": "right",
+      "frames": [
+        245,
+        351,
+        457
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.29558,
+        "max_abs_rad_s": 1.2578
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R3.effort",
+      "stage": "bear_second",
+      "object": "figurine_1",
+      "arm": "right",
+      "frames": [
+        245,
+        351,
+        457
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -12.0689,
+        "peak_frame": 448,
+        "range_Nm": 17.5689
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R3.raw",
+      "stage": "bear_second",
+      "object": "figurine_1",
+      "arm": "right",
+      "frames": [
+        245,
+        351,
+        457
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 3436,
+        "max_gap_ms": 12.458,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.2674,
+        "effort_peak_Nm": -12.0479,
+        "effort_peak_s": 14.934306,
+        "peak_shift_ms": 0.973
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R3.rgb",
+      "stage": "bear_second",
+      "object": "figurine_1",
+      "arm": "right",
+      "frames": [
+        245,
+        351,
+        457
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 33.42,
+        "exit_mad_rgb8": 43.54,
+        "endpoint_change_pct": 38.04
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R3.wrist",
+      "stage": "bear_second",
+      "object": "figurine_1",
+      "arm": "right",
+      "frames": [
+        245,
+        351,
+        457
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 12.42,
+        "exit_mad_rgb8": 43.55,
+        "endpoint_change_pct": 69.49
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R3.depth",
+      "stage": "bear_second",
+      "object": "figurine_1",
+      "arm": "right",
+      "frames": [
+        245,
+        351,
+        457
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 262.0,
+        "anchor_mm": 342.0,
+        "end_mm": 465.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R4.action",
+      "stage": "green_place",
+      "object": "green_bell_pepper",
+      "arm": "left",
+      "frames": [
+        456,
+        518,
+        580
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.51462,
+        "grip_cmd_range_01": 0.9642,
+        "tracking_rms_rad": 0.05378
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R4.state",
+      "stage": "green_place",
+      "object": "green_bell_pepper",
+      "arm": "left",
+      "frames": [
+        456,
+        518,
+        580
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.45015,
+        "grip_min_01": 0.6653,
+        "grip_max_01": 0.9898
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R4.velocity",
+      "stage": "green_place",
+      "object": "green_bell_pepper",
+      "arm": "left",
+      "frames": [
+        456,
+        518,
+        580
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.42783,
+        "max_abs_rad_s": 1.4833
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R4.effort",
+      "stage": "green_place",
+      "object": "green_bell_pepper",
+      "arm": "left",
+      "frames": [
+        456,
+        518,
+        580
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -11.3098,
+        "peak_frame": 507,
+        "range_Nm": 18.4854
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R4.raw",
+      "stage": "green_place",
+      "object": "green_bell_pepper",
+      "arm": "left",
+      "frames": [
+        456,
+        518,
+        580
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 2001,
+        "max_gap_ms": 11.29,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.5116,
+        "effort_peak_Nm": -11.3094,
+        "effort_peak_s": 16.900095,
+        "peak_shift_ms": 0.095
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R4.rgb",
+      "stage": "green_place",
+      "object": "green_bell_pepper",
+      "arm": "left",
+      "frames": [
+        456,
+        518,
+        580
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 39.61,
+        "exit_mad_rgb8": 29.43,
+        "endpoint_change_pct": 50.17
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R4.wrist",
+      "stage": "green_place",
+      "object": "green_bell_pepper",
+      "arm": "left",
+      "frames": [
+        456,
+        518,
+        580
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 45.93,
+        "exit_mad_rgb8": 80.25,
+        "endpoint_change_pct": 99.87
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R4.depth",
+      "stage": "green_place",
+      "object": "green_bell_pepper",
+      "arm": "left",
+      "frames": [
+        456,
+        518,
+        580
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 85.0,
+        "anchor_mm": 40.0,
+        "end_mm": 159.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R5.action",
+      "stage": "yellow_transfer",
+      "object": "yellow_bell_pepper",
+      "arm": "right",
+      "frames": [
+        477,
+        542,
+        608
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.33781,
+        "grip_cmd_range_01": 0.9756,
+        "tracking_rms_rad": 0.04099
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R5.state",
+      "stage": "yellow_transfer",
+      "object": "yellow_bell_pepper",
+      "arm": "right",
+      "frames": [
+        477,
+        542,
+        608
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.27887,
+        "grip_min_01": 0.7407,
+        "grip_max_01": 0.9992
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R5.velocity",
+      "stage": "yellow_transfer",
+      "object": "yellow_bell_pepper",
+      "arm": "right",
+      "frames": [
+        477,
+        542,
+        608
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.3832,
+        "max_abs_rad_s": 1.2051
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R5.effort",
+      "stage": "yellow_transfer",
+      "object": "yellow_bell_pepper",
+      "arm": "right",
+      "frames": [
+        477,
+        542,
+        608
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -12.5685,
+        "peak_frame": 541,
+        "range_Nm": 13.0724
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R5.raw",
+      "stage": "yellow_transfer",
+      "object": "yellow_bell_pepper",
+      "arm": "right",
+      "frames": [
+        477,
+        542,
+        608
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 2109,
+        "max_gap_ms": 10.911,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.1941,
+        "effort_peak_Nm": -12.5265,
+        "effort_peak_s": 18.031777,
+        "peak_shift_ms": -1.556
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R5.rgb",
+      "stage": "yellow_transfer",
+      "object": "yellow_bell_pepper",
+      "arm": "right",
+      "frames": [
+        477,
+        542,
+        608
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 36.55,
+        "exit_mad_rgb8": 38.65,
+        "endpoint_change_pct": 33.67
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R5.wrist",
+      "stage": "yellow_transfer",
+      "object": "yellow_bell_pepper",
+      "arm": "right",
+      "frames": [
+        477,
+        542,
+        608
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 24.89,
+        "exit_mad_rgb8": 44.28,
+        "endpoint_change_pct": 73.46
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R5.depth",
+      "stage": "yellow_transfer",
+      "object": "yellow_bell_pepper",
+      "arm": "right",
+      "frames": [
+        477,
+        542,
+        608
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 247.0,
+        "anchor_mm": 213.0,
+        "end_mm": 386.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R6.action",
+      "stage": "yellow_place",
+      "object": "yellow_bell_pepper",
+      "arm": "left",
+      "frames": [
+        604,
+        685,
+        767
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.54732,
+        "grip_cmd_range_01": 0.965,
+        "tracking_rms_rad": 0.03952
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R6.state",
+      "stage": "yellow_place",
+      "object": "yellow_bell_pepper",
+      "arm": "left",
+      "frames": [
+        604,
+        685,
+        767
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.48636,
+        "grip_min_01": 0.7283,
+        "grip_max_01": 0.99
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R6.velocity",
+      "stage": "yellow_place",
+      "object": "yellow_bell_pepper",
+      "arm": "left",
+      "frames": [
+        604,
+        685,
+        767
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.29795,
+        "max_abs_rad_s": 1.3852
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R6.effort",
+      "stage": "yellow_place",
+      "object": "yellow_bell_pepper",
+      "arm": "left",
+      "frames": [
+        604,
+        685,
+        767
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -12.4855,
+        "peak_frame": 611,
+        "range_Nm": 19.2412
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R6.raw",
+      "stage": "yellow_place",
+      "object": "yellow_bell_pepper",
+      "arm": "left",
+      "frames": [
+        604,
+        685,
+        767
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 2597,
+        "max_gap_ms": 11.661,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.4042,
+        "effort_peak_Nm": -12.4855,
+        "effort_peak_s": 20.362692,
+        "peak_shift_ms": -3.974
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R6.rgb",
+      "stage": "yellow_place",
+      "object": "yellow_bell_pepper",
+      "arm": "left",
+      "frames": [
+        604,
+        685,
+        767
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 34.18,
+        "exit_mad_rgb8": 28.92,
+        "endpoint_change_pct": 44.15
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R6.wrist",
+      "stage": "yellow_place",
+      "object": "yellow_bell_pepper",
+      "arm": "left",
+      "frames": [
+        604,
+        685,
+        767
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 29.41,
+        "exit_mad_rgb8": 103.38,
+        "endpoint_change_pct": 100.0
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R6.depth",
+      "stage": "yellow_place",
+      "object": "yellow_bell_pepper",
+      "arm": "left",
+      "frames": [
+        604,
+        685,
+        767
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 137.0,
+        "anchor_mm": 46.0,
+        "end_mm": 196.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R7.action",
+      "stage": "red_transfer",
+      "object": "red_bell_pepper",
+      "arm": "right",
+      "frames": [
+        651,
+        724,
+        797
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.50509,
+        "grip_cmd_range_01": 0.9752,
+        "tracking_rms_rad": 0.04306
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R7.state",
+      "stage": "red_transfer",
+      "object": "red_bell_pepper",
+      "arm": "right",
+      "frames": [
+        651,
+        724,
+        797
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.47183,
+        "grip_min_01": 0.6686,
+        "grip_max_01": 0.9972
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R7.velocity",
+      "stage": "red_transfer",
+      "object": "red_bell_pepper",
+      "arm": "right",
+      "frames": [
+        651,
+        724,
+        797
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.4094,
+        "max_abs_rad_s": 1.6853
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R7.effort",
+      "stage": "red_transfer",
+      "object": "red_bell_pepper",
+      "arm": "right",
+      "frames": [
+        651,
+        724,
+        797
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -10.1692,
+        "peak_frame": 708,
+        "range_Nm": 12.2109
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R7.raw",
+      "stage": "red_transfer",
+      "object": "red_bell_pepper",
+      "arm": "right",
+      "frames": [
+        651,
+        724,
+        797
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 2326,
+        "max_gap_ms": 12.519,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.7314,
+        "effort_peak_Nm": -10.1607,
+        "effort_peak_s": 23.598999,
+        "peak_shift_ms": -1.001
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R7.rgb",
+      "stage": "red_transfer",
+      "object": "red_bell_pepper",
+      "arm": "right",
+      "frames": [
+        651,
+        724,
+        797
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 34.95,
+        "exit_mad_rgb8": 37.24,
+        "endpoint_change_pct": 35.02
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R7.wrist",
+      "stage": "red_transfer",
+      "object": "red_bell_pepper",
+      "arm": "right",
+      "frames": [
+        651,
+        724,
+        797
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 51.66,
+        "exit_mad_rgb8": 69.21,
+        "endpoint_change_pct": 63.43
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R7.depth",
+      "stage": "red_transfer",
+      "object": "red_bell_pepper",
+      "arm": "right",
+      "frames": [
+        651,
+        724,
+        797
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 101.0,
+        "anchor_mm": 49.0,
+        "end_mm": 307.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R8.action",
+      "stage": "red_place",
+      "object": "red_bell_pepper",
+      "arm": "left",
+      "frames": [
+        803,
+        878,
+        953
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.32265,
+        "grip_cmd_range_01": 0.9656,
+        "tracking_rms_rad": 0.0444
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R8.state",
+      "stage": "red_place",
+      "object": "red_bell_pepper",
+      "arm": "left",
+      "frames": [
+        803,
+        878,
+        953
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.26472,
+        "grip_min_01": 0.6795,
+        "grip_max_01": 0.9893
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R8.velocity",
+      "stage": "red_place",
+      "object": "red_bell_pepper",
+      "arm": "left",
+      "frames": [
+        803,
+        878,
+        953
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.33775,
+        "max_abs_rad_s": 1.0651
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R8.effort",
+      "stage": "red_place",
+      "object": "red_bell_pepper",
+      "arm": "left",
+      "frames": [
+        803,
+        878,
+        953
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -9.7865,
+        "peak_frame": 879,
+        "range_Nm": 18.0679
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R8.raw",
+      "stage": "red_place",
+      "object": "red_bell_pepper",
+      "arm": "left",
+      "frames": [
+        803,
+        878,
+        953
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 2419,
+        "max_gap_ms": 15.113,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.1013,
+        "effort_peak_Nm": -9.7368,
+        "effort_peak_s": 29.303124,
+        "peak_shift_ms": 3.124
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R8.rgb",
+      "stage": "red_place",
+      "object": "red_bell_pepper",
+      "arm": "left",
+      "frames": [
+        803,
+        878,
+        953
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 36.78,
+        "exit_mad_rgb8": 33.81,
+        "endpoint_change_pct": 43.45
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R8.wrist",
+      "stage": "red_place",
+      "object": "red_bell_pepper",
+      "arm": "left",
+      "frames": [
+        803,
+        878,
+        953
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 49.86,
+        "exit_mad_rgb8": 100.38,
+        "endpoint_change_pct": 99.37
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R8.depth",
+      "stage": "red_place",
+      "object": "red_bell_pepper",
+      "arm": "left",
+      "frames": [
+        803,
+        878,
+        953
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 203.0,
+        "anchor_mm": 54.0,
+        "end_mm": 218.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R9.action",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "arm": "right",
+      "frames": [
+        832,
+        927,
+        1022
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.61859,
+        "grip_cmd_range_01": 0.9774,
+        "tracking_rms_rad": 0.04037
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R9.state",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "arm": "right",
+      "frames": [
+        832,
+        927,
+        1022
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.58178,
+        "grip_min_01": 0.3872,
+        "grip_max_01": 0.9971
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R9.velocity",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "arm": "right",
+      "frames": [
+        832,
+        927,
+        1022
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.37235,
+        "max_abs_rad_s": 1.3399
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R9.effort",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "arm": "right",
+      "frames": [
+        832,
+        927,
+        1022
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -1.9966,
+        "peak_frame": 1022,
+        "range_Nm": 27.8545
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R9.raw",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "arm": "right",
+      "frames": [
+        832,
+        927,
+        1022
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 3056,
+        "max_gap_ms": 11.604,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.3651,
+        "effort_peak_Nm": -1.9966,
+        "effort_peak_s": 34.066437,
+        "peak_shift_ms": -0.23
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R9.rgb",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "arm": "right",
+      "frames": [
+        832,
+        927,
+        1022
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 38.24,
+        "exit_mad_rgb8": 37.09,
+        "endpoint_change_pct": 37.96
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R9.wrist",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "arm": "right",
+      "frames": [
+        832,
+        927,
+        1022
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 90.87,
+        "exit_mad_rgb8": 64.74,
+        "endpoint_change_pct": 94.29
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R9.depth",
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "arm": "right",
+      "frames": [
+        832,
+        927,
+        1022
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 171.0,
+        "anchor_mm": 272.0,
+        "end_mm": 879.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R10.action",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1014,
+        1071,
+        1128
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.16008,
+        "grip_cmd_range_01": 0.973,
+        "tracking_rms_rad": 0.02914
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R10.state",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1014,
+        1071,
+        1128
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.15863,
+        "grip_min_01": 0.0236,
+        "grip_max_01": 0.9974
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R10.velocity",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1014,
+        1071,
+        1128
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.12406,
+        "max_abs_rad_s": 0.6999
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R10.effort",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1014,
+        1071,
+        1128
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -13.6774,
+        "peak_frame": 1050,
+        "range_Nm": 8.9278
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R10.raw",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1014,
+        1071,
+        1128
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 1845,
+        "max_gap_ms": 13.31,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 0.7692,
+        "effort_peak_Nm": -13.6752,
+        "effort_peak_s": 35.000334,
+        "peak_shift_ms": 0.334
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R10.rgb",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1014,
+        1071,
+        1128
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 24.22,
+        "exit_mad_rgb8": 18.88,
+        "endpoint_change_pct": 25.23
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R10.wrist",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1014,
+        1071,
+        1128
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 23.08,
+        "exit_mad_rgb8": 19.91,
+        "endpoint_change_pct": 46.66
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R10.depth",
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1014,
+        1071,
+        1128
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 124.0,
+        "anchor_mm": 107.0,
+        "end_mm": 101.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R11.action",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "arm": "right",
+      "frames": [
+        1086,
+        1181,
+        1277
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.56884,
+        "grip_cmd_range_01": 0.9774,
+        "tracking_rms_rad": 0.0323
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R11.state",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "arm": "right",
+      "frames": [
+        1086,
+        1181,
+        1277
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.54164,
+        "grip_min_01": 0.3833,
+        "grip_max_01": 0.997
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R11.velocity",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "arm": "right",
+      "frames": [
+        1086,
+        1181,
+        1277
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.28329,
+        "max_abs_rad_s": 1.2632
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R11.effort",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "arm": "right",
+      "frames": [
+        1086,
+        1181,
+        1277
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -9.7961,
+        "peak_frame": 1210,
+        "range_Nm": 16.0047
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R11.raw",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "arm": "right",
+      "frames": [
+        1086,
+        1181,
+        1277
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 3085,
+        "max_gap_ms": 15.15,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.2869,
+        "effort_peak_Nm": -9.7368,
+        "effort_peak_s": 40.313703,
+        "peak_shift_ms": -19.63
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R11.rgb",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "arm": "right",
+      "frames": [
+        1086,
+        1181,
+        1277
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 14.97,
+        "exit_mad_rgb8": 31.42,
+        "endpoint_change_pct": 38.08
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R11.wrist",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "arm": "right",
+      "frames": [
+        1086,
+        1181,
+        1277
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 33.0,
+        "exit_mad_rgb8": 61.43,
+        "endpoint_change_pct": 89.89
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R11.depth",
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "arm": "right",
+      "frames": [
+        1086,
+        1181,
+        1277
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 110.0,
+        "anchor_mm": 76.0,
+        "end_mm": 518.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R12.action",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1140,
+        1268,
+        1397
+      ],
+      "modality": "action",
+      "status": "available",
+      "values": {
+        "leader_joint_change_rms_rad": 0.4545,
+        "grip_cmd_range_01": 0.9708,
+        "tracking_rms_rad": 0.04803
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R12.state",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1140,
+        1268,
+        1397
+      ],
+      "modality": "state",
+      "status": "available",
+      "values": {
+        "joint_change_rms_rad": 0.4341,
+        "grip_min_01": 0.3912,
+        "grip_max_01": 0.9935
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R12.velocity",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1140,
+        1268,
+        1397
+      ],
+      "modality": "velocity",
+      "status": "available",
+      "values": {
+        "speed_rms_rad_s": 0.30141,
+        "max_abs_rad_s": 1.5
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R12.effort",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1140,
+        1268,
+        1397
+      ],
+      "modality": "effort",
+      "status": "available",
+      "values": {
+        "j2_minus_j3_max_Nm": -15.8155,
+        "peak_frame": 1271,
+        "range_Nm": 16.0395
+      },
+      "source": "obs.npz",
+      "reason": ""
+    },
+    {
+      "id": "R12.raw",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1140,
+        1268,
+        1397
+      ],
+      "modality": "raw",
+      "status": "available",
+      "values": {
+        "n": 4150,
+        "max_gap_ms": 12.477,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.5458,
+        "effort_peak_Nm": -15.5077,
+        "effort_peak_s": 44.714575,
+        "peak_shift_ms": 2347.909
+      },
+      "source": "raw/episode_000487.parquet",
+      "reason": ""
+    },
+    {
+      "id": "R12.rgb",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1140,
+        1268,
+        1397
+      ],
+      "modality": "rgb",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 31.16,
+        "exit_mad_rgb8": 34.8,
+        "endpoint_change_pct": 49.59
+      },
+      "source": "topdown_left",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R12.wrist",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1140,
+        1268,
+        1397
+      ],
+      "modality": "wrist",
+      "status": "available",
+      "values": {
+        "approach_mad_rgb8": 38.21,
+        "exit_mad_rgb8": 44.31,
+        "endpoint_change_pct": 93.67
+      },
+      "source": "active wrist RGB",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    },
+    {
+      "id": "R12.depth",
+      "stage": "yellow_left",
+      "object": "yellow_band_watch",
+      "arm": "left",
+      "frames": [
+        1140,
+        1268,
+        1397
+      ],
+      "modality": "depth",
+      "status": "available",
+      "values": {
+        "start_mm": 87.0,
+        "anchor_mm": 394.0,
+        "end_mm": 407.0,
+        "min_valid_pct": 100.0
+      },
+      "source": "active wrist depth",
+      "reason": "Camera-region measurement only. Target visibility and occluded surfaces are unknown."
+    }
+  ],
+  "sources": {
+    "meta/episodes/chunk-000/file-000.parquet": "aed52aca1a799ef5aae9309020f336b5fe7b667c893d474054c5dd6a179cc9aa",
+    "data/chunk-000/file-001.parquet": "44e50cdb511d1d63449f62dbcb1987d657099d25c6d71f0d90d0ef66b7c46499",
+    "obs.npz": "b12f70dc7390e39e3a385c4b1990e8bb262707aec9ca5e5218bd8182d623bbd2",
+    "raw/episode_000487.parquet": "95baea1213f36a6eeb0356f006d05579514bbba1df1b18cad9a066d474065e76",
+    "videos/observation.images.topdown_left/chunk-000/file-025.mp4": "514e40eec98fed85d260aa012f6af4a2bb8c02146f532590390821cf4a726c1b",
+    "videos/observation.images.wrist_left_depth/chunk-000/file-079.mp4": "e0cb1e5d642eb3edff578c80102e1b6f43644862a82a53263bd26f5c6830db12",
+    "videos/observation.images.wrist_left_left/chunk-000/file-013.mp4": "b10f0616dbb7fb89f254f49e99aa4c20d33a5a5d75379548a47312c755b32bdb",
+    "videos/observation.images.wrist_right_depth/chunk-000/file-076.mp4": "f6d42671a191675e9d472780ed7cb1eb81dbca7e3d82ca99ec23e05c4c8ad4d4",
+    "videos/observation.images.wrist_right_left/chunk-000/file-013.mp4": "3732c4cca2df70539b296e6f6740310ac36828174f4b5f8fa28f8ff752ded8a4"
+  },
+  "notes": [
+    "Only real observations. Inclusive start and end frames at 30 Hz. All feature values are derived.",
+    "Tracking gap pairs leader action[t-1] with follower state[t] for the six arm joints. Grippers are normalized.",
+    "Effort proxy is follower J2 minus J3 joint torque. It is not contact force, stroke or switch state.",
+    "Raw sampling is irregular. Use the recorded timestamp and gap, never the nominal sample index.",
+    "Image measurements use the first, anchor and last frame. Region changes include arm motion, lighting and occlusion.",
+    "Wrist and depth track the central camera region (x=192:448, y=90:270). Depth is camera range in mm, not world height.",
+    "Top image region is x=120:520, y=100:340. Optional cap color shifts are visible image proxies, not base poses."
+  ],
+  "camera_offsets_s": {
+    "topdown_left": 643.63333333,
+    "wrist_left_depth": 125.86666667,
+    "wrist_left_left": 1492.66666667,
+    "wrist_right_depth": 125.86666667,
+    "wrist_right_left": 1260.6
+  },
+  "revision": "648c6ea4ef64a3434be402fd9b149199053c3270",
+  "manifest_digest": "47cb7fbea0359532bf27c760aebc7fe11b6f218f7f6cdcd20b58dbb096783163",
+  "extractor_sha256": "ab2e5333bdb618ec2eeba860e4b20f90ecf688d243faab096562725245914c13"
+}

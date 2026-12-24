@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cover Blocks · RoboDojo 13 / 130</title>
+<style>
+:root{color-scheme:dark;--page:#08151f;--tile:#102531;--line:#294552;--ink:#e5f0f2;--dim:#a3bac8;--mint:#69e0c2;--blue:#97b9e5;--warn:#ffc181}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1460px;margin:0 auto;padding:16px 22px 30px}header,.row,.bar,.tabs,.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header,.row{justify-content:space-between}header{margin-bottom:14px}h1,h2,p{margin:0}h1{font-size:24px;letter-spacing:.02em}h2{font-size:18px}p,small{color:var(--dim)}small{font-size:13px}.brand{font-size:12px;letter-spacing:.16em;color:var(--mint);font-weight:650}button,select{font:inherit;cursor:pointer;color:var(--ink);padding:7px 13px;border:1px solid var(--line);background:var(--tile);border-radius:7px}button:hover,button:focus-visible,select:focus-visible{border-color:var(--mint)}button.current,#play{color:#061e24;background:var(--mint);border-color:var(--mint);font-weight:650}.tabs{gap:6px}video{width:100%;display:block;background:#091a27;aspect-ratio:1876/936;object-fit:contain;border:1px solid var(--line);border-radius:10px}input{accent-color:var(--mint)}input[type=range]{width:100%;margin:14px 0 10px;cursor:pointer}.bar{justify-content:space-between}.controls{gap:6px}#times{font:600 16px ui-monospace,monospace;color:var(--mint)}#phase{font-weight:600}#picks{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;margin:12px 0 24px}#picks button{font-size:14px;min-width:0;padding:6px 0}#picks span{display:block;font-size:12px;opacity:.8}.ledger{border-top:1px solid var(--line);padding-top:16px}.layout{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;margin-top:14px}.card{border:1px solid var(--line);background:var(--tile);border-radius:9px;padding:14px;min-width:0}#matrix{display:grid;grid-template-columns:1.5fr repeat(6,1fr);gap:4px;font-size:13px;align-items:center;text-align:center}#matrix button{padding:6px 0;border-radius:5px;color:var(--mint);background:#163e3c;border-color:transparent}#matrix button.guard{color:var(--blue);background:#1c344b}#matrix button.bad{color:var(--warn);background:#513328}#matrix button.selected{border-color:white}#matrix .title{text-align:left;padding-left:5px}.active{color:var(--mint)}.note{font-size:13px;margin-top:9px}.checks{display:grid;gap:4px;max-height:312px;overflow:auto;margin-top:6px}.checks button{text-align:left;padding:7px 8px;font-size:13px;background:#0b1f2b}.checks b{color:var(--mint)}.checks .bad b{color:var(--warn)}.checks small{display:block}.summary{margin:14px 0;color:var(--dim);font-size:14px}.meta{color:var(--blue);font-size:14px;margin:7px 0}footer{padding-top:18px;border-top:1px solid var(--line);margin-top:18px;color:var(--dim);font-size:13px}
+@media(max-width:850px){main{padding:12px 10px}.layout{grid-template-columns:1fr}#picks{grid-template-columns:repeat(3,1fr)}.card{padding:8px}.tabs button{font-size:13px;padding:7px 9px}#matrix{font-size:11px;gap:3px}#matrix .title{padding:0}h1{font-size:21px}.bar button,.bar select{font-size:13px;padding:6px 10px}.controls{gap:4px}}
+</style><main>
+<header><div><div class="brand">ROBODOJO 13 / EPISODE 130</div><h1>Cover the blocks and reveal them in order</h1></div><div class="tabs">
+<button id="compare" class="current">Real and simulated</button><button id="control">Four controls</button><button id="detail">Keep last grasp open</button></div></header>
+<video id="v" playsinline muted preload="auto"></video>
+<input aria-label="Frame" type="range" min="0" max="1074" step="1" value="578" id="time">
+<div class="bar"><div class="controls"><button id="start">Restart</button><button id="play">Play</button><button id="prev">← Prev</button><button id="next">Next →</button><select id="rate" aria-label="Speed"><option value=".25">0.25 ×</option><option value=".5">0.5 ×</option><option value="1" selected>1 ×</option><option value="2">2 ×</option></select><button id="full">Full screen</button></div><span id="phase"></span><span id="times"></span></div>
+<div id="picks"></div>
+<section class="ledger"><div class="row"><h2>Object checks</h2><div class="controls"><small>View log</small><select id="run" aria-label="Run to inspect"></select></div></div>
+<p class="summary" id="summary"></p><div class="layout"><div class="card"><div id="matrix"></div>
+<p class="note">Real includes visual or joint evidence. Guard checks an expected simulation condition. Numbers mark the first mismatch. Select a cell to see its metrics without changing the video.</p></div>
+<div class="card"><h2 id="selection"></h2><div class="meta" id="bounds"></div><div class="checks" id="checks"></div></div></div></section>
+<footer>Cups use their matching block colors. Space toggles play, arrow keys step through frames and stage buttons jump. Green is on the left in the rear view and dark blue on the right.<br>Starting from measured joints, grip targets close up to 7 mm further and the right wrist shifts by up to 26.25 mm. Static image errors include fitting anchors. Occluded block poses and the last cup landing point are unknown. No official score.<br>SE3 Labs · real-robodojo-teleop-500 · CC BY 4.0 / I2RT YAM · MIT / Isaac Sim 5.0 · PhysX 240 Hz</footer>
+</main><script>
+const data=EMBED_AUDITS, clips=EMBED_MEDIA
+const $=id=>document.getElementById(id),v=$('v'),slider=$('time'),sources={},picks=[0,125,296,452,578,672,847,1000,1074],objs=['Dark cup','Light cup','Green cup','Dark block','Light block','Green block']
+let movie='compare',frame=578,log='final',cell=24,lastStage=-1
+function jump(n,keep=false){
+ if(movie==='detail'&&n<930){show('compare',n);return}
+ if(!keep)v.pause()
+ frame=Math.min(1074,Math.max(+slider.min,Math.round(n)))
+ v.currentTime=(frame-(+slider.min)+.18)/30
+ update()
+}
+function show(k,n=frame){
+ movie=k;v.pause()
+ for(let t of Object.keys(clips))$(t).classList.toggle('current',k===t)
+ slider.min=k==='detail'?930:0
+ if(!sources[k]){
+  let s=atob(clips[k]),arr=new Uint8Array(s.length)
+  for(let i=0;i<s.length;i++)arr[i]=s.charCodeAt(i)
+  sources[k]=URL.createObjectURL(new Blob([arr],{type:'video/mp4'}));clips[k]=''
+ }
+ v.onloadedmetadata=()=>{v.playbackRate=+$('rate').value;jump(n)}
+ v.src=sources[k]
+}
+function update(){
+ slider.value=frame
+ let s=data.stages.findIndex(x=>x.begin<=frame&&frame<=x.end)
+ if(s!==lastStage){
+  Array.from($('picks').children).forEach((b,j)=>b.classList.toggle('current',s===j))
+  $('phase').textContent=data.stages[s].label
+  lastStage=s
+ }
+ $('times').textContent='F '+String(frame).padStart(4,'0')+' / 1074 · '+(frame/30).toFixed(2)+' s'
+}
+function tick(){if(!v.paused&&!v.seeking){frame=Math.min(1074,+slider.min+Math.floor(v.currentTime*30));update()}requestAnimationFrame(tick)}
+function play(){if(!v.paused)v.pause();else{if(frame>=1074)jump(+slider.min);v.play()}}
+for(let k of Object.keys(clips))$(k).onclick=()=>{
+ log=k==='detail'?'open':k==='control'?'direct':'final'
+ $('run').value=log;matrix()
+ show(k,k==='detail'&&frame<930?1000:frame)
+}
+v.onplay=()=>$('play').textContent='Pause';v.onpause=()=>$('play').textContent='Play';v.onended=()=>{frame=1074;update()}
+$('rate').onchange=e=>v.playbackRate=Number(e.target.value)
+$('start').onclick=()=>{jump(+slider.min);v.play()};$('play').onclick=play;v.onclick=play;$('prev').onclick=()=>jump(Math.max(+slider.min,frame-1));$('next').onclick=()=>jump(frame+1)
+$('full').onclick=()=>{if(v.requestFullscreen){v.controls=true;v.requestFullscreen()}}
+document.onfullscreenchange=()=>v.controls=!!document.fullscreenElement
+slider.oninput=()=>jump(+slider.value)
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return
+ if(['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(e.key===' ')play();else $(e.key==='ArrowLeft'?'prev':'next').click()}})
+for(let [i,s] of data.stages.entries()){
+ let b=document.createElement('button');b.innerHTML=s.label+'<span>'+s.begin+' – '+s.end+'</span>'
+ b.onclick=()=>{jump(picks[i]);choose(i*6+Math.max(0,[0,0,1,2,0,0,1,2,0][i]),false)};$('picks').append(b)
+}
+const names={direct:'Leader commands',measured:'Measured follower joints',preload:'Grip preload only',right17:'Right wrist shift',depth:'Fore-aft correction',final:'Final correction',open:'Keep last grasp open'}
+for(let k in names)if(data.audits[k])$('run').add(new Option(names[k],k))
+$('run').value=log;$('run').onchange=e=>{log=e.target.value;matrix()}
+function fmt(x){return Number(x).toFixed(2).replace(/\.00$/,'')}
+function choose(index,seek){
+ cell=index
+ let rec=data.audits[log].rows[index],si=Math.floor(index/6),st=data.stages[si]
+ document.querySelectorAll('#matrix button').forEach((b,j)=>b.classList.toggle('selected',j===index))
+ $('selection').textContent=st.label+' / '+objs[index%6]+' · '+(rec.bad?'Mismatch':rec.real?'Real evidence':'Guard only')
+ $('bounds').textContent='Entry → exit XY  '+rec.xy0.map(fmt).join(', ')+' → '+rec.xy1.map(fmt).join(', ')+' mm · Peak tilt '+fmt(rec.tilt)+'°'
+ $('checks').textContent=''
+ for(let t of rec.checks.slice().sort((a,b)=>(b.bad_samples>0)-(a.bad_samples>0)||Number(b.source.startsWith('Real'))-Number(a.source.startsWith('Real')))){
+  let b=document.createElement('button');b.className=t.bad_samples?'bad':''
+  let metric={covered:'Fully covered',arm_contact:'Arm contact',resting:'At rest',max_drift_mm:'Drift mm',rest_drift_mm:'Rest drift mm',max_tilt_deg:'Tilt °',unexpected_contact:'Unexpected contact',bilateral:'Two-finger contact',image_error_mm:'Planar error mm',rim_low_mm:'Lowest rim point mm'}[t.metric]
+  b.innerHTML='<b>'+metric+' F '+[...new Set(t.window)].join('–')+'</b> Observed '+[...new Set(t.observed.map(fmt))].join('–')+' Required '+[...new Set(t.expected.map(fmt))].join('–')+'<small>'+t.source+'</small>'
+  b.onclick=()=>jump(t.first_mismatch??t.window[0]);$('checks').append(b)
+ }
+ if(seek)jump(rec.bad?+rec.first:picks[si])
+}
+function matrix(){
+ let a=data.audits[log],r=a.summary,l=r.ledger
+ $('summary').textContent=names[log]+' · '+l.checked+' / 54 checks passed · '+l.with_real_anchor+' with real evidence · '+(54-l.with_real_anchor)+' guards only · Cup–block contact over '+r.block_hits+' substeps · '+(r.accepted?'All criteria met':'Some criteria unmet')
+ let m=$('matrix');m.innerHTML=['Stage',...objs].map(x=>'<span>'+x+'</span>').join('')
+ a.rows.forEach((rec,i)=>{
+  if(i%6===0){let s=document.createElement('span');s.className='title';s.textContent=data.stages[Math.floor(i/6)].label;m.append(s)}
+  let b=document.createElement('button');b.className=rec.bad?'bad':rec.real?'':'guard';b.textContent=rec.bad?'F'+rec.first:rec.real?'Real':'Guard';b.onclick=()=>choose(i,true);m.append(b)
+ })
+ choose(cell,false)
+}
+matrix();show('compare');tick()
+</script></html>

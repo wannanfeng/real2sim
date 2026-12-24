@@ -1,0 +1,91 @@
+{
+  "rationale": "Nominal fails both disk translation probes despite full grasp and support credit. Rack turn is already near its tolerance limit. Test modestly higher table friction and independently lower mug friction to distinguish base resistance from handle drag. Material values remain engineering hypotheses.",
+  "parameters": {
+    "rack_mass": {
+      "window": "E99.3",
+      "channel": "state",
+      "prior": "P.rack_mass",
+      "prediction": "Keep 0.203 kg. Predict full rack pinch and successful placement in both alternatives."
+    },
+    "mug_mass": {
+      "window": "E99.6",
+      "channel": "velocity",
+      "prior": "P.mug_mass",
+      "prediction": "Keep both mugs at 0.046 kg. Predict retained carry pinch and at least three white swing cycles."
+    },
+    "rack_mu": {
+      "window": "E99.7",
+      "channel": "rgb",
+      "prior": "P.rack_mu",
+      "prediction": "Keep 0.60 to isolate contact changes. Check that rack turn remains within 5 degrees of the proxy."
+    },
+    "mug_mu": {
+      "window": "E99.8",
+      "channel": "state",
+      "prior": "P.mug_mu",
+      "prediction": "Reducing shared friction to 0.46 may reduce handle drag and disk excursion while retaining both suspensions."
+    },
+    "table_mu": {
+      "window": "E99.7",
+      "channel": "velocity",
+      "prior": "P.table_mu",
+      "prediction": "Increasing table friction to 0.62 should reduce disk excursion below 8.92 px. Reject if turn magnitude falls below 13.58 degrees."
+    }
+  },
+  "episodes": {
+    "99": {
+      "window": "E99.7",
+      "finding": "Nominal scored 90.367 but failed disk center at 9.32 px and excursion at 8.92 px. Onset matched frame 534. Turn was -14.09 versus -18.58 degrees. Preserve recovery, swing timing and both sustained suspensions."
+    }
+  },
+  "channels": {
+    "action": {
+      "window": "E99.7",
+      "reason": "Grip command range was 0.0131 during white threading, indicating little commanded opening."
+    },
+    "state": {
+      "window": "E99.8",
+      "reason": "Grip ranged from 0.0465 to 0.9991 during release. Carry grip was also stable in E99.3."
+    },
+    "velocity": {
+      "window": "E99.7",
+      "reason": "Threading speed RMS was 0.1293 rad/s versus 0.40468 rad/s in E99.6. Compare translation during the slower interaction."
+    },
+    "effort": {
+      "window": "E99.7",
+      "reason": "The 3.1394 Nm contrast range provides timing context only. It cannot establish contact force."
+    },
+    "raw": {
+      "window": "E99.7",
+      "reason": "Raw peak shift was -8.616 ms with a 10.709 ms maximum gap. Use recorded timing for alignment."
+    },
+    "rgb": {
+      "window": "E99.7",
+      "reason": "Endpoint change was 14.67 percent. Use the separate disk and turn proxies because regional change includes arm motion."
+    },
+    "wrist": {
+      "window": "E99.11",
+      "reason": "Pink threading showed 74.47 percent endpoint change. Occlusion limits conclusions about peg engagement."
+    },
+    "depth": {
+      "window": "E99.12",
+      "reason": "Central range changed from 30 to 591 mm during release. This cannot establish pink mug suspension."
+    }
+  },
+  "models": [
+    {
+      "rack_mass": 0.203,
+      "mug_mass": 0.046,
+      "rack_mu": 0.6,
+      "mug_mu": 0.52,
+      "table_mu": 0.62
+    },
+    {
+      "rack_mass": 0.203,
+      "mug_mass": 0.046,
+      "rack_mu": 0.6,
+      "mug_mu": 0.46,
+      "table_mu": 0.58
+    }
+  ]
+}

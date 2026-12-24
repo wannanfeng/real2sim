@@ -1,0 +1,255 @@
+{
+  "case": "17-167",
+  "values": {
+    "sequence": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      2
+    ],
+    "max_base_drift_mm": 10.235129619022267,
+    "max_digit_drift_mm": 0.0003168085082081384,
+    "max_tilt_deg": 8.716855752831208,
+    "reset_after_each": true,
+    "outside_pad_events": 0,
+    "press_1_triggers": [
+      0
+    ],
+    "press_1_other_stroke_mm": 0.013527585466747021,
+    "press_2_triggers": [
+      0
+    ],
+    "press_2_other_stroke_mm": 0.013527585466747021,
+    "press_3_triggers": [
+      0
+    ],
+    "press_3_other_stroke_mm": 0.013527585466747021,
+    "press_4_triggers": [
+      0
+    ],
+    "press_4_other_stroke_mm": 0.013527585466747021,
+    "press_5_triggers": [
+      0
+    ],
+    "press_5_other_stroke_mm": 0.013527585466747021,
+    "press_6_triggers": [
+      0
+    ],
+    "press_6_other_stroke_mm": 0.013527585466747021,
+    "press_7_triggers": [
+      0
+    ],
+    "press_7_other_stroke_mm": 0.013527585466747021,
+    "press_8_triggers": [
+      0
+    ],
+    "press_8_other_stroke_mm": 0.013527585466747021,
+    "press_9_triggers": [
+      0
+    ],
+    "press_9_other_stroke_mm": 0.013527585466747021,
+    "press_10_triggers": [
+      2
+    ],
+    "press_10_other_stroke_mm": 0.013513799979785688,
+    "press_11_triggers": [
+      1
+    ],
+    "press_11_other_stroke_mm": 0.013547453077190727,
+    "press_12_triggers": [
+      2
+    ],
+    "press_12_other_stroke_mm": 0.013513799979785688,
+    "dynamic_bodies": true,
+    "active_colliders": true,
+    "static_table": true,
+    "joint_topology": true,
+    "slider_0_mm": 5.499999970197678,
+    "slider_1_mm": 5.499999970197678,
+    "slider_2_mm": 5.499999970197678,
+    "body_0_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_1_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_2_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_3_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_4_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_5_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ]
+  },
+  "events": {
+    "press_1": [
+      [
+        "L-left",
+        159.90711890283765
+      ]
+    ],
+    "press_2": [
+      [
+        "L-left",
+        184.8153130662716
+      ]
+    ],
+    "press_3": [
+      [
+        "L-left",
+        210.65509169060283
+      ]
+    ],
+    "press_4": [
+      [
+        "L-left",
+        236.13182431215967
+      ]
+    ],
+    "press_5": [
+      [
+        "L-left",
+        263.3237588036106
+      ]
+    ],
+    "press_6": [
+      [
+        "L-left",
+        292.81857441706313
+      ]
+    ],
+    "press_7": [
+      [
+        "L-left",
+        323.0889358070423
+      ]
+    ],
+    "press_8": [
+      [
+        "L-left",
+        354.5682450676784
+      ]
+    ],
+    "press_9": [
+      [
+        "L-left",
+        387.28779840365326
+      ]
+    ],
+    "press_10": [
+      [
+        "R-confirm",
+        454.72650458090135
+      ]
+    ],
+    "press_11": [
+      [
+        "R-middle",
+        503.14394247381244
+      ]
+    ],
+    "press_12": [
+      [
+        "R-confirm",
+        568.4739191134602
+      ]
+    ]
+  },
+  "diagnostics": {
+    "hit_frames": [
+      [
+        156.0,
+        0
+      ],
+      [
+        179.5,
+        0
+      ],
+      [
+        205.375,
+        0
+      ],
+      [
+        233.125,
+        0
+      ],
+      [
+        260.5,
+        0
+      ],
+      [
+        287.0,
+        0
+      ],
+      [
+        318.75,
+        0
+      ],
+      [
+        350.5,
+        0
+      ],
+      [
+        387.0,
+        0
+      ],
+      [
+        454.25,
+        2
+      ],
+      [
+        503.0,
+        1
+      ],
+      [
+        566.875,
+        2
+      ]
+    ],
+    "peak_stroke_mm": [
+      5.6549076658060375,
+      2.7268436340459434,
+      5.334712847967196
+    ],
+    "command_sha256": "65fe8afdeee0aaff82e5fde4793d826f9d0db243db2bcd63368ceed69acbd506",
+    "action_source": "replay",
+    "frames": 599,
+    "tcp_peak_mm": 11.000000000000204,
+    "tcp_rms_mm": 3.221366888914671,
+    "tcp_peak_deg": 2.4148365394514667e-06,
+    "edited_fraction_vs_follower": 0.3862876254180602,
+    "max_gap_change_mm": 0.0,
+    "params_sha256": "262949b8d0b6a52df6140b602a8e3c62ae8563e9df52746f2fe1c4ffdf6464b7",
+    "obs_sha256": "4655b5aad240d3a2dc63f131b05152e5545f2923ca747cb539b9c95cc82357e6",
+    "source": {
+      "states.npz": "3ec1e0c71ff5d232c4e9ba15e43f5608254908ca4ee725eb1110db654d6092a9",
+      "substeps.npz": "9be25d34253180d55841cc7cea7646b383292f1b4a2e7cb92b6cfbef24454cbf",
+      "construction.usdc": "fa821e28b3fb425e125162dce8d9903b309d0ac1dd28f68ef92a5d58a79f2d0c"
+    }
+  }
+}

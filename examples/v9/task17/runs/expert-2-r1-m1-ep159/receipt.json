@@ -1,0 +1,18 @@
+{
+  "id": "expert-2-r1-m1-ep159",
+  "episode": 159,
+  "settings": "1d5aedda0379f23010b0c7e980ae83efbfc605050ed96597b8d6284d53bec2d4",
+  "solver": {
+    "request": "57f5e2e91a6c7e8a183fb12fe8d9726e2deb205190b34c6fd775bf6079f50d8b",
+    "measurement": "0900c8631ea6f3ae0b2b86b9b6c251cc3bbd217205006876c5400b60973025c2",
+    "model": "1d5aedda0379f23010b0c7e980ae83efbfc605050ed96597b8d6284d53bec2d4",
+    "traces": {
+      "config.json": "2aa17e7b9a450644a16079dfd183c69ed96be8df3dd750608230e96162abab0f",
+      "substeps.npz": "81c7315225d8eecd0e7ff83969b10add6337e8de2b0aa95e6d8046b20a2a4bce",
+      "construction.usdc": "f8e347b72819547cb581e7434f607566d4fd0c772e61a2aee1898b6aeb92079b",
+      "states.npz": "bafcb2dbcc3cc45ff2d86a8cfc2b5fcd800da03c6b9f2923a3fabfd03fed7ad7",
+      "switches.json": "45e6c2bd6cd67f631608bb598d0260267a0bfbea2cb35f60a40bd80db632f855"
+    },
+    "seconds": 7.6518
+  }
+}

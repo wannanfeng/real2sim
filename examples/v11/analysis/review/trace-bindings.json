@@ -1,0 +1,58 @@
+[
+  {
+    "task": 17,
+    "episode": 159,
+    "folder": "task17-159",
+    "verified_frames": 488,
+    "score": 0.9,
+    "accepted": true,
+    "video": "task17-159.mp4",
+    "video_sha256": "968c66be03c4dd0d87379979e68126d0ef9751690182e0a21c7cf47b986b2f07",
+    "playback_sha256": "33fbba1134ecbf76dfdfd6b61fbbd12b30dd871d074c7f25e79c78ebdf97d2fa",
+    "render_source_sha256": "62af934bb1a8e5e963b5c2eb2e702f1c755d1d5a4257a334113c5eb7c38059b3",
+    "same_solver_arrays": true,
+    "freeze": "92df61330f19702241e185d944ba1fcc7628fc88eccd4597788d839f7f55100d"
+  },
+  {
+    "task": 17,
+    "episode": 157,
+    "folder": "task17-157",
+    "verified_frames": 671,
+    "score": 0.9,
+    "accepted": true,
+    "video": "task17-157.mp4",
+    "video_sha256": "3768a1f797648c793d9187855ef28714128e296a6ae6d95651cbddc04901df8e",
+    "playback_sha256": "d4c0d11263cc763b618cb980554e34ba840fa86f451ff66f0fd0be2a2e9ecef8",
+    "render_source_sha256": "b3d3d128c48d0f99c185e598f5f47fdb1f232e157d688f310268fb2d6058b35f",
+    "same_solver_arrays": true,
+    "freeze": "03ee4058a8d892d9850ff0fd077b1b1d398a661e44c26f6b2573d13d22c27099"
+  },
+  {
+    "task": 39,
+    "episode": 487,
+    "folder": "task39-487",
+    "verified_frames": 1398,
+    "score": 0.121238207682587,
+    "accepted": false,
+    "video": "task39-487-review.mp4",
+    "video_sha256": "7cd385f7a0d771306db292a1a97e1806f24801afdfa17fde858d1367addfeccf",
+    "playback_sha256": "28a445c76ace3f786567b2ec23f3735e886e0d88063cdb2e45faabe6b328098d",
+    "render_source_sha256": "6a420fac5c44ef46cf92c73b9eef86582dbc5df1b57ba7e55a97127d1660d576",
+    "same_solver_arrays": true,
+    "freeze": "540fd25d874711d8f2a9ed1081b3582689d59ae7ab4e66d010ae8293a01c78ba"
+  },
+  {
+    "task": 5,
+    "episode": 99,
+    "folder": "task05-99",
+    "verified_frames": 984,
+    "score": 0.11091482368384614,
+    "accepted": false,
+    "video": "task05-99-review.mp4",
+    "video_sha256": "7356b181f3fbef61f809bfe2f6f9eb14bda383c48f81e3e68df469a61d6a4106",
+    "playback_sha256": "580ada401203990df73bcecbaeda6e411064e2e080abe103cd3d46b14c5c826d",
+    "render_source_sha256": "68403f878175692e2be212fd84301096fecfceb0c03a4a5d4edd2e59fdbad436",
+    "same_solver_arrays": true,
+    "freeze": "bf33035e32747b409d210347b6f0c0862a7cf4de81bb6ed3d4512b88ec63b15d"
+  }
+]

@@ -1,0 +1,510 @@
+{
+  "jobs": [
+    {
+      "id": "bank-fit-m1-ep159",
+      "episode": 159,
+      "model": {
+        "base_mu": 1.45,
+        "base_mass": 0.165
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "bank-fit-m1-ep173",
+      "episode": 173,
+      "model": {
+        "base_mu": 1.45,
+        "base_mass": 0.165
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "bank-fit-m2-ep159",
+      "episode": 159,
+      "model": {
+        "base_mu": 1.45,
+        "base_mass": 0.165,
+        "stiffness": 700,
+        "damping": 5.3
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "bank-fit-m2-ep173",
+      "episode": 173,
+      "model": {
+        "base_mu": 1.45,
+        "base_mass": 0.165,
+        "stiffness": 700,
+        "damping": 5.3
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "bank-fit-m3-ep159",
+      "episode": 159,
+      "model": {
+        "base_mu": 1.55,
+        "base_mass": 0.18,
+        "stiffness": 450,
+        "damping": 3.8,
+        "cap_mass": 0.018
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "bank-fit-m3-ep173",
+      "episode": 173,
+      "model": {
+        "base_mu": 1.55,
+        "base_mass": 0.18,
+        "stiffness": 450,
+        "damping": 3.8,
+        "cap_mass": 0.018
+      },
+      "control": "replay",
+      "visual": false
+    }
+  ],
+  "records": [
+    {
+      "id": "bank-fit-m1-ep159",
+      "episode": 159,
+      "control": "replay",
+      "model_sha256": "80cd9674fd30df07ca24937495c66e9eaa8913dc0eabd0d3a5acf94931d4d3c2",
+      "score_sha256": "85211adef200b3ff2be9c0e5be0cd187091b1340f7f03385bd700a265965699b",
+      "observation_sha256": "944fdebfc66aff5495f79927ebe6d25fa6a970fd752f4fb587871bb28f1fb35b",
+      "elapsed_s": 9.620612803846598
+    },
+    {
+      "id": "bank-fit-m1-ep173",
+      "episode": 173,
+      "control": "replay",
+      "model_sha256": "80cd9674fd30df07ca24937495c66e9eaa8913dc0eabd0d3a5acf94931d4d3c2",
+      "score_sha256": "6cf7564a5d7b483b844a21da91360724c06414306dc473152072c68259c745ed",
+      "observation_sha256": "fcf110b6514c76e81aab0a78ffa384885f0a787cc4aa8f05dcd94197ea6e4473",
+      "elapsed_s": 13.090687807649374
+    },
+    {
+      "id": "bank-fit-m2-ep159",
+      "episode": 159,
+      "control": "replay",
+      "model_sha256": "1de49e3ba00cdb8b4ba2df11cda4eba7c0bb701f2483363783f40aae0f8532f4",
+      "score_sha256": "405b34b2ffe15f7c174aeb425700ecc296b77a3ae8e7a5063920250c48ca74da",
+      "observation_sha256": "1f480082c1a8121e7e09d6f752a5b600d135c8a0f044fc9154d6c19cfa40d6fd",
+      "elapsed_s": 7.3589593432843685
+    },
+    {
+      "id": "bank-fit-m2-ep173",
+      "episode": 173,
+      "control": "replay",
+      "model_sha256": "1de49e3ba00cdb8b4ba2df11cda4eba7c0bb701f2483363783f40aae0f8532f4",
+      "score_sha256": "78edc5fe0d435b2984db61e3a60bf2d14dc11721918c7fc362cf47928b7b15d9",
+      "observation_sha256": "70415a967fa8c8c1b807661cfcdf6dc11dc4a7574ac761eeca5ec192e5fd823d",
+      "elapsed_s": 13.372731072828174
+    },
+    {
+      "id": "bank-fit-m3-ep159",
+      "episode": 159,
+      "control": "replay",
+      "model_sha256": "1999303a3c28ec3dc61e14035925cff09549d401fd8afeda279bfee092c4c2f0",
+      "score_sha256": "08c3c300df9ad5910d8af1e6b386050b3395fd3bfce849af6be0f3cbdc525f37",
+      "observation_sha256": "f3434b0774a9de483374c84c6316c6cca10735b6c1de097c311b50297cd1c5ab",
+      "elapsed_s": 8.38037626259029
+    },
+    {
+      "id": "bank-fit-m3-ep173",
+      "episode": 173,
+      "control": "replay",
+      "model_sha256": "1999303a3c28ec3dc61e14035925cff09549d401fd8afeda279bfee092c4c2f0",
+      "score_sha256": "ae0213c209e3c3368b8a035371df028ba19c71e4d785980ac99a926c376a5a44",
+      "observation_sha256": "5074a1d031c23fda6d3cb6c909453a2f58887c5b2b3ffb2d868e67fdb8a1833b",
+      "elapsed_s": 13.026554346084595
+    }
+  ],
+  "rows": [
+    {
+      "id": "bank-fit-m1-ep159",
+      "episode": 159,
+      "control": "replay",
+      "error": null,
+      "score": 98.61437567140045,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "max_base_drift_mm"
+      ],
+      "contact_f1": 1.0,
+      "response": 1.0,
+      "base_drift_mm": 3.3976056579728917,
+      "issued": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "command_sha256": "0f6d708d1ffe1c663eb77cc815d4d2f57bd96ec49404e16c922735ef5bad537a",
+      "tcp_peak_mm": 11.000000000000204,
+      "tcp_rms_mm": 3.3179655218701716,
+      "outcome_sha256": "85211adef200b3ff2be9c0e5be0cd187091b1340f7f03385bd700a265965699b",
+      "seconds": 9.620612803846598
+    },
+    {
+      "id": "bank-fit-m1-ep173",
+      "episode": 173,
+      "control": "replay",
+      "error": null,
+      "score": 75.45457696357495,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "sequence",
+        "press_5_triggers",
+        "contact/press_7",
+        "press_7_triggers",
+        "contact/press_8",
+        "press_8_triggers",
+        "press_10_triggers"
+      ],
+      "contact_f1": 0.8333333333333334,
+      "response": 0.6666666666666666,
+      "base_drift_mm": 0.38938087410454014,
+      "issued": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "command_sha256": "1ac15ea2662ba6e91d4f8a8cd87117c40baa4a5e62a1ed3510d7705b77c2df08",
+      "tcp_peak_mm": 11.000000000000288,
+      "tcp_rms_mm": 2.5119434883807252,
+      "outcome_sha256": "6cf7564a5d7b483b844a21da91360724c06414306dc473152072c68259c745ed",
+      "seconds": 13.090687807649374
+    },
+    {
+      "id": "bank-fit-m2-ep159",
+      "episode": 159,
+      "control": "replay",
+      "error": null,
+      "score": 98.20952873768572,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "max_base_drift_mm"
+      ],
+      "contact_f1": 1.0,
+      "response": 1.0,
+      "base_drift_mm": 5.628093060321557,
+      "issued": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "command_sha256": "0f6d708d1ffe1c663eb77cc815d4d2f57bd96ec49404e16c922735ef5bad537a",
+      "tcp_peak_mm": 11.000000000000204,
+      "tcp_rms_mm": 3.3179655218701716,
+      "outcome_sha256": "405b34b2ffe15f7c174aeb425700ecc296b77a3ae8e7a5063920250c48ca74da",
+      "seconds": 7.3589593432843685
+    },
+    {
+      "id": "bank-fit-m2-ep173",
+      "episode": 173,
+      "control": "replay",
+      "error": null,
+      "score": 75.49847823978779,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "sequence",
+        "press_5_triggers",
+        "contact/press_7",
+        "press_7_triggers",
+        "contact/press_8",
+        "press_8_triggers",
+        "press_10_triggers"
+      ],
+      "contact_f1": 0.8333333333333334,
+      "response": 0.6666666666666666,
+      "base_drift_mm": 0.4783732826400958,
+      "issued": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "command_sha256": "1ac15ea2662ba6e91d4f8a8cd87117c40baa4a5e62a1ed3510d7705b77c2df08",
+      "tcp_peak_mm": 11.000000000000288,
+      "tcp_rms_mm": 2.5119434883807252,
+      "outcome_sha256": "78edc5fe0d435b2984db61e3a60bf2d14dc11721918c7fc362cf47928b7b15d9",
+      "seconds": 13.372731072828174
+    },
+    {
+      "id": "bank-fit-m3-ep159",
+      "episode": 159,
+      "control": "replay",
+      "error": null,
+      "score": 98.64263096169962,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "max_base_drift_mm"
+      ],
+      "contact_f1": 1.0,
+      "response": 1.0,
+      "base_drift_mm": 3.4757788795125095,
+      "issued": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "command_sha256": "0f6d708d1ffe1c663eb77cc815d4d2f57bd96ec49404e16c922735ef5bad537a",
+      "tcp_peak_mm": 11.000000000000204,
+      "tcp_rms_mm": 3.3179655218701716,
+      "outcome_sha256": "08c3c300df9ad5910d8af1e6b386050b3395fd3bfce849af6be0f3cbdc525f37",
+      "seconds": 8.38037626259029
+    },
+    {
+      "id": "bank-fit-m3-ep173",
+      "episode": 173,
+      "control": "replay",
+      "error": null,
+      "score": 75.55169002296009,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "sequence",
+        "press_5_triggers",
+        "contact/press_7",
+        "press_7_triggers",
+        "contact/press_8",
+        "press_8_triggers",
+        "press_10_triggers"
+      ],
+      "contact_f1": 0.8333333333333334,
+      "response": 0.6666666666666666,
+      "base_drift_mm": 0.4991023648637492,
+      "issued": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "command_sha256": "1ac15ea2662ba6e91d4f8a8cd87117c40baa4a5e62a1ed3510d7705b77c2df08",
+      "tcp_peak_mm": 11.000000000000288,
+      "tcp_rms_mm": 2.5119434883807252,
+      "outcome_sha256": "ae0213c209e3c3368b8a035371df028ba19c71e4d785980ac99a926c376a5a44",
+      "seconds": 13.026554346084595
+    }
+  ]
+}

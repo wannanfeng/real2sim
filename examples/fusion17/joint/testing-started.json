@@ -1,0 +1,537 @@
+{
+  "freeze": "56022194fd5511a3aeabb2afe5ed9c6163c86a85895bbcfd70ada4045654d463",
+  "jobs": [
+    {
+      "id": "test-k3-ep171",
+      "episode": 171,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": true
+    },
+    {
+      "id": "test-k3-ep196",
+      "episode": 196,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": true
+    },
+    {
+      "id": "test-k3-ep157",
+      "episode": 157,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": true
+    },
+    {
+      "id": "test-k3-ep192",
+      "episode": 192,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": true
+    },
+    {
+      "id": "test-k3-ep191",
+      "episode": 191,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": true
+    },
+    {
+      "id": "test-k3-ep164",
+      "episode": 164,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": true
+    },
+    {
+      "id": "test-k3-ep167",
+      "episode": 167,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": true
+    },
+    {
+      "id": "test-k2-ep173",
+      "episode": 173,
+      "model": {
+        "stiffness": 1350,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k2-ep171",
+      "episode": 171,
+      "model": {
+        "stiffness": 1350,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k2-ep196",
+      "episode": 196,
+      "model": {
+        "stiffness": 1350,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k2-ep157",
+      "episode": 157,
+      "model": {
+        "stiffness": 1350,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k2-ep192",
+      "episode": 192,
+      "model": {
+        "stiffness": 1350,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k2-ep191",
+      "episode": 191,
+      "model": {
+        "stiffness": 1350,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k2-ep164",
+      "episode": 164,
+      "model": {
+        "stiffness": 1350,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k2-ep167",
+      "episode": 167,
+      "model": {
+        "stiffness": 1350,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k1-ep159",
+      "episode": 159,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k1-ep173",
+      "episode": 173,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k1-ep171",
+      "episode": 171,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k1-ep196",
+      "episode": 196,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k1-ep157",
+      "episode": 157,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k1-ep192",
+      "episode": 192,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k1-ep191",
+      "episode": 191,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k1-ep164",
+      "episode": 164,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "test-k1-ep167",
+      "episode": 167,
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "control-replay-ep171",
+      "episode": 171,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "control-replay-ep196",
+      "episode": 196,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "control-replay-ep157",
+      "episode": 157,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "control-replay-ep192",
+      "episode": 192,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "control-replay-ep191",
+      "episode": 191,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "control-replay-ep164",
+      "episode": 164,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "control-replay-ep167",
+      "episode": 167,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "control-measured-ep171",
+      "episode": 171,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "measured",
+      "visual": false
+    },
+    {
+      "id": "control-measured-ep196",
+      "episode": 196,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "measured",
+      "visual": false
+    },
+    {
+      "id": "control-measured-ep157",
+      "episode": 157,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "measured",
+      "visual": false
+    },
+    {
+      "id": "control-measured-ep192",
+      "episode": 192,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "measured",
+      "visual": false
+    },
+    {
+      "id": "control-measured-ep191",
+      "episode": 191,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "measured",
+      "visual": false
+    },
+    {
+      "id": "control-measured-ep164",
+      "episode": 164,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "measured",
+      "visual": false
+    },
+    {
+      "id": "control-measured-ep167",
+      "episode": 167,
+      "model": {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "control": "measured",
+      "visual": false
+    }
+  ]
+}

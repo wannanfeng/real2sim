@@ -1,0 +1,31 @@
+{
+  "freeze": "27ff31ea4418ac72745c90c4dacd44ad3c0e1e7369c17d564e1b84ede56d728c",
+  "jobs": [
+    [
+      "repeat-k1-ep99",
+      99,
+      {
+        "rack_mass": 0.203,
+        "mug_mass": 0.046,
+        "rack_mu": 0.6,
+        "mug_mu": 0.52,
+        "table_mu": 0.58
+      },
+      "control",
+      "repeat"
+    ],
+    [
+      "friction-k1-ep99",
+      99,
+      {
+        "rack_mass": 0.203,
+        "mug_mass": 0.046,
+        "rack_mu": 0.2,
+        "mug_mu": 0.52,
+        "table_mu": 0.58
+      },
+      "control",
+      "friction"
+    ]
+  ]
+}

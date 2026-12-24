@@ -1,0 +1,145 @@
+{
+  "freeze": "004babd9749fe5d8da3eac8c35af087c25b64553ed57f8fde5063437385d7cda",
+  "jobs": [
+    [
+      "strict-ep161",
+      161,
+      {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "replay",
+      "registered"
+    ],
+    [
+      "strict-ep159",
+      159,
+      {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "replay",
+      "registered"
+    ],
+    [
+      "strict-ep173",
+      173,
+      {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "replay",
+      "registered"
+    ],
+    [
+      "strict-ep171",
+      171,
+      {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "replay",
+      "registered"
+    ],
+    [
+      "strict-ep196",
+      196,
+      {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "replay",
+      "registered"
+    ],
+    [
+      "strict-ep157",
+      157,
+      {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "replay",
+      "registered"
+    ],
+    [
+      "strict-ep192",
+      192,
+      {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "replay",
+      "registered"
+    ],
+    [
+      "strict-ep191",
+      191,
+      {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "replay",
+      "registered"
+    ],
+    [
+      "strict-ep164",
+      164,
+      {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "replay",
+      "registered"
+    ],
+    [
+      "strict-ep167",
+      167,
+      {
+        "stiffness": 1050,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "replay",
+      "registered"
+    ]
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "cases": [
+    "17-170",
+    "20-238"
+  ],
+  "model": null,
+  "repeats": 1,
+  "budget": {
+    "calls": 3,
+    "wall_s": 600,
+    "tokens": 80000
+  },
+  "conditions": [
+    {
+      "name": "adapted",
+      "backend": "fixed",
+      "control": "replay",
+      "candidates": {
+        "17-170": {
+          "params": {},
+          "offsets_mm": {}
+        },
+        "20-238": {
+          "params": {},
+          "offsets_mm": {}
+        }
+      }
+    },
+    {
+      "name": "stiffer",
+      "backend": "fixed",
+      "control": "replay",
+      "candidates": {
+        "17-170": {
+          "params": {
+            "stiffness": 3150.0
+          },
+          "offsets_mm": {}
+        },
+        "20-238": {
+          "params": {
+            "angular_stiffness": 0.72
+          },
+          "offsets_mm": {}
+        }
+      }
+    }
+  ]
+}

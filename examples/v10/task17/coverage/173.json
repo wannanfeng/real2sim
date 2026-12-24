@@ -1,0 +1,185 @@
+{
+  "available": 96,
+  "expected": 96,
+  "windows": 12,
+  "channels": {
+    "action": 12,
+    "state": 12,
+    "velocity": 12,
+    "effort": 12,
+    "raw": 12,
+    "rgb": 12,
+    "wrist": 12,
+    "depth": 12
+  },
+  "matrix": [
+    {
+      "stage": "press_1",
+      "object": "left",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_2",
+      "object": "left",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_3",
+      "object": "left",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_4",
+      "object": "confirm",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_5",
+      "object": "middle",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_6",
+      "object": "middle",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_7",
+      "object": "middle",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_8",
+      "object": "middle",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_9",
+      "object": "middle",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_10",
+      "object": "middle",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_11",
+      "object": "middle",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "press_12",
+      "object": "confirm",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    }
+  ]
+}

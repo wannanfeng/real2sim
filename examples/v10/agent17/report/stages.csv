@@ -1,0 +1,164 @@
+id,episode,split,owner,stage,status,weight,reasons,available,n_probes,probe_coverage,contact,interaction,response,observed,dynamics,gates,optional_issues
+nominal-ep161,161,nominal,original,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.408767183971631,"[""contact/press_1"", ""press_1_triggers""]",2
+nominal-ep161,161,nominal,original,press_2,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.408767183971631,"[""contact/press_2"", ""press_2_triggers""]",2
+nominal-ep161,161,nominal,original,press_3,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.408767183971631,"[""contact/press_3"", ""press_3_triggers""]",2
+nominal-ep161,161,nominal,original,press_4,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.408767183971631,"[""contact/press_4"", ""press_4_triggers""]",2
+nominal-ep161,161,nominal,original,press_5,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,"[[""R-middle"", 259.0]]",0.40939886198800635,"[""contact/press_5"", ""press_5_triggers""]",2
+nominal-ep161,161,nominal,original,press_6,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.4087596365182423,"[""contact/press_6"", ""press_6_triggers""]",2
+nominal-ep161,161,nominal,original,press_7,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40876640433646366,"[""contact/press_7"", ""press_7_triggers""]",2
+nominal-ep161,161,nominal,original,press_8,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.4087666738196691,"[""contact/press_8"", ""press_8_triggers""]",2
+nominal-ep161,161,nominal,original,press_9,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4087666738196691,"[""contact/press_9"", ""press_9_triggers""]",2
+nominal-ep161,161,nominal,original,press_10,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.408766673819669,"[""contact/press_10"", ""press_10_triggers""]",2
+nominal-ep161,161,nominal,original,press_11,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.408766673819669,"[""contact/press_11"", ""press_11_triggers""]",2
+nominal-ep161,161,nominal,original,press_12,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.408766673819669,"[""contact/press_12"", ""press_12_triggers""]",2
+nominal-ep161,161,nominal,original,press_13,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40876640433646366,"[""contact/press_13"", ""press_13_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40883123281963735,"[""contact/press_1"", ""press_1_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_2,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40883123281963735,"[""contact/press_2"", ""press_2_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_3,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40883123281963735,"[""contact/press_3"", ""press_3_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_4,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40883123281963735,"[""contact/press_4"", ""press_4_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_5,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,"[[""R-middle"", 259.0]]",0.4102464501416554,"[""contact/press_5"", ""press_5_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_6,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.4092791309898662,"[""contact/press_6"", ""press_6_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_7,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4093326897002402,"[""contact/press_7"", ""press_7_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_8,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932280600314247,"[""contact/press_8"", ""press_8_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_9,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40932280600314247,"[""contact/press_9"", ""press_9_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_10,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40932280600314236,"[""contact/press_10"", ""press_10_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_11,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40932280600314236,"[""contact/press_11"", ""press_11_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_12,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40932280600314236,"[""contact/press_12"", ""press_12_triggers""]",2
+expert-1-r1-m1-ep161,161,expert,expert-1,press_13,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4093326897002402,"[""contact/press_13"", ""press_13_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40876844755572905,"[""contact/press_1"", ""press_1_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_2,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40876844755572905,"[""contact/press_2"", ""press_2_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_3,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40876844755572905,"[""contact/press_3"", ""press_3_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_4,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40876844755572916,"[""contact/press_4"", ""press_4_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_5,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,"[[""R-middle"", 259.0]]",0.4094215745027576,"[""contact/press_5"", ""press_5_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_6,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.4087676667046783,"[""contact/press_6"", ""press_6_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_7,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4087673215812068,"[""contact/press_7"", ""press_7_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_8,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40876763960042023,"[""contact/press_8"", ""press_8_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_9,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40876763960042023,"[""contact/press_9"", ""press_9_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_10,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40876763960042023,"[""contact/press_10"", ""press_10_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_11,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40876763960042023,"[""contact/press_11"", ""press_11_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_12,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40876763960042023,"[""contact/press_12"", ""press_12_triggers""]",2
+expert-1-r1-m2-ep161,161,expert,expert-1,press_13,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4087673215812068,"[""contact/press_13"", ""press_13_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40883166155979206,"[""contact/press_1"", ""press_1_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_2,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40883166155979206,"[""contact/press_2"", ""press_2_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_3,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40883166155979206,"[""contact/press_3"", ""press_3_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_4,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4088316615597921,"[""contact/press_4"", ""press_4_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_5,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,"[[""R-middle"", 259.0]]",0.4114444812263792,"[""contact/press_5"", ""press_5_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_6,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40967013742226965,"[""contact/press_6"", ""press_6_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_7,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4096599295295043,"[""contact/press_7"", ""press_7_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_8,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40883208386020475,"[""contact/press_8"", ""press_8_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_9,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40883208386020475,"[""contact/press_9"", ""press_9_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_10,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40883208386020475,"[""contact/press_10"", ""press_10_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_11,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40883208386020475,"[""contact/press_11"", ""press_11_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_12,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40883208386020475,"[""contact/press_12"", ""press_12_triggers""]",2
+expert-1-r2-m1-ep161,161,expert,expert-1,press_13,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4096599295295043,"[""contact/press_13"", ""press_13_triggers""]",2
+test-k1-ep159,159,test,k1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4093237861106302,"[""contact/press_1"", ""press_1_triggers""]",2
+test-k1-ep159,159,test,k1,press_2,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4093237861106302,"[""contact/press_2"", ""press_2_triggers""]",2
+test-k1-ep159,159,test,k1,press_3,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4093237861106302,"[""contact/press_3"", ""press_3_triggers""]",2
+test-k1-ep159,159,test,k1,press_4,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4093237861106302,"[""contact/press_4"", ""press_4_triggers""]",2
+test-k1-ep159,159,test,k1,press_5,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4093237861106302,"[""contact/press_5"", ""press_5_triggers""]",2
+test-k1-ep159,159,test,k1,press_6,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4093237861106302,"[""contact/press_6"", ""press_6_triggers""]",2
+test-k1-ep159,159,test,k1,press_7,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4093237861106302,"[""contact/press_7"", ""press_7_triggers""]",2
+test-k1-ep159,159,test,k1,press_8,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932322215929856,"[""contact/press_8"", ""press_8_triggers""]",2
+test-k1-ep159,159,test,k1,press_9,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.41000681010358925,"[""contact/press_9"", ""press_9_triggers""]",2
+test-k1-ep159,159,test,k1,press_10,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932322215929856,"[""contact/press_10"", ""press_10_triggers""]",2
+test-k1-ep173,173,test,k1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40932396370786417,"[""contact/press_1"", ""press_1_triggers""]",2
+test-k1-ep173,173,test,k1,press_2,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932396370786417,"[""contact/press_2"", ""press_2_triggers""]",2
+test-k1-ep173,173,test,k1,press_3,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932396370786417,"[""contact/press_3"", ""press_3_triggers""]",2
+test-k1-ep173,173,test,k1,press_4,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932240052377605,"[""contact/press_4"", ""press_4_triggers""]",2
+test-k1-ep173,173,test,k1,press_5,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.408833277051667,"[""contact/press_5"", ""press_5_triggers""]",2
+test-k1-ep173,173,test,k1,press_6,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,"[[""L-middle"", 525.4212570889999]]",0.8537096962900141,"[""contact/press_6"", ""press_6_triggers""]",1
+test-k1-ep173,173,test,k1,press_7,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4092700086535351,"[""contact/press_7"", ""press_7_triggers""]",2
+test-k1-ep173,173,test,k1,press_8,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.4092700086535351,"[""contact/press_8"", ""press_8_triggers""]",2
+test-k1-ep173,173,test,k1,press_9,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4092700086535351,"[""contact/press_9"", ""press_9_triggers""]",2
+test-k1-ep173,173,test,k1,press_10,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.4092700086535351,"[""contact/press_10"", ""press_10_triggers""]",2
+test-k1-ep173,173,test,k1,press_11,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4092700086535351,"[""contact/press_11"", ""press_11_triggers""]",2
+test-k1-ep173,173,test,k1,press_12,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932240052377605,"[""contact/press_12"", ""press_12_triggers""]",2
+test-k1-ep171,171,test,k1,press_1,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.4088369822430483,"[""contact/press_1"", ""press_1_triggers""]",2
+test-k1-ep171,171,test,k1,press_2,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4087965049017412,"[""contact/press_2"", ""press_2_triggers""]",2
+test-k1-ep171,171,test,k1,press_3,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.4093238463649966,"[""contact/press_3"", ""press_3_triggers""]",2
+test-k1-ep171,171,test,k1,press_4,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4093238463649966,"[""contact/press_4"", ""press_4_triggers""]",2
+test-k1-ep171,171,test,k1,press_5,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4093238463649966,"[""contact/press_5"", ""press_5_triggers""]",2
+test-k1-ep171,171,test,k1,press_6,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4093238463649966,"[""contact/press_6"", ""press_6_triggers""]",2
+test-k1-ep171,171,test,k1,press_7,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4093238463649966,"[""contact/press_7"", ""press_7_triggers""]",2
+test-k1-ep171,171,test,k1,press_8,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4093238463649966,"[""contact/press_8"", ""press_8_triggers""]",2
+test-k1-ep171,171,test,k1,press_9,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4093238463649966,"[""contact/press_9"", ""press_9_triggers""]",2
+test-k1-ep171,171,test,k1,press_10,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4093238463649966,"[""contact/press_10"", ""press_10_triggers""]",2
+test-k1-ep171,171,test,k1,press_11,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4093238463649966,"[""contact/press_11"", ""press_11_triggers""]",2
+test-k1-ep171,171,test,k1,press_12,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4087965049017412,"[""contact/press_12"", ""press_12_triggers""]",2
+test-k1-ep196,196,test,k1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4093239634778567,"[""contact/press_1"", ""press_1_triggers""]",2
+test-k1-ep196,196,test,k1,press_2,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4093239634778567,"[""contact/press_2"", ""press_2_triggers""]",2
+test-k1-ep196,196,test,k1,press_3,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4093239634778567,"[""contact/press_3"", ""press_3_triggers""]",2
+test-k1-ep196,196,test,k1,press_4,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40882983503591325,"[""contact/press_4"", ""press_4_triggers""]",2
+test-k1-ep196,196,test,k1,press_5,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4088478640433405,"[""contact/press_5"", ""press_5_triggers""]",2
+test-k1-ep196,196,test,k1,press_6,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4088478640433405,"[""contact/press_6"", ""press_6_triggers""]",2
+test-k1-ep196,196,test,k1,press_7,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4088478640433405,"[""contact/press_7"", ""press_7_triggers""]",2
+test-k1-ep196,196,test,k1,press_8,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.4088478640433405,"[""contact/press_8"", ""press_8_triggers""]",2
+test-k1-ep157,157,test,k1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40932367406684417,"[""contact/press_1"", ""press_1_triggers""]",2
+test-k1-ep157,157,test,k1,press_2,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40932367406684417,"[""contact/press_2"", ""press_2_triggers""]",2
+test-k1-ep157,157,test,k1,press_3,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40932367406684417,"[""contact/press_3"", ""press_3_triggers""]",2
+test-k1-ep157,157,test,k1,press_4,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40932367406684417,"[""contact/press_4"", ""press_4_triggers""]",2
+test-k1-ep157,157,test,k1,press_5,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40932367406684417,"[""contact/press_5"", ""press_5_triggers""]",2
+test-k1-ep157,157,test,k1,press_6,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40932367406684417,"[""contact/press_6"", ""press_6_triggers""]",2
+test-k1-ep157,157,test,k1,press_7,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40932367406684417,"[""contact/press_7"", ""press_7_triggers""]",2
+test-k1-ep157,157,test,k1,press_8,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40932367406684417,"[""contact/press_8"", ""press_8_triggers""]",2
+test-k1-ep157,157,test,k1,press_9,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40932367406684417,"[""contact/press_9"", ""press_9_triggers""]",2
+test-k1-ep157,157,test,k1,press_10,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4093312761725016,"[""contact/press_10"", ""press_10_triggers""]",2
+test-k1-ep157,157,test,k1,press_11,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40882710326866223,"[""contact/press_11"", ""press_11_triggers""]",2
+test-k1-ep157,157,test,k1,press_12,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40882710326866223,"[""contact/press_12"", ""press_12_triggers""]",2
+test-k1-ep157,157,test,k1,press_13,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40882710326866223,"[""contact/press_13"", ""press_13_triggers""]",2
+test-k1-ep157,157,test,k1,press_14,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40882710326866223,"[""contact/press_14"", ""press_14_triggers""]",2
+test-k1-ep157,157,test,k1,press_15,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40882710326866223,"[""contact/press_15"", ""press_15_triggers""]",2
+test-k1-ep157,157,test,k1,press_16,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40882710326866223,"[""contact/press_16"", ""press_16_triggers""]",2
+test-k1-ep157,157,test,k1,press_17,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40882710326866223,"[""contact/press_17"", ""press_17_triggers""]",2
+test-k1-ep157,157,test,k1,press_18,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4093312761725016,"[""contact/press_18"", ""press_18_triggers""]",2
+test-k1-ep192,192,test,k1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4088484427443482,"[""contact/press_1"", ""press_1_triggers""]",2
+test-k1-ep192,192,test,k1,press_2,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,1.0,"[[""R-middle"", 180.06678764962209]]",0.44911171063586564,"[""contact/press_2""]",1
+test-k1-ep192,192,test,k1,press_3,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.27807906243351577,"[""contact/press_3"", ""press_3_triggers""]",3
+test-k1-ep192,192,test,k1,press_4,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.27807906243351577,"[""contact/press_4"", ""press_4_triggers""]",3
+test-k1-ep192,192,test,k1,press_5,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.27807906243351577,"[""contact/press_5"", ""press_5_triggers""]",3
+test-k1-ep192,192,test,k1,press_6,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.27807906243351577,"[""contact/press_6"", ""press_6_triggers""]",3
+test-k1-ep192,192,test,k1,press_7,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40933362772527593,"[""contact/press_7"", ""press_7_triggers""]",2
+test-k1-ep192,192,test,k1,press_8,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40884213872230857,"[""contact/press_8"", ""press_8_triggers""]",2
+test-k1-ep192,192,test,k1,press_9,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40884213872230857,"[""contact/press_9"", ""press_9_triggers""]",2
+test-k1-ep192,192,test,k1,press_10,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40884213872230857,"[""contact/press_10"", ""press_10_triggers""]",2
+test-k1-ep192,192,test,k1,press_11,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40884213872230857,"[""contact/press_11"", ""press_11_triggers""]",2
+test-k1-ep192,192,test,k1,press_12,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,"[[""L-left"", 545.0977158466092]]",0.5043999587948029,"[""contact/press_12"", ""press_12_triggers""]",2
+test-k1-ep192,192,test,k1,press_13,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40933362772527593,"[""contact/press_13"", ""press_13_triggers""]",2
+test-k1-ep191,191,test,k1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.408843999686381,"[""contact/press_1"", ""press_1_triggers""]",2
+test-k1-ep191,191,test,k1,press_2,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932981315396694,"[""contact/press_2"", ""press_2_triggers""]",2
+test-k1-ep191,191,test,k1,press_3,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932388216554455,"[""contact/press_3"", ""press_3_triggers""]",2
+test-k1-ep191,191,test,k1,press_4,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40932388216554455,"[""contact/press_4"", ""press_4_triggers""]",2
+test-k1-ep191,191,test,k1,press_5,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40932388216554455,"[""contact/press_5"", ""press_5_triggers""]",2
+test-k1-ep191,191,test,k1,press_6,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932388216554455,"[""contact/press_6"", ""press_6_triggers""]",2
+test-k1-ep191,191,test,k1,press_7,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40932388216554455,"[""contact/press_7"", ""press_7_triggers""]",2
+test-k1-ep191,191,test,k1,press_8,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.40932981315396694,"[""contact/press_8"", ""press_8_triggers""]",2
+test-k1-ep164,164,test,k1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.409324957294969,"[""contact/press_1"", ""press_1_triggers""]",2
+test-k1-ep164,164,test,k1,press_2,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.409324957294969,"[""contact/press_2"", ""press_2_triggers""]",2
+test-k1-ep164,164,test,k1,press_3,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.409324957294969,"[""contact/press_3"", ""press_3_triggers""]",2
+test-k1-ep164,164,test,k1,press_4,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.409324957294969,"[""contact/press_4"", ""press_4_triggers""]",2
+test-k1-ep164,164,test,k1,press_5,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.409324957294969,"[""contact/press_5"", ""press_5_triggers""]",2
+test-k1-ep164,164,test,k1,press_6,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.409324957294969,"[""contact/press_6"", ""press_6_triggers""]",2
+test-k1-ep164,164,test,k1,press_7,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.409324957294969,"[""contact/press_7"", ""press_7_triggers""]",2
+test-k1-ep164,164,test,k1,press_8,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.409324957294969,"[""contact/press_8"", ""press_8_triggers""]",2
+test-k1-ep164,164,test,k1,press_9,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.409324957294969,"[""contact/press_9"", ""press_9_triggers""]",2
+test-k1-ep164,164,test,k1,press_10,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.409322552837759,"[""contact/press_10"", ""press_10_triggers""]",2
+test-k1-ep164,164,test,k1,press_11,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.4088284326703806,"[""contact/press_11"", ""press_11_triggers""]",2
+test-k1-ep164,164,test,k1,press_12,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4088284326703806,"[""contact/press_12"", ""press_12_triggers""]",2
+test-k1-ep164,164,test,k1,press_13,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4088284326703806,"[""contact/press_13"", ""press_13_triggers""]",2
+test-k1-ep164,164,test,k1,press_14,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4088284326703806,"[""contact/press_14"", ""press_14_triggers""]",2
+test-k1-ep164,164,test,k1,press_15,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4088284326703806,"[""contact/press_15"", ""press_15_triggers""]",2
+test-k1-ep164,164,test,k1,press_16,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4088284326703806,"[""contact/press_16"", ""press_16_triggers""]",2
+test-k1-ep164,164,test,k1,press_17,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.4088284326703806,"[""contact/press_17"", ""press_17_triggers""]",2
+test-k1-ep164,164,test,k1,press_18,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4100388762186915,"[""contact/press_18"", ""press_18_triggers""]",2
+test-k1-ep167,167,test,k1,press_1,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.40884163249247996,"[""contact/press_1"", ""press_1_triggers""]",2
+test-k1-ep167,167,test,k1,press_2,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40884163249247996,"[""contact/press_2"", ""press_2_triggers""]",2
+test-k1-ep167,167,test,k1,press_3,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40884163249247996,"[""contact/press_3"", ""press_3_triggers""]",2
+test-k1-ep167,167,test,k1,press_4,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40884163249247996,"[""contact/press_4"", ""press_4_triggers""]",2
+test-k1-ep167,167,test,k1,press_5,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40884163249247996,"[""contact/press_5"", ""press_5_triggers""]",2
+test-k1-ep167,167,test,k1,press_6,failed,2.0,"[""eccentric >=12 mm""]",5,5,1.0,0.0,0.0,0.0,[],0.40884163249247996,"[""contact/press_6"", ""press_6_triggers""]",2
+test-k1-ep167,167,test,k1,press_7,failed,2.0,"[""eccentric >=12 mm"", ""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,[],0.40884163249247996,"[""contact/press_7"", ""press_7_triggers""]",2
+test-k1-ep167,167,test,k1,press_8,failed,2.0,"[""same button within 1 s""]",5,5,1.0,0.0,0.0,0.0,"[[""L-left"", 356.4043093087372]]",0.9280285665463055,"[""contact/press_8"", ""press_8_triggers""]",1
+test-k1-ep167,167,test,k1,press_9,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.4093250191794635,"[""contact/press_9"", ""press_9_triggers""]",2
+test-k1-ep167,167,test,k1,press_10,failed,2.0,"[""eccentric >=12 mm"", ""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4093233455100817,"[""contact/press_10"", ""press_10_triggers""]",2
+test-k1-ep167,167,test,k1,press_11,failed,1.0,[],5,5,1.0,0.0,0.0,0.0,[],0.408839055913379,"[""contact/press_11"", ""press_11_triggers""]",2
+test-k1-ep167,167,test,k1,press_12,failed,2.0,"[""confirm""]",5,5,1.0,0.0,0.0,0.0,[],0.4093233455100817,"[""contact/press_12"", ""press_12_triggers""]",2

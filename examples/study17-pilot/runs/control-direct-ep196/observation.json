@@ -1,0 +1,195 @@
+{
+  "case": "17-196",
+  "values": {
+    "sequence": [
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "max_base_drift_mm": 0.6724444233742753,
+    "max_digit_drift_mm": 0.0003625627688667634,
+    "max_tilt_deg": 1.4481770649957773,
+    "reset_after_each": true,
+    "outside_pad_events": 0,
+    "press_1_triggers": [
+      0
+    ],
+    "press_1_other_stroke_mm": 0.0036623118682263403,
+    "press_2_triggers": [
+      0
+    ],
+    "press_2_other_stroke_mm": 0.0036623118682263403,
+    "press_3_triggers": [
+      0
+    ],
+    "press_3_other_stroke_mm": 0.0036623118682263403,
+    "press_4_triggers": [
+      2
+    ],
+    "press_4_other_stroke_mm": 0.003656944835815357,
+    "press_5_triggers": [
+      1
+    ],
+    "press_5_other_stroke_mm": 0.003656944835815357,
+    "press_6_triggers": [
+      1
+    ],
+    "press_6_other_stroke_mm": 0.003656944835815357,
+    "press_7_triggers": [
+      1
+    ],
+    "press_7_other_stroke_mm": 0.003656944835815357,
+    "press_8_triggers": [
+      1
+    ],
+    "press_8_other_stroke_mm": 0.003656944835815357,
+    "dynamic_bodies": true,
+    "active_colliders": true,
+    "static_table": true,
+    "joint_topology": true,
+    "slider_0_mm": 5.499999970197678,
+    "slider_1_mm": 5.499999970197678,
+    "slider_2_mm": 5.499999970197678,
+    "body_0_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_1_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_2_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_3_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_4_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_5_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ]
+  },
+  "events": {
+    "press_1": [
+      [
+        "L-left",
+        119.56481362515434
+      ]
+    ],
+    "press_2": [
+      [
+        "L-left",
+        148.93733326155217
+      ]
+    ],
+    "press_3": [
+      [
+        "L-left",
+        185.8307836585157
+      ]
+    ],
+    "press_4": [
+      [
+        "R-confirm",
+        244.41451530686248
+      ]
+    ],
+    "press_5": [
+      [
+        "L-middle",
+        311.20084009101896
+      ]
+    ],
+    "press_6": [
+      [
+        "L-middle",
+        345.3940287277748
+      ]
+    ],
+    "press_7": [
+      [
+        "L-middle",
+        385.56952492919277
+      ]
+    ],
+    "press_8": [
+      [
+        "L-middle",
+        424.12694186918344
+      ]
+    ]
+  },
+  "diagnostics": {
+    "hit_frames": [
+      [
+        114.375,
+        0
+      ],
+      [
+        145.125,
+        0
+      ],
+      [
+        182.5,
+        0
+      ],
+      [
+        238.25,
+        2
+      ],
+      [
+        306.25,
+        1
+      ],
+      [
+        344.25,
+        1
+      ],
+      [
+        383.625,
+        1
+      ],
+      [
+        422.625,
+        1
+      ]
+    ],
+    "peak_stroke_mm": [
+      5.660938686317882,
+      5.680060150678853,
+      5.659815073187071
+    ],
+    "command_sha256": "dc98f4d1d12221a36c1c350171677150fa837fe788d945d60487381bf66e3125",
+    "action_source": "direct",
+    "frames": 471,
+    "tcp_peak_mm": 58.624025261681936,
+    "tcp_rms_mm": 21.467420028346712,
+    "tcp_peak_deg": 10.41316071215204,
+    "edited_fraction_vs_follower": 1.0,
+    "max_gap_change_mm": 78.28804045133292,
+    "params_sha256": "1516c87998b9cbf809a713284129e75ff48fa26e07d6705e8a4480d77265c9e1",
+    "obs_sha256": "2fc0da21e74d9172cfdee852edd1415b473b6fb658f6aa0afb8eedf44a3545cb",
+    "source": {
+      "states.npz": "66175ddade99bd68e444fe96a5aa980a900cd8e62cc264e7ba0e6ea008cf35b7",
+      "substeps.npz": "a5ec56aed50b0ea72753a2b04bfe25339bdb1f824120404ab4392f74f6e777d4",
+      "construction.usdc": "17077e2ed90ae106d0a1fd45aae9492a91527c0fd4edf72476804a5bbcd84e88"
+    }
+  }
+}

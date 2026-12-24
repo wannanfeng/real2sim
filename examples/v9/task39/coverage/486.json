@@ -1,0 +1,101 @@
+{
+  "available": 48,
+  "expected": 48,
+  "windows": 6,
+  "channels": {
+    "action": 6,
+    "state": 6,
+    "velocity": 6,
+    "effort": 6,
+    "raw": 6,
+    "rgb": 6,
+    "wrist": 6,
+    "depth": 6
+  },
+  "matrix": [
+    {
+      "stage": "black_right",
+      "object": "black_smartwatch",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "yellow_left_miss",
+      "object": "yellow_band_watch",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "yellow_left_transfer",
+      "object": "yellow_band_watch",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "yellow_right_miss",
+      "object": "yellow_band_watch",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "yellow_right",
+      "object": "yellow_band_watch",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    },
+    {
+      "stage": "red_right",
+      "object": "red_band_watch",
+      "available": [
+        "action",
+        "state",
+        "velocity",
+        "effort",
+        "raw",
+        "rgb",
+        "wrist",
+        "depth"
+      ]
+    }
+  ]
+}

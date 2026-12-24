@@ -1,0 +1,121 @@
+{
+  "links": [
+    {
+      "parameter": "stiffness",
+      "window": "E173.7",
+      "stage": "press_7",
+      "object": "middle",
+      "channel": "effort",
+      "measured": {
+        "j2_minus_j3_max_Nm": -15.5759,
+        "peak_frame": 567,
+        "range_Nm": 8.182
+      },
+      "prior": "P.stiffness",
+      "prediction": "At 950 N/m, expect presses 7 and 8 to exceed 1.802 and 1.839 mm respectively. Both may remain below 2.7 mm. Switch analogues cannot calibrate stiffness."
+    },
+    {
+      "parameter": "damping",
+      "window": "E159.6",
+      "stage": "press_6",
+      "object": "left",
+      "channel": "velocity",
+      "measured": {
+        "speed_rms_rad_s": 0.06174,
+        "max_abs_rad_s": 0.2627
+      },
+      "prior": "P.damping",
+      "prediction": "Retain 6.5 N s/m and expect reset below 0.8 mm across all seven left presses, with press 6 contact below 602 ms."
+    },
+    {
+      "parameter": "base_mu",
+      "window": "E161.13",
+      "stage": "press_13",
+      "object": "confirm",
+      "channel": "action",
+      "measured": {
+        "leader_joint_change_rms_rad": 0.1952,
+        "grip_cmd_range_01": 0.9752,
+        "tracking_rms_rad": 0.0386
+      },
+      "prior": "P.base_mu",
+      "prediction": "Retaining 1.85 should preserve both confirm triggers and keep final confirm drift below 3 mm. Sliding analogues cannot identify the actual contact pair."
+    },
+    {
+      "parameter": "cap_mu",
+      "window": "E173.8",
+      "stage": "press_8",
+      "object": "middle",
+      "channel": "rgb",
+      "measured": {
+        "approach_mad_rgb8": 7.36,
+        "exit_mad_rgb8": 7.26,
+        "endpoint_change_pct": 1.97,
+        "cap_valid_samples": 2,
+        "cap_dx_px": -0.4,
+        "cap_dy_px": 0.13
+      },
+      "prior": "P.cap_mu",
+      "prediction": "Retaining 0.5 should preserve eccentric middle contact for at least 250 ms. Fixed grip friction can mask lower cap coefficients."
+    },
+    {
+      "parameter": "base_mass",
+      "window": "E161.5",
+      "stage": "press_5",
+      "object": "middle",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.04562,
+        "grip_min_01": 0.0234,
+        "grip_max_01": 0.0236
+      },
+      "prior": "P.base_mass",
+      "prediction": "At 0.4 kg, expect press 5 drift below 3 mm and tilt below 4 degrees. The previous softening failures make this the principal stability check."
+    },
+    {
+      "parameter": "cap_mass",
+      "window": "E173.8",
+      "stage": "press_8",
+      "object": "middle",
+      "channel": "raw",
+      "measured": {
+        "n": 850,
+        "max_gap_ms": 14.543,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 1.0672,
+        "effort_peak_Nm": -15.7675,
+        "effort_peak_s": 20.625068,
+        "peak_shift_ms": -74.932
+      },
+      "prior": "P.cap_mass",
+      "prediction": "Retaining 0.023 kg gives 0.5225 N preload against approximately 0.226 N cap weight. Expect reset below 0.8 mm after both shallow contacts."
+    }
+  ],
+  "used": [
+    "action",
+    "depth",
+    "effort",
+    "raw",
+    "rgb",
+    "state",
+    "velocity",
+    "wrist"
+  ],
+  "deferred": [],
+  "evidence_sha256": "b9e53eb7639bcd3f5f2e3d28cd729873a53ec0d0adfc7eadd9883fe6292f1bd8",
+  "scope": "References verified. Model attention and causal explanations are not directly observable.",
+  "prior_checks": [
+    {
+      "warnings": [
+        "base_mass near registered limit",
+        "Cap-to-pad friction dominated by pad setting"
+      ],
+      "diagnostics": {
+        "preload_N": 0.5225,
+        "spring_at_trigger_N": 3.0875,
+        "weight_N": 0.22563,
+        "effective_cap_pad_mu": 1.32
+      }
+    }
+  ]
+}

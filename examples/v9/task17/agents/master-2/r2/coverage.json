@@ -1,0 +1,118 @@
+{
+  "links": [
+    {
+      "parameter": "stiffness",
+      "window": "E161.5",
+      "stage": "press_5",
+      "object": "middle",
+      "channel": "effort",
+      "measured": {
+        "j2_minus_j3_max_Nm": -9.1019,
+        "peak_frame": 241,
+        "range_Nm": 15.0501
+      },
+      "prior": "P.stiffness",
+      "prediction": "Restore 1050 N/m. Predict travel above 2.7 mm and tilt below 4 degrees. The 850 N/m trial reached 7.243 degrees. Switch analogues provide scale only."
+    },
+    {
+      "parameter": "damping",
+      "window": "E161.2",
+      "stage": "press_2",
+      "object": "middle",
+      "channel": "raw",
+      "measured": {
+        "n": 435,
+        "max_gap_ms": 11.211,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 0.5788,
+        "effort_peak_Nm": -9.1624,
+        "effort_peak_s": 4.908975,
+        "peak_shift_ms": 8.975
+      },
+      "prior": "P.damping",
+      "prediction": "Retain 6.5 N s/m. Predict separate middle triggers and reset below 0.8 mm between rapid attempts."
+    },
+    {
+      "parameter": "base_mu",
+      "window": "E161.13",
+      "stage": "press_13",
+      "object": "confirm",
+      "channel": "action",
+      "measured": {
+        "leader_joint_change_rms_rad": 0.1952,
+        "grip_cmd_range_01": 0.9752,
+        "tracking_rms_rad": 0.0386
+      },
+      "prior": "P.base_mu",
+      "prediction": "At 1.80, predict final confirm tilt below 3.718 degrees with drift below 3 mm. Reject the hypothesis if sliding returns. The sliding analogue cannot calibrate this pair."
+    },
+    {
+      "parameter": "cap_mu",
+      "window": "E159.9",
+      "stage": "press_9",
+      "object": "middle",
+      "channel": "wrist",
+      "measured": {
+        "approach_mad_rgb8": 23.94,
+        "exit_mad_rgb8": 44.25,
+        "endpoint_change_pct": 68.08
+      },
+      "prior": "P.cap_mu",
+      "prediction": "Retain 0.5 and predict eccentric middle triggering with drift below 3 mm. Fixed grip friction of 1.32 may mask lower cap coefficients."
+    },
+    {
+      "parameter": "base_mass",
+      "window": "E159.6",
+      "stage": "press_6",
+      "object": "left",
+      "channel": "velocity",
+      "measured": {
+        "speed_rms_rad_s": 0.06174,
+        "max_abs_rad_s": 0.2627
+      },
+      "prior": "P.base_mass",
+      "prediction": "Retain 0.4 kg and predict left press 6 drift below 3 mm and tilt below 4 degrees. Replay stability cannot identify hardware mass."
+    },
+    {
+      "parameter": "cap_mass",
+      "window": "E161.9",
+      "stage": "press_9",
+      "object": "left",
+      "channel": "state",
+      "measured": {
+        "joint_change_rms_rad": 0.0183,
+        "grip_min_01": 0.0252,
+        "grip_max_01": 0.027
+      },
+      "prior": "P.cap_mass",
+      "prediction": "Retain 0.023 kg and predict repeated left triggering with reset below 0.8 mm. Preload of 0.5775 N exceeds approximately 0.226 N cap weight."
+    }
+  ],
+  "used": [
+    "action",
+    "depth",
+    "effort",
+    "raw",
+    "rgb",
+    "state",
+    "velocity",
+    "wrist"
+  ],
+  "deferred": [],
+  "evidence_sha256": "1760038ec66e0f1cb68389f389df3fd707fa606b02c4f0b3b110d9f1dcc46dc3",
+  "scope": "References verified. Model attention and causal explanations are not directly observable.",
+  "prior_checks": [
+    {
+      "warnings": [
+        "base_mass near registered limit",
+        "Cap-to-pad friction dominated by pad setting"
+      ],
+      "diagnostics": {
+        "preload_N": 0.5775,
+        "spring_at_trigger_N": 3.4125,
+        "weight_N": 0.22563,
+        "effective_cap_pad_mu": 1.32
+      }
+    }
+  ]
+}

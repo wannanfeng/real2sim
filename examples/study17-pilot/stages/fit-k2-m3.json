@@ -1,0 +1,176 @@
+{
+  "jobs": [
+    {
+      "id": "fit-k2-m3-ep161",
+      "episode": 161,
+      "model": {
+        "base_mu": 1.65,
+        "base_mass": 0.18,
+        "stiffness": 450,
+        "damping": 4.25
+      },
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "fit-k2-m3-ep159",
+      "episode": 159,
+      "model": {
+        "base_mu": 1.65,
+        "base_mass": 0.18,
+        "stiffness": 450,
+        "damping": 4.25
+      },
+      "control": "replay",
+      "visual": false
+    }
+  ],
+  "records": [
+    {
+      "id": "fit-k2-m3-ep161",
+      "episode": 161,
+      "control": "replay",
+      "model_sha256": "8f457dc6c8557867d93be29e2fe9cae976c10f92609af6fe50bf856376ccc521",
+      "score_sha256": "827c8f37efbca01ca468314032c9986c284135983a478ef8c26087b9d671c109",
+      "observation_sha256": "e72334a670c5e56f491c7e31529a7168a9bc0125d9f05a901587c4fb06aaa2ae",
+      "elapsed_s": 7.692324647679925
+    },
+    {
+      "id": "fit-k2-m3-ep159",
+      "episode": 159,
+      "control": "replay",
+      "model_sha256": "8f457dc6c8557867d93be29e2fe9cae976c10f92609af6fe50bf856376ccc521",
+      "score_sha256": "9fc989e3e102b9f07d89e3c4bad43db61d68a6b4942ce826a1ffc4a454104e75",
+      "observation_sha256": "b900c48bc41701cc93d4b806e13541f04d4ddf222ea32e0fe6ce78c436451ec9",
+      "elapsed_s": 5.162096174433827
+    }
+  ],
+  "rows": [
+    {
+      "id": "fit-k2-m3-ep161",
+      "episode": 161,
+      "control": "replay",
+      "error": null,
+      "score": 83.25125935306865,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "sequence",
+        "press_1_triggers",
+        "contact/press_5",
+        "press_6_triggers"
+      ],
+      "contact_f1": 0.9743589743589743,
+      "response": 0.8461538461538461,
+      "base_drift_mm": 1.535984726558866,
+      "issued": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "observed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "simulated": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "command_sha256": "7ab02d5bc63298576d745b66d95b4e3b105d7b741b2e9a8bc68b19b3f2a2c32c",
+      "tcp_peak_mm": 11.000000000000231,
+      "tcp_rms_mm": 3.8662373315919774,
+      "outcome_sha256": "827c8f37efbca01ca468314032c9986c284135983a478ef8c26087b9d671c109",
+      "seconds": 7.692324647679925
+    },
+    {
+      "id": "fit-k2-m3-ep159",
+      "episode": 159,
+      "control": "replay",
+      "error": null,
+      "score": 98.6508515015613,
+      "physical_pass": true,
+      "accepted": true,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [],
+      "contact_f1": 1.0,
+      "response": 1.0,
+      "base_drift_mm": 2.7662733100191605,
+      "issued": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "command_sha256": "0f6d708d1ffe1c663eb77cc815d4d2f57bd96ec49404e16c922735ef5bad537a",
+      "tcp_peak_mm": 11.000000000000204,
+      "tcp_rms_mm": 3.3179655218701716,
+      "outcome_sha256": "9fc989e3e102b9f07d89e3c4bad43db61d68a6b4942ce826a1ffc4a454104e75",
+      "seconds": 5.162096174433827
+    }
+  ]
+}

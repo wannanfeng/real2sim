@@ -1,0 +1,890 @@
+{
+  "version": "CRF-v2",
+  "score": 85.91441799675904,
+  "weights": {
+    "assets": 0.05,
+    "interaction": 0.35,
+    "dynamics": 0.3,
+    "protection": 0.15,
+    "goal": 0.15
+  },
+  "parts": {
+    "assets": 1.0,
+    "interaction": 0.8854258586524422,
+    "dynamics": 0.888702434531695,
+    "protection": 0.5508959938648474,
+    "goal": 1.0
+  },
+  "accepted": false,
+  "status": "provisional",
+  "failed": [
+    "body_6_end_span_mm",
+    "body_7_end_span_mm",
+    "yellow_place_post_release_clear",
+    "red_place_post_release_clear",
+    "dynamics/red_right_end_span",
+    "dynamics/yellow_left_end_span"
+  ],
+  "missing": [],
+  "invalid": [],
+  "reference_supported": true,
+  "legacy_score": 95.33585850436899,
+  "legacy_physical_pass": false,
+  "contact_f1": 1.0,
+  "response": 0.9417749530996171,
+  "stages": {
+    "green_transfer": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 0.9498168159230777,
+      "response": 0.9498168159230777,
+      "observed": [
+        [
+          "R-2-body",
+          94.0
+        ]
+      ],
+      "probes": []
+    },
+    "bear_first": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 0.993458341559226,
+      "response": 0.993458341559226,
+      "observed": [
+        [
+          "L-0-body",
+          241.0
+        ]
+      ],
+      "probes": []
+    },
+    "bear_second": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 0.9996420079221967,
+      "response": 0.9996420079221967,
+      "observed": [
+        [
+          "R-1-body",
+          292.0
+        ]
+      ],
+      "probes": []
+    },
+    "green_place": {
+      "weight": 2.0,
+      "reasons": [
+        "release near objects"
+      ],
+      "contact": 1.0,
+      "interaction": 0.9325293227827031,
+      "response": 0.9325293227827031,
+      "observed": [
+        [
+          "L-2-body",
+          474.0
+        ]
+      ],
+      "probes": []
+    },
+    "yellow_transfer": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 0.9868172113763833,
+      "response": 0.9868172113763833,
+      "observed": [
+        [
+          "R-3-body",
+          505.0
+        ]
+      ],
+      "probes": []
+    },
+    "yellow_place": {
+      "weight": 2.0,
+      "reasons": [
+        "release near objects"
+      ],
+      "contact": 1.0,
+      "interaction": 0.8198493806464154,
+      "response": 0.8198493806464154,
+      "observed": [
+        [
+          "L-3-body",
+          626.0
+        ]
+      ],
+      "probes": []
+    },
+    "red_transfer": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 0.8927226714753055,
+      "response": 0.8927226714753055,
+      "observed": [
+        [
+          "R-4-body",
+          679.0
+        ]
+      ],
+      "probes": []
+    },
+    "red_place": {
+      "weight": 2.0,
+      "reasons": [
+        "release near objects"
+      ],
+      "contact": 1.0,
+      "interaction": 0.7893064963338736,
+      "response": 0.7893064963338736,
+      "observed": [
+        [
+          "L-4-body",
+          835.0
+        ]
+      ],
+      "probes": []
+    },
+    "black_right": {
+      "weight": 2.0,
+      "reasons": [
+        "flexible watch"
+      ],
+      "contact": 1.0,
+      "interaction": 0.9696752075593006,
+      "response": 0.9696752075593006,
+      "observed": [
+        [
+          "R-5-case",
+          864.0
+        ]
+      ],
+      "probes": [
+        {
+          "id": "black_right_wrong_pinch_ms",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "max",
+          "value": 0.0,
+          "target": 0.0,
+          "tol": 50.0,
+          "unit": "ms",
+          "source": "Longest bilateral pinch of a different object during the annotated event.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "black_right_released",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "min",
+          "value": 1,
+          "target": 1.0,
+          "tol": 0.5,
+          "unit": "binary",
+          "source": "No contact with the target after the annotated release.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "black_right_surface_error",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "max",
+          "value": 0.16799289315888025,
+          "target": 1.0,
+          "tol": 1.0,
+          "unit": "mm",
+          "source": "Worst P95 case and fingertip witness distance to the original mesh triangles.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "black_right_two_pad_duty",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.85,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "Simultaneous positive pad impulses on the intended case or band over the carry.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "black_right_opposed",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.8,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "Paired contact witnesses across the closure axis, with opposing measured solver normals.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "black_right_opposed_normals",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.8,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "Fraction with normal dot product below -0.5 among dual contacts with valid normals.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "black_right_dropout",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "max",
+          "value": 0.0,
+          "target": 50.0,
+          "tol": 50.0,
+          "unit": "ms",
+          "source": "Longest gap in bilateral support of the correct part during carry.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "black_right_lift",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "min",
+          "value": 299.8609784990549,
+          "target": 25.0,
+          "tol": 20.0,
+          "unit": "mm",
+          "source": "Minimum case lift for transport.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "black_right_carry_width",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "abs",
+          "value": 41.10891211221876,
+          "target": 37.460292211174966,
+          "tol": 6.0,
+          "unit": "mm",
+          "source": "Recorded follower opening as a proxy for inter-pad clearance.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.7300391008319081,
+          "within": true
+        },
+        {
+          "id": "black_right_carry_height",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "abs",
+          "value": 299.8609784990549,
+          "target": 301.7687301265657,
+          "tol": 35.0,
+          "unit": "mm",
+          "source": "Follower TCP rise is a proxy for object lift under a case grasp.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9970377672017969,
+          "within": true
+        },
+        {
+          "id": "black_right_bin_retention",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 1.0,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "All nine body centers in the correct bin over the last 80 intervals at 240 Hz.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "black_right_end_span",
+          "stage": "black_right",
+          "object": "black_smartwatch",
+          "kind": "min",
+          "value": 209.94640384207943,
+          "target": 155.0,
+          "tol": 30.0,
+          "unit": "mm",
+          "source": "Existing visual shape class. Black stays extended, red and yellow fold. Limits approximate the class.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        }
+      ],
+      "dynamics": 0.923116114195947
+    },
+    "yellow_left_miss": {
+      "weight": 2.0,
+      "reasons": [
+        "flexible watch",
+        "failed pickup"
+      ],
+      "contact": 1.0,
+      "interaction": 1.0,
+      "response": 1.0,
+      "observed": [
+        [
+          "L-7-case",
+          1046.0
+        ]
+      ],
+      "probes": [
+        {
+          "id": "yellow_left_miss_wrong_pinch_ms",
+          "stage": "yellow_left_miss",
+          "object": "yellow_band_watch",
+          "kind": "max",
+          "value": 0.0,
+          "target": 0.0,
+          "tol": 50.0,
+          "unit": "ms",
+          "source": "Longest bilateral pinch of a different object during the annotated event.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_miss_released",
+          "stage": "yellow_left_miss",
+          "object": "yellow_band_watch",
+          "kind": "min",
+          "value": 1,
+          "target": 1.0,
+          "tol": 0.5,
+          "unit": "binary",
+          "source": "No contact with the target after the annotated release.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_miss_surface_error",
+          "stage": "yellow_left_miss",
+          "object": "yellow_band_watch",
+          "kind": "max",
+          "value": 0.17040707437463573,
+          "target": 1.0,
+          "tol": 1.0,
+          "unit": "mm",
+          "source": "Worst P95 case and fingertip witness distance to the original mesh triangles.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_miss_false_lift",
+          "stage": "yellow_left_miss",
+          "object": "yellow_band_watch",
+          "kind": "max",
+          "value": 0.025991350412368774,
+          "target": 20.0,
+          "tol": 20.0,
+          "unit": "mm",
+          "source": "Wrist annotation of an unsuccessful pinch. Height cutoff is an engineering guard.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        }
+      ],
+      "dynamics": 1.0
+    },
+    "red_right": {
+      "weight": 2.0,
+      "reasons": [
+        "flexible watch"
+      ],
+      "contact": 1.0,
+      "interaction": 0.9889297246719561,
+      "response": 0.9889297246719561,
+      "observed": [
+        [
+          "R-6-case",
+          1137.0
+        ]
+      ],
+      "probes": [
+        {
+          "id": "red_right_wrong_pinch_ms",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "max",
+          "value": 0.0,
+          "target": 0.0,
+          "tol": 50.0,
+          "unit": "ms",
+          "source": "Longest bilateral pinch of a different object during the annotated event.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "red_right_released",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "min",
+          "value": 1,
+          "target": 1.0,
+          "tol": 0.5,
+          "unit": "binary",
+          "source": "No contact with the target after the annotated release.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "red_right_surface_error",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "max",
+          "value": 0.08990222520978969,
+          "target": 1.0,
+          "tol": 1.0,
+          "unit": "mm",
+          "source": "Worst P95 case and fingertip witness distance to the original mesh triangles.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "red_right_two_pad_duty",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.85,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "Simultaneous positive pad impulses on the intended case or band over the carry.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "red_right_opposed",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.8,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "Paired contact witnesses across the closure axis, with opposing measured solver normals.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "red_right_opposed_normals",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.8,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "Fraction with normal dot product below -0.5 among dual contacts with valid normals.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "red_right_dropout",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "max",
+          "value": 0.0,
+          "target": 50.0,
+          "tol": 50.0,
+          "unit": "ms",
+          "source": "Longest gap in bilateral support of the correct part during carry.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "red_right_lift",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "min",
+          "value": 301.48189328610897,
+          "target": 25.0,
+          "tol": 20.0,
+          "unit": "mm",
+          "source": "Minimum case lift for transport.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "red_right_carry_width",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "abs",
+          "value": 34.81136643232524,
+          "target": 36.77919715940953,
+          "tol": 6.0,
+          "unit": "mm",
+          "source": "Recorded follower opening as a proxy for inter-pad clearance.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9028811440559891,
+          "within": true
+        },
+        {
+          "id": "red_right_carry_height",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "abs",
+          "value": 301.48189328610897,
+          "target": 299.7249224905001,
+          "tol": 35.0,
+          "unit": "mm",
+          "source": "Follower TCP rise is a proxy for object lift under a case grasp.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9974863779916151,
+          "within": true
+        },
+        {
+          "id": "red_right_bin_retention",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 1.0,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "All nine body centers in the correct bin over the last 80 intervals at 240 Hz.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "red_right_end_span",
+          "stage": "red_right",
+          "object": "red_band_watch",
+          "kind": "max",
+          "value": 78.3083929146425,
+          "target": 50.0,
+          "tol": 30.0,
+          "unit": "mm",
+          "source": "Existing visual shape class. Black stays extended, red and yellow fold. Limits approximate the class.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.5289869852287132,
+          "within": false
+        }
+      ],
+      "dynamics": 0.853261982087816
+    },
+    "yellow_left": {
+      "weight": 2.0,
+      "reasons": [
+        "flexible watch"
+      ],
+      "contact": 1.0,
+      "interaction": 0.978552256944967,
+      "response": 0.978552256944967,
+      "observed": [
+        [
+          "L-7-case",
+          1171.0
+        ]
+      ],
+      "probes": [
+        {
+          "id": "yellow_left_wrong_pinch_ms",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "max",
+          "value": 0.0,
+          "target": 0.0,
+          "tol": 50.0,
+          "unit": "ms",
+          "source": "Longest bilateral pinch of a different object during the annotated event.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_released",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "min",
+          "value": 1,
+          "target": 1.0,
+          "tol": 0.5,
+          "unit": "binary",
+          "source": "No contact with the target after the annotated release.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_surface_error",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "max",
+          "value": 0.21905080127841198,
+          "target": 1.0,
+          "tol": 1.0,
+          "unit": "mm",
+          "source": "Worst P95 case and fingertip witness distance to the original mesh triangles.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_two_pad_duty",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.85,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "Simultaneous positive pad impulses on the intended case or band over the carry.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_opposed",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.8,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "Paired contact witnesses across the closure axis, with opposing measured solver normals.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_opposed_normals",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.8,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "Fraction with normal dot product below -0.5 among dual contacts with valid normals.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_dropout",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "max",
+          "value": 0.0,
+          "target": 50.0,
+          "tol": 50.0,
+          "unit": "ms",
+          "source": "Longest gap in bilateral support of the correct part during carry.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_lift",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "min",
+          "value": 312.90366081520915,
+          "target": 25.0,
+          "tol": 20.0,
+          "unit": "mm",
+          "source": "Minimum case lift for transport.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_carry_width",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "abs",
+          "value": 34.54933876187663,
+          "target": 37.434303116798404,
+          "tol": 6.0,
+          "unit": "mm",
+          "source": "Recorded follower opening as a proxy for inter-pad clearance.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.8122190352747073,
+          "within": true
+        },
+        {
+          "id": "yellow_left_carry_height",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "abs",
+          "value": 312.90366081520915,
+          "target": 310.36129752567086,
+          "tol": 35.0,
+          "unit": "mm",
+          "source": "Follower TCP rise is a proxy for object lift under a case grasp.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9947512772299952,
+          "within": true
+        },
+        {
+          "id": "yellow_left_bin_retention",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "min",
+          "value": 1.0,
+          "target": 1.0,
+          "tol": 0.2,
+          "unit": "fraction",
+          "source": "All nine body centers in the correct bin over the last 80 intervals at 240 Hz.",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "yellow_left_end_span",
+          "stage": "yellow_left",
+          "object": "yellow_band_watch",
+          "kind": "max",
+          "value": 72.38349490188344,
+          "target": 50.0,
+          "tol": 30.0,
+          "unit": "mm",
+          "source": "Existing visual shape class. Black stays extended, red and yellow fold. Limits approximate the class.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.6423887295037668,
+          "within": false
+        }
+      ],
+      "dynamics": 0.8729395150266942
+    }
+  },
+  "signature": "52ed1a2b13703fd0bd15594d1a5d2b09389e4926e8c5c95af9292e2b30feec5f",
+  "n_probes": 40,
+  "instrumented_stages": 4,
+  "probe_coverage": 1.0,
+  "diagnostics": {
+    "black_right": {
+      "dual_part_fraction": 1.0,
+      "opposed_fraction": 1.0,
+      "opposed_normal_fraction": 1.0,
+      "longest_dropout_ms": 0.0,
+      "peak_lift_mm": 299.8609784990549,
+      "other_pinch_ms": 0.0,
+      "post_release_clear": true,
+      "carry_width_mm": 41.10891211221876,
+      "surface_p95_mm": 0.16799289315888025,
+      "retained_fraction": 1.0,
+      "initial_span_mm": 224.75503087804896,
+      "end_span_mm": 209.94640384207943,
+      "minimum_span_after_release_mm": 196.51567997633916
+    },
+    "yellow_left_miss": {
+      "dual_part_fraction": 0.0,
+      "opposed_fraction": 0.0,
+      "opposed_normal_fraction": null,
+      "longest_dropout_ms": 433.3333333333333,
+      "peak_lift_mm": 0.025991350412368774,
+      "other_pinch_ms": 0.0,
+      "post_release_clear": true,
+      "carry_width_mm": 33.565813099594784,
+      "surface_p95_mm": 0.17040707437463573
+    },
+    "red_right": {
+      "dual_part_fraction": 1.0,
+      "opposed_fraction": 1.0,
+      "opposed_normal_fraction": 1.0,
+      "longest_dropout_ms": 0.0,
+      "peak_lift_mm": 301.48189328610897,
+      "other_pinch_ms": 0.0,
+      "post_release_clear": true,
+      "carry_width_mm": 34.81136643232524,
+      "surface_p95_mm": 0.08990222520978969,
+      "retained_fraction": 1.0,
+      "initial_span_mm": 214.78908974640288,
+      "end_span_mm": 78.3083929146425,
+      "minimum_span_after_release_mm": 75.34523962382508
+    },
+    "yellow_left": {
+      "dual_part_fraction": 1.0,
+      "opposed_fraction": 1.0,
+      "opposed_normal_fraction": 1.0,
+      "longest_dropout_ms": 0.0,
+      "peak_lift_mm": 312.90366081520915,
+      "other_pinch_ms": 0.0,
+      "post_release_clear": true,
+      "carry_width_mm": 34.54933876187663,
+      "surface_p95_mm": 0.21905080127841198,
+      "retained_fraction": 1.0,
+      "initial_span_mm": 214.7918339050692,
+      "end_span_mm": 72.38349490188344,
+      "minimum_span_after_release_mm": 69.05825347843214
+    }
+  }
+}

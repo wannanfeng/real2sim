@@ -1,0 +1,18 @@
+{
+  "id": "test-k2-ep173",
+  "episode": 173,
+  "settings": "47de92b408e67e8eefa5f9e577412d925ccfa537108671214c1352c6eba61111",
+  "solver": {
+    "request": "487c81ae194c00df2f07f183b827cbfbea8f0dc225fdd025f9434b6f896c780d",
+    "measurement": "48bd5aca7bb2626f9d69a2f4761bc96aaad75fbab9b779677687c3d173c1a99a",
+    "model": "47de92b408e67e8eefa5f9e577412d925ccfa537108671214c1352c6eba61111",
+    "traces": {
+      "config.json": "1ae0a880f2e7ddfa355654b606450adf17cd0ff3666fb1b388d9213a3a23a332",
+      "substeps.npz": "c63ff5d538e79e86c5b784e313a49555ae551203ad5bee759d13b8b441e56aab",
+      "construction.usdc": "7cd91f3f6a240140dc31f779c6c43bb6e2447e9ec59e7054cb9573e6e306a625",
+      "states.npz": "452bc9b57d73a5b74da1dcc37b70681ce9a0075deadbf4ad3f59a48d2059665e",
+      "switches.json": "52ea67ffc5c65de92cb0958a1f2f49522194c4d3028fcf85ef4da6c4ed1f1160"
+    },
+    "seconds": 15.0757
+  }
+}

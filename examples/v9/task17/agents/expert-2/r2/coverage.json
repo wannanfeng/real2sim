@@ -1,0 +1,117 @@
+{
+  "links": [
+    {
+      "parameter": "stiffness",
+      "window": "E159.2",
+      "stage": "press_2",
+      "object": "left",
+      "channel": "effort",
+      "measured": {
+        "j2_minus_j3_max_Nm": -8.9299,
+        "peak_frame": 158,
+        "range_Nm": 8.0924
+      },
+      "prior": "P.stiffness",
+      "prediction": "Retain 1050 N/m. All seven left presses should exceed 2.7 mm travel. The effort proxy cannot identify stiffness."
+    },
+    {
+      "parameter": "damping",
+      "window": "E159.6",
+      "stage": "press_6",
+      "object": "left",
+      "channel": "velocity",
+      "measured": {
+        "speed_rms_rad_s": 0.06174,
+        "max_abs_rad_s": 0.2627
+      },
+      "prior": "P.damping",
+      "prediction": "Retain 6.5 N s/m. Press 6 should reset below 0.8 mm and contact duration should remain below 602 ms."
+    },
+    {
+      "parameter": "base_mu",
+      "window": "E159.7",
+      "stage": "press_7",
+      "object": "left",
+      "channel": "action",
+      "measured": {
+        "leader_joint_change_rms_rad": 0.13301,
+        "grip_cmd_range_01": 0.0022,
+        "tracking_rms_rad": 0.03374
+      },
+      "prior": "P.base_mu",
+      "prediction": "Keep 1.85 to isolate mass sensitivity. Press 7 drift should fall below the previous 3.667 mm while retaining its trigger."
+    },
+    {
+      "parameter": "cap_mu",
+      "window": "E159.9",
+      "stage": "press_9",
+      "object": "middle",
+      "channel": "wrist",
+      "measured": {
+        "approach_mad_rgb8": 23.94,
+        "exit_mad_rgb8": 44.25,
+        "endpoint_change_pct": 68.08
+      },
+      "prior": "P.cap_mu",
+      "prediction": "Retain 0.5 because fixed grip friction can mask changes. The eccentric middle press should trigger with drift below 3 mm."
+    },
+    {
+      "parameter": "base_mass",
+      "window": "E159.6",
+      "stage": "press_6",
+      "object": "left",
+      "channel": "velocity",
+      "measured": {
+        "speed_rms_rad_s": 0.06174,
+        "max_abs_rad_s": 0.2627
+      },
+      "prior": "P.base_mass",
+      "prediction": "Increasing base mass to 0.4 kg should reduce press 6 drift below 3 mm and tilt below 4 degrees. Check press 3 for increased tilt."
+    },
+    {
+      "parameter": "cap_mass",
+      "window": "E159.4",
+      "stage": "press_4",
+      "object": "left",
+      "channel": "raw",
+      "measured": {
+        "n": 355,
+        "max_gap_ms": 11.655,
+        "joint_interp_rms_rad": 0.0,
+        "max_abs_rad_s": 0.3297,
+        "effort_peak_Nm": -8.8068,
+        "effort_peak_s": 6.813119,
+        "peak_shift_ms": -20.215
+      },
+      "prior": "P.cap_mass",
+      "prediction": "Retain 0.023 kg. Preload remains 0.5775 N against approximately 0.226 N cap weight. All resets should remain below 0.8 mm."
+    }
+  ],
+  "used": [
+    "action",
+    "depth",
+    "effort",
+    "raw",
+    "rgb",
+    "state",
+    "velocity",
+    "wrist"
+  ],
+  "deferred": [],
+  "evidence_sha256": "afe636beab04be19dceec4afdeddbabd4dc09c91aef57cf10f36169abd24a5eb",
+  "scope": "References verified. Model attention and causal explanations are not directly observable.",
+  "prior_checks": [
+    {
+      "warnings": [
+        "base_mass near registered limit",
+        "Cap-to-pad friction dominated by pad setting"
+      ],
+      "diagnostics": {
+        "preload_N": 0.5775,
+        "spring_at_trigger_N": 3.4125,
+        "weight_N": 0.22563,
+        "effective_cap_pad_mu": 1.32
+      }
+    }
+  ]
+}

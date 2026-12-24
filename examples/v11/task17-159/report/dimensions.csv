@@ -1,0 +1,2 @@
+id,episode,split,owner,geometry,initial,contact,motion,dynamics,physical,goal,coverage,physical_status,initial_status,physical_coverage,initial_coverage,independent,position_max_mm,rotation_max_deg
+strict-ep159,159,replay,registered,1.0,0.9285256139754756,0.975517902536235,0.9994831242797859,0.8265485416025995,,1.0,0.8500000000000001,unverified,registered,0.0,1.0,False,0.7799409308548697,0.5088214627424309

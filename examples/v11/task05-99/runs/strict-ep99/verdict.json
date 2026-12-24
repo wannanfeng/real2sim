@@ -1,0 +1,727 @@
+{
+  "version": "CRF-v3.1",
+  "score": 0.11091482368384614,
+  "weights": {
+    "geometry": 0.1,
+    "initial": 0.1,
+    "contact": 0.2,
+    "motion": 0.2,
+    "dynamics": 0.2,
+    "physical": 0.15,
+    "goal": 0.05
+  },
+  "parts": {
+    "geometry": 1.0,
+    "initial": 0.9313660825667684,
+    "contact": 0.375,
+    "motion": 0.593736582155601,
+    "dynamics": 0.2664938222512565,
+    "physical": null,
+    "goal": 0.0
+  },
+  "accepted": false,
+  "status": "provisional",
+  "failed": [
+    "white_suspended",
+    "pink_suspended",
+    "contact/rack_grasp",
+    "rack_grasp_valid",
+    "contact/rack_carry",
+    "rack_carry_valid",
+    "rack_place_valid",
+    "white_thread_valid",
+    "contact/white_release",
+    "white_release_valid",
+    "pink_thread_valid",
+    "contact/pink_release",
+    "pink_release_valid",
+    "dynamics/rack_turn_deg",
+    "dynamics/rack_recovery_deg",
+    "dynamics/swing_span_1",
+    "dynamics/swing_span_2",
+    "dynamics/swing_span_3",
+    "dynamics/swing_cycles",
+    "dynamics/rack_pinch_fraction",
+    "dynamics/white_suspension_fraction",
+    "dynamics/pink_suspension_fraction",
+    "dynamics/rack_onset",
+    "dynamics/swing_peak_1",
+    "dynamics/swing_peak_2",
+    "dynamics/swing_peak_3"
+  ],
+  "missing": [],
+  "invalid": [],
+  "reference_supported": true,
+  "legacy_score": 0.5791666666666667,
+  "legacy_physical_pass": false,
+  "contact_f1": 0.6666666666666666,
+  "response": 0.1875,
+  "stages": {
+    "rack_approach": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 1.0,
+      "response": 1.0,
+      "observed": [],
+      "probes": []
+    },
+    "rack_grasp": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 0.0,
+      "interaction": 0.0,
+      "response": 0.0,
+      "observed": [],
+      "probes": [
+        {
+          "id": "rack_pinch_fraction",
+          "stage": "rack_grasp",
+          "object": "rack",
+          "kind": "min",
+          "value": 0.5243055555555556,
+          "target": 0.85,
+          "tol": 0.15,
+          "unit": "1",
+          "source": "Simultaneous bilateral contact fraction over frames 123-140",
+          "origin": "guard",
+          "required": true,
+          "credit": 0.04305376840137675,
+          "within": false
+        }
+      ],
+      "dynamics": 0.04305376840137675
+    },
+    "rack_carry": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 0.0,
+      "interaction": 0.0,
+      "response": 0.0,
+      "observed": [],
+      "probes": []
+    },
+    "rack_place": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 0.0,
+      "response": 0.0,
+      "observed": [],
+      "probes": []
+    },
+    "white_grasp": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 1.0,
+      "response": 1.0,
+      "observed": [
+        [
+          "white_mug_bilateral",
+          415.5
+        ]
+      ],
+      "probes": [
+        {
+          "id": "white_pinch_fraction",
+          "stage": "white_grasp",
+          "object": "white_mug",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.85,
+          "tol": 0.15,
+          "unit": "1",
+          "source": "Simultaneous bilateral contact fraction over frames 426-440",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        }
+      ],
+      "dynamics": 1.0
+    },
+    "white_carry": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 1.0,
+      "response": 1.0,
+      "observed": [
+        [
+          "white_mug_bilateral",
+          485.0
+        ]
+      ],
+      "probes": []
+    },
+    "white_thread": {
+      "weight": 2.0,
+      "reasons": [
+        "threading or free support"
+      ],
+      "contact": 1.0,
+      "interaction": 0.0,
+      "response": 0.0,
+      "observed": [
+        [
+          "white_mug_bilateral",
+          551.5
+        ]
+      ],
+      "probes": [
+        {
+          "id": "rack_turn_deg",
+          "stage": "white_thread",
+          "object": "rack",
+          "kind": "abs",
+          "value": 0.0,
+          "target": -18.576460963991565,
+          "tol": 5,
+          "unit": "deg",
+          "source": "Observed overhead peg angle, checked against the right wrist wood grain",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.00522101214575565,
+          "within": false
+        },
+        {
+          "id": "rack_onset",
+          "stage": "white_thread",
+          "object": "rack",
+          "kind": "abs",
+          "value": null,
+          "target": 534,
+          "tol": 4,
+          "unit": "frame",
+          "source": "Observed overhead peg angle, checked against the right wrist wood grain",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.0,
+          "within": false
+        },
+        {
+          "id": "disk_center",
+          "stage": "white_thread",
+          "object": "rack",
+          "kind": "abs",
+          "value": 1.1687277163601886,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "px",
+          "source": "Right-wrist disk center from RGB versus projected base top, frames 529-579",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.9927646472098356,
+          "within": true
+        },
+        {
+          "id": "disk_excursion",
+          "stage": "white_thread",
+          "object": "rack",
+          "kind": "abs",
+          "value": 0.42222497542923576,
+          "target": 1.603492235989123,
+          "tol": 4.0,
+          "unit": "px",
+          "source": "Right-wrist disk center from RGB versus projected base top, frames 529-579",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.9924514769283576,
+          "within": true
+        }
+      ],
+      "dynamics": 0.2985655704425923
+    },
+    "white_release": {
+      "weight": 2.0,
+      "reasons": [
+        "threading or free support"
+      ],
+      "contact": 0.0,
+      "interaction": 0.0,
+      "response": 0.0,
+      "observed": [],
+      "probes": [
+        {
+          "id": "rack_recovery_deg",
+          "stage": "white_release",
+          "object": "rack",
+          "kind": "abs",
+          "value": 0.0,
+          "target": 8.871060479923472,
+          "tol": 5,
+          "unit": "deg",
+          "source": "Observed overhead peg angle, checked against the right wrist wood grain",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.09166890401340737,
+          "within": false
+        },
+        {
+          "id": "swing_peak_1",
+          "stage": "white_release",
+          "object": "white_mug",
+          "kind": "abs",
+          "value": null,
+          "target": 585,
+          "tol": 4.0,
+          "unit": "frame",
+          "source": "Relative projected white foot versus overhead spot. Photometric proxy.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.0,
+          "within": false
+        },
+        {
+          "id": "swing_span_1",
+          "stage": "white_release",
+          "object": "white_mug",
+          "kind": "abs",
+          "value": 8.760538886691023,
+          "target": 23.995409678575413,
+          "tol": 7.198622903572624,
+          "unit": "px",
+          "source": "Relative projected white foot versus overhead spot. Photometric proxy.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.04748062349252717,
+          "within": false
+        },
+        {
+          "id": "swing_peak_2",
+          "stage": "white_release",
+          "object": "white_mug",
+          "kind": "abs",
+          "value": null,
+          "target": 613,
+          "tol": 4.0,
+          "unit": "frame",
+          "source": "Relative projected white foot versus overhead spot. Photometric proxy.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.0,
+          "within": false
+        },
+        {
+          "id": "swing_span_2",
+          "stage": "white_release",
+          "object": "white_mug",
+          "kind": "abs",
+          "value": 0.22962091489694103,
+          "target": 13.567376984490608,
+          "tol": 4.0702130953471825,
+          "unit": "px",
+          "source": "Relative projected white foot versus overhead spot. Photometric proxy.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.008597800921320392,
+          "within": false
+        },
+        {
+          "id": "swing_peak_3",
+          "stage": "white_release",
+          "object": "white_mug",
+          "kind": "abs",
+          "value": null,
+          "target": 640,
+          "tol": 4.0,
+          "unit": "frame",
+          "source": "Relative projected white foot versus overhead spot. Photometric proxy.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.0,
+          "within": false
+        },
+        {
+          "id": "swing_span_3",
+          "stage": "white_release",
+          "object": "white_mug",
+          "kind": "abs",
+          "value": 0.0,
+          "target": 7.745614450412319,
+          "tol": 4.0,
+          "unit": "px",
+          "source": "Relative projected white foot versus overhead spot. Photometric proxy.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.0664013170520223,
+          "within": false
+        },
+        {
+          "id": "swing_cycles",
+          "stage": "white_release",
+          "object": "white_mug",
+          "kind": "min",
+          "value": 0,
+          "target": 3,
+          "tol": 1,
+          "unit": "count",
+          "source": "Relative projected white foot versus overhead spot. Photometric proxy.",
+          "origin": "proxy",
+          "required": true,
+          "credit": 0.012195121951219513,
+          "within": false
+        },
+        {
+          "id": "swing_projection_rmse",
+          "stage": "white_release",
+          "object": "white_mug",
+          "kind": "abs",
+          "value": 4.292587672382034,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "px",
+          "source": "Relative projected white foot versus overhead spot. Photometric proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.42987001459662655,
+          "within": false
+        },
+        {
+          "id": "white_rest",
+          "stage": "white_release",
+          "object": "white_mug",
+          "kind": "max",
+          "value": 0.0,
+          "target": 3.0,
+          "tol": 2.0,
+          "unit": "px",
+          "source": "Relative projected white foot versus overhead spot. Photometric proxy. F710-759",
+          "origin": "proxy",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "white_suspension_fraction",
+          "stage": "white_release",
+          "object": "white_mug",
+          "kind": "min",
+          "value": 0.0,
+          "target": 1.0,
+          "tol": 0.05,
+          "unit": "1",
+          "source": "Correct aperture and handle witness without disk, pad or table support",
+          "origin": "guard",
+          "required": true,
+          "credit": 6.249960937744139e-06,
+          "within": false
+        }
+      ],
+      "dynamics": 0.09033927447207606
+    },
+    "pink_grasp": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 1.0,
+      "response": 1.0,
+      "observed": [
+        [
+          "pink_mug_bilateral",
+          697.5
+        ]
+      ],
+      "probes": [
+        {
+          "id": "pink_pinch_fraction",
+          "stage": "pink_grasp",
+          "object": "pink_mug",
+          "kind": "min",
+          "value": 1.0,
+          "target": 0.85,
+          "tol": 0.15,
+          "unit": "1",
+          "source": "Simultaneous bilateral contact fraction over frames 735-744",
+          "origin": "guard",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        }
+      ],
+      "dynamics": 1.0
+    },
+    "pink_carry": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 1.0,
+      "interaction": 1.0,
+      "response": 1.0,
+      "observed": [
+        [
+          "pink_mug_bilateral",
+          794.0
+        ]
+      ],
+      "probes": []
+    },
+    "pink_thread": {
+      "weight": 2.0,
+      "reasons": [
+        "threading or free support"
+      ],
+      "contact": 1.0,
+      "interaction": 0.0,
+      "response": 0.0,
+      "observed": [
+        [
+          "pink_mug_bilateral",
+          878.0
+        ]
+      ],
+      "probes": []
+    },
+    "pink_release": {
+      "weight": 2.0,
+      "reasons": [
+        "threading or free support"
+      ],
+      "contact": 0.0,
+      "interaction": 0.0,
+      "response": 0.0,
+      "observed": [],
+      "probes": [
+        {
+          "id": "pink_rest_u",
+          "stage": "pink_release",
+          "object": "pink_mug",
+          "kind": "max",
+          "value": 4.613975562506312e-05,
+          "target": 3.0,
+          "tol": 2.0,
+          "unit": "px",
+          "source": "F955-983 overhead pink inner rim span compared with a 3 px visibility limit",
+          "origin": "proxy",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "pink_rest_v",
+          "stage": "pink_release",
+          "object": "pink_mug",
+          "kind": "max",
+          "value": 6.236530765590942e-06,
+          "target": 3.0,
+          "tol": 2.0,
+          "unit": "px",
+          "source": "F955-983 overhead pink inner rim span compared with a 3 px visibility limit",
+          "origin": "proxy",
+          "required": true,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "pink_suspension_fraction",
+          "stage": "pink_release",
+          "object": "pink_mug",
+          "kind": "min",
+          "value": 0.0,
+          "target": 1.0,
+          "tol": 0.05,
+          "unit": "1",
+          "source": "Correct aperture and handle witness without disk, pad or table support",
+          "origin": "guard",
+          "required": true,
+          "credit": 6.249960937744139e-06,
+          "within": false
+        }
+      ],
+      "dynamics": 0.4000037499765626
+    }
+  },
+  "signature": "69b61cca033076b63eb871c544dfa0415f86d2f20871819054f44db30a813ec6",
+  "n_probes": 21,
+  "instrumented_stages": 6,
+  "probe_coverage": 0.8095238095238095,
+  "uncapped_score": 0.22635678302825743,
+  "v2_score": 0.3578452200623365,
+  "v2_status": "invalid",
+  "v2_accepted": false,
+  "effective_weights": {
+    "geometry": 0.11764705882352941,
+    "initial": 0.11764705882352941,
+    "contact": 0.23529411764705882,
+    "motion": 0.23529411764705882,
+    "dynamics": 0.23529411764705882,
+    "physical": 0.0,
+    "goal": 0.058823529411764705
+  },
+  "coverage": 0.8500000000000001,
+  "strict_verified": true,
+  "initial_validation": {
+    "status": "registered",
+    "coverage": 1.0,
+    "independent": false,
+    "source": "Post-settle PhysX vs registered object layout. Same initialization source, not independent ground truth.",
+    "position_max_mm": 0.4631510955837674,
+    "rotation_max_deg": 0.7521871897146817
+  },
+  "strict": {
+    "verified": true,
+    "source": "observation.state",
+    "episode": 99,
+    "obs_sha256": "a2ae3f97db45fddb56f1a6acc7606c4e2e9e6951074996f811327baf22f5aee3",
+    "commands_sha256": "9367c301db23124372a8f27ade9392e52a9565e18cdaec1689bbceb44d2b6ee9",
+    "state_sha256": "dfc48687dd3472bb9c993b8f21e838097974ba9e96b2c5865a363e728fc1d59f",
+    "frames": 984,
+    "substeps": 15728,
+    "hz": 480,
+    "dynamic_object_bodies": 3,
+    "max_joint_error_rad": 0.0,
+    "max_grip_error": 0.0,
+    "max_tcp_error_mm": 0.0,
+    "max_driver_error_mm": 0.0,
+    "max_pad_error_mm": 8.429369702178807e-05,
+    "max_rotation_deg": 2.086071183759177e-05,
+    "hold_frames": 0,
+    "interpolation": "linear joint space"
+  },
+  "initial": {
+    "verified": true,
+    "independent": false,
+    "position_max_mm": 0.4631510955837674,
+    "rotation_max_deg": 0.7521871897146817,
+    "bodies": [
+      0,
+      1,
+      2
+    ],
+    "position_mm": [
+      0.35000112276034995,
+      0.3851911584337627,
+      0.4631510955837674
+    ],
+    "rotation_deg": [
+      4.519968252419128e-06,
+      0.7521871897146817,
+      0.3710414481566595
+    ],
+    "source": "Post-settle PhysX vs registered object layout. Same initialization source, not independent ground truth."
+  },
+  "physical_validation": {
+    "status": "unverified",
+    "independent": false,
+    "coverage": 0.0,
+    "observed": 0,
+    "expected": 0,
+    "credits": {},
+    "missing": []
+  },
+  "source_issues": [],
+  "caps": {
+    "unverified_physical": 0.9,
+    "missed_grasp": 0.49,
+    "failed_interaction": 0.69
+  },
+  "critical_failures": [
+    "contact/rack_grasp",
+    "rack_grasp_valid",
+    "contact/rack_carry",
+    "rack_carry_valid",
+    "rack_place_valid",
+    "white_thread_valid",
+    "contact/white_release",
+    "white_release_valid",
+    "pink_thread_valid",
+    "contact/pink_release",
+    "pink_release_valid",
+    "dynamics/rack_pinch_fraction"
+  ],
+  "conditional_missing": [
+    "dynamics/rack_onset",
+    "dynamics/swing_peak_1",
+    "dynamics/swing_peak_2",
+    "dynamics/swing_peak_3"
+  ],
+  "protection": 0.999973164311202,
+  "diagnostics": {
+    "rack": {
+      "bilateral_fraction": 0.5243055555555556,
+      "final_pad_frame": 139.375,
+      "max_lift_mm": 0.19081143998263173,
+      "end_xyz_mm": [
+        876.7218627929688,
+        440.6047668457031,
+        15.999999046325684
+      ],
+      "center_error_mm": 316.06882179373457,
+      "onset_observed": false,
+      "disk_shift_real_px": [
+        -0.3917941769909362,
+        -0.700052175275556
+      ],
+      "disk_shift_sim_px": [
+        -0.05391260306885215,
+        0.4187688635829545
+      ],
+      "yaw_real_deg": -18.576460963991565,
+      "yaw_sim_deg": 0.0
+    },
+    "white_mug": {
+      "bilateral_fraction": 1.0,
+      "final_pad_frame": 576.75,
+      "max_lift_mm": 86.99999659061228,
+      "end_xyz_mm": [
+        607.1222534179688,
+        365.7423095703125,
+        44.03561782836914
+      ],
+      "peg": 1,
+      "supported_fraction": 0.0,
+      "carry_pinch_fraction": 1.0,
+      "handle_first_frame": null,
+      "handle_impulse_Ns": 0.0,
+      "sustained_to_final_sample": false,
+      "real_span_px": [
+        23.995409678575413,
+        13.567376984490608,
+        7.745614450412319,
+        5.158501552492254
+      ],
+      "sim_span_px": [
+        8.760538886691023,
+        0.22962091489694103,
+        0.0,
+        0.0
+      ],
+      "peak_observed": [
+        false,
+        false,
+        false
+      ]
+    },
+    "pink_mug": {
+      "bilateral_fraction": 1.0,
+      "final_pad_frame": 919.875,
+      "max_lift_mm": 309.84561522741404,
+      "end_xyz_mm": [
+        554.798828125,
+        246.52000427246094,
+        16.107421875
+      ],
+      "peg": 5,
+      "supported_fraction": 0.0,
+      "carry_pinch_fraction": 1.0,
+      "handle_first_frame": null,
+      "handle_impulse_Ns": 0.0,
+      "sustained_to_final_sample": false,
+      "real_rim_span_px": [
+        1.047738146949598,
+        0.7623791599585275
+      ],
+      "sim_rim_span_px": [
+        4.613975562506312e-05,
+        6.236530765590942e-06
+      ]
+    }
+  },
+  "physical_readback": {
+    "rack_mass": 0.2029999941587448,
+    "mug_mass": 0.04600000008940697,
+    "rack_mu": 0.8500000238418579,
+    "mug_mu": 0.5199999809265137,
+    "table_mu": 0.8500000238418579
+  }
+}

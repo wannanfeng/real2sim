@@ -1,0 +1,9 @@
+{"time": 1798048309.9250424, "event": "physical_trials", "ids": ["nominal-ep99"]}
+{"time": 1798048366.0888553, "event": "agent_round", "role": "expert", "round": 1, "scope": {"expert-1": [99]}}
+{"time": 1798048389.2711358, "event": "physical_trials", "ids": ["expert-1-r1-m1-ep99", "expert-1-r1-m2-ep99"]}
+{"time": 1798048493.199193, "event": "agent_round", "role": "expert", "round": 2, "scope": {"expert-1": [99]}}
+{"time": 1798048518.2511878, "event": "physical_trials", "ids": ["expert-1-r2-m1-ep99"]}
+{"time": 1798048572.049993, "event": "selected", "agent": "expert-1", "passed": 0, "index": 0}
+{"time": 1798048573.5264277, "event": "frozen", "receipt": "27ff31ea4418ac72745c90c4dacd44ad3c0e1e7369c17d564e1b84ede56d728c"}
+{"time": 1798048573.5997734, "event": "physical_trials", "ids": ["repeat-k1-ep99", "friction-k1-ep99"]}
+{"time": 1798048682.9795258, "event": "completed", "n": 6}

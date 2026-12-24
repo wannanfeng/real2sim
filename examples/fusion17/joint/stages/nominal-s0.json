@@ -1,0 +1,193 @@
+{
+  "jobs": [
+    {
+      "id": "nominal-ep161",
+      "episode": 161,
+      "model": {
+        "stiffness": 1050.0,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "control": "direct",
+      "visual": false
+    },
+    {
+      "id": "nominal-ep173",
+      "episode": 173,
+      "model": {
+        "stiffness": 1050.0,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "control": "direct",
+      "visual": false
+    }
+  ],
+  "records": [
+    {
+      "id": "nominal-ep161",
+      "episode": 161,
+      "control": "direct",
+      "model_sha256": "a66e3fa0fc8319e2af0dbe5beaac8d4b21687d2a546ce2441893db26b3e93eab",
+      "score_sha256": "a510f7017b08416047e34987a0166be3d1afa0807d6e1bd4a13775e411ef5dcd",
+      "observation_sha256": "2f4c2ca43632b5bb43a123e5cf15b112ca4b4a92d2e007883b88a784a480c7f5",
+      "elapsed_s": 8.51835860684514
+    },
+    {
+      "id": "nominal-ep173",
+      "episode": 173,
+      "control": "direct",
+      "model_sha256": "a66e3fa0fc8319e2af0dbe5beaac8d4b21687d2a546ce2441893db26b3e93eab",
+      "score_sha256": "4017dcdebb2c6f9da30cae51ef1c46134b62d01336bdb08d0f660d68f2368d2e",
+      "observation_sha256": "f63025b4669e7e9a784df384fb73f59f0302a62e32345ee74a5eaa486ba24384",
+      "elapsed_s": 9.354318214580417
+    }
+  ],
+  "rows": [
+    {
+      "id": "nominal-ep161",
+      "episode": 161,
+      "control": "direct",
+      "error": null,
+      "score": 83.72089799427354,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "max_base_drift_mm",
+        "sequence",
+        "contact/press_5",
+        "press_5_triggers",
+        "contact/press_6",
+        "press_6_triggers"
+      ],
+      "contact_f1": 0.8461538461538461,
+      "response": 0.8461538461538461,
+      "base_drift_mm": 87.95668221325607,
+      "issued": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "observed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "simulated": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "command_sha256": "41ebd697042911075cb41b696d90db05ff9bfae44655fd93746274cdb93f5c59",
+      "tcp_peak_mm": 72.46133738121051,
+      "tcp_rms_mm": 20.664260610177642,
+      "outcome_sha256": "a510f7017b08416047e34987a0166be3d1afa0807d6e1bd4a13775e411ef5dcd",
+      "seconds": 8.51835860684514
+    },
+    {
+      "id": "nominal-ep173",
+      "episode": 173,
+      "control": "direct",
+      "error": null,
+      "score": 78.48965709806056,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "max_base_drift_mm",
+        "sequence",
+        "press_7_triggers",
+        "contact/press_8",
+        "press_8_triggers",
+        "contact/press_10",
+        "press_10_triggers"
+      ],
+      "contact_f1": 0.8333333333333334,
+      "response": 0.75,
+      "base_drift_mm": 41.745495211882734,
+      "issued": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "command_sha256": "6e7511e65f6434a29f7110f68cc49a86eea29df600c27762356c67f285ac39bc",
+      "tcp_peak_mm": 46.74787736881472,
+      "tcp_rms_mm": 17.139729071462714,
+      "outcome_sha256": "4017dcdebb2c6f9da30cae51ef1c46134b62d01336bdb08d0f660d68f2368d2e",
+      "seconds": 9.354318214580417
+    }
+  ]
+}

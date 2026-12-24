@@ -1,0 +1,252 @@
+{
+  "jobs": [
+    {
+      "id": "base-ep161",
+      "episode": 161,
+      "model": {},
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "base-ep159",
+      "episode": 159,
+      "model": {},
+      "control": "replay",
+      "visual": false
+    },
+    {
+      "id": "base-ep173",
+      "episode": 173,
+      "model": {},
+      "control": "replay",
+      "visual": false
+    }
+  ],
+  "records": [
+    {
+      "id": "base-ep161",
+      "episode": 161,
+      "control": "replay",
+      "model_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "score_sha256": "01542389b06eff36de583317a64bc3d9bd5ad9e0c845c8050958c7d5fbdd0a57",
+      "observation_sha256": "974996db5ca9e40fb27766eb974d06d4431990ea9c83fc34932c1466fa1b1473",
+      "elapsed_s": 11.385283757001162
+    },
+    {
+      "id": "base-ep159",
+      "episode": 159,
+      "control": "replay",
+      "model_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "score_sha256": "fedf0297e2595a448cf81c5eafbd112cd6d4f0e38e168e2697d45d2c13f8a513",
+      "observation_sha256": "372810e69d8b6f16aa008038af93142a72d02788b248fe69842c25beb0668334",
+      "elapsed_s": 5.984101343899965
+    },
+    {
+      "id": "base-ep173",
+      "episode": 173,
+      "control": "replay",
+      "model_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "score_sha256": "efd6a1dfbdf7e9897c7d15a0e9d45e53130e766b01bc8811fd039a0f85a6f178",
+      "observation_sha256": "89ee3c862173f4d19ae843261ab0146b9bd42e1265325670502332a0d0dfb13f",
+      "elapsed_s": 10.396388726308942
+    }
+  ],
+  "rows": [
+    {
+      "id": "base-ep161",
+      "episode": 161,
+      "control": "replay",
+      "error": null,
+      "score": 82.88436055809582,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "max_base_drift_mm",
+        "sequence",
+        "press_1_triggers",
+        "contact/press_5",
+        "press_6_triggers"
+      ],
+      "contact_f1": 0.9743589743589743,
+      "response": 0.8461538461538461,
+      "base_drift_mm": 4.481888479347656,
+      "issued": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "observed": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "simulated": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "command_sha256": "7ab02d5bc63298576d745b66d95b4e3b105d7b741b2e9a8bc68b19b3f2a2c32c",
+      "tcp_peak_mm": 11.000000000000231,
+      "tcp_rms_mm": 3.8662373315919774,
+      "outcome_sha256": "01542389b06eff36de583317a64bc3d9bd5ad9e0c845c8050958c7d5fbdd0a57",
+      "seconds": 11.385283757001162
+    },
+    {
+      "id": "base-ep159",
+      "episode": 159,
+      "control": "replay",
+      "error": null,
+      "score": 97.76015663656199,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "max_base_drift_mm"
+      ],
+      "contact_f1": 1.0,
+      "response": 1.0,
+      "base_drift_mm": 12.357548573723541,
+      "issued": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "command_sha256": "0f6d708d1ffe1c663eb77cc815d4d2f57bd96ec49404e16c922735ef5bad537a",
+      "tcp_peak_mm": 11.000000000000204,
+      "tcp_rms_mm": 3.3179655218701716,
+      "outcome_sha256": "fedf0297e2595a448cf81c5eafbd112cd6d4f0e38e168e2697d45d2c13f8a513",
+      "seconds": 5.984101343899965
+    },
+    {
+      "id": "base-ep173",
+      "episode": 173,
+      "control": "replay",
+      "error": null,
+      "score": 75.45361031395917,
+      "physical_pass": false,
+      "accepted": false,
+      "source_complete": true,
+      "coverage": 1.0,
+      "invalid": [],
+      "failed": [
+        "sequence",
+        "press_5_triggers",
+        "contact/press_7",
+        "press_7_triggers",
+        "contact/press_8",
+        "press_8_triggers",
+        "press_10_triggers"
+      ],
+      "contact_f1": 0.8333333333333334,
+      "response": 0.6666666666666666,
+      "base_drift_mm": 1.1119110979955646,
+      "issued": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "simulated": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "command_sha256": "1ac15ea2662ba6e91d4f8a8cd87117c40baa4a5e62a1ed3510d7705b77c2df08",
+      "tcp_peak_mm": 11.000000000000288,
+      "tcp_rms_mm": 2.5119434883807252,
+      "outcome_sha256": "efd6a1dfbdf7e9897c7d15a0e9d45e53130e766b01bc8811fd039a0f85a6f178",
+      "seconds": 10.396388726308942
+    }
+  ]
+}

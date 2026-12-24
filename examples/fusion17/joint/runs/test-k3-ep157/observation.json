@@ -1,0 +1,338 @@
+{
+  "case": "17-157",
+  "values": {
+    "sequence": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "max_base_drift_mm": 0.8221009247524028,
+    "max_digit_drift_mm": 0.0002269911309366461,
+    "max_tilt_deg": 1.8373541952990493,
+    "reset_after_each": true,
+    "outside_pad_events": 0,
+    "press_1_triggers": [
+      0
+    ],
+    "press_1_other_stroke_mm": 0.0028184469622214844,
+    "press_2_triggers": [
+      0
+    ],
+    "press_2_other_stroke_mm": 0.0028184469622214844,
+    "press_3_triggers": [
+      0
+    ],
+    "press_3_other_stroke_mm": 0.0028184469622214844,
+    "press_4_triggers": [],
+    "press_4_other_stroke_mm": 0.0028184469622214844,
+    "press_5_triggers": [
+      0
+    ],
+    "press_5_other_stroke_mm": 0.0028184469622214844,
+    "press_6_triggers": [
+      0
+    ],
+    "press_6_other_stroke_mm": 0.0028184469622214844,
+    "press_7_triggers": [
+      0
+    ],
+    "press_7_other_stroke_mm": 0.0028184469622214844,
+    "press_8_triggers": [
+      0
+    ],
+    "press_8_other_stroke_mm": 0.0028184469622214844,
+    "press_9_triggers": [
+      0
+    ],
+    "press_9_other_stroke_mm": 0.0028184469622214844,
+    "press_10_triggers": [
+      2
+    ],
+    "press_10_other_stroke_mm": 0.0028185531303636293,
+    "press_11_triggers": [
+      1
+    ],
+    "press_11_other_stroke_mm": 0.02190224077998574,
+    "press_12_triggers": [
+      1
+    ],
+    "press_12_other_stroke_mm": 0.02190224077998574,
+    "press_13_triggers": [
+      1
+    ],
+    "press_13_other_stroke_mm": 0.02190224077998574,
+    "press_14_triggers": [
+      1
+    ],
+    "press_14_other_stroke_mm": 0.02190224077998574,
+    "press_15_triggers": [
+      1
+    ],
+    "press_15_other_stroke_mm": 0.02190224077998574,
+    "press_16_triggers": [
+      1
+    ],
+    "press_16_other_stroke_mm": 0.02190224077998574,
+    "press_17_triggers": [
+      1
+    ],
+    "press_17_other_stroke_mm": 0.02190224077998574,
+    "press_18_triggers": [
+      2
+    ],
+    "press_18_other_stroke_mm": 0.0028185531303636293,
+    "dynamic_bodies": true,
+    "active_colliders": true,
+    "static_table": true,
+    "joint_topology": true,
+    "slider_0_mm": 5.499999970197678,
+    "slider_1_mm": 5.499999970197678,
+    "slider_2_mm": 5.499999970197678,
+    "body_0_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_1_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_2_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_3_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_4_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_5_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ]
+  },
+  "events": {
+    "press_1": [
+      [
+        "L-left",
+        125.18813219697097
+      ]
+    ],
+    "press_2": [
+      [
+        "L-left",
+        156.4771306227758
+      ]
+    ],
+    "press_3": [
+      [
+        "L-left",
+        182.17743732472087
+      ]
+    ],
+    "press_4": [
+      [
+        "L-left",
+        209.43063102440925
+      ]
+    ],
+    "press_5": [
+      [
+        "L-left",
+        239.16293479649994
+      ]
+    ],
+    "press_6": [
+      [
+        "L-left",
+        266.3734251842476
+      ]
+    ],
+    "press_7": [
+      [
+        "L-left",
+        292.14011473194716
+      ]
+    ],
+    "press_8": [
+      [
+        "L-left",
+        317.30845352268
+      ]
+    ],
+    "press_9": [
+      [
+        "L-left",
+        345.1133212414221
+      ]
+    ],
+    "press_10": [
+      [
+        "R-confirm",
+        388.5015582466279
+      ]
+    ],
+    "press_11": [
+      [
+        "L-middle",
+        444.8619782589826
+      ]
+    ],
+    "press_12": [
+      [
+        "L-middle",
+        468.7726340673066
+      ]
+    ],
+    "press_13": [
+      [
+        "L-middle",
+        492.86987364604573
+      ]
+    ],
+    "press_14": [
+      [
+        "L-middle",
+        514.0623384517637
+      ]
+    ],
+    "press_15": [
+      [
+        "L-middle",
+        538.8086659539218
+      ]
+    ],
+    "press_16": [
+      [
+        "L-middle",
+        567.2940722595987
+      ]
+    ],
+    "press_17": [
+      [
+        "L-middle",
+        594.3084000621142
+      ]
+    ],
+    "press_18": [
+      [
+        "R-confirm",
+        635.0571114311603
+      ]
+    ]
+  },
+  "diagnostics": {
+    "hit_frames": [
+      [
+        120.625,
+        0
+      ],
+      [
+        151.375,
+        0
+      ],
+      [
+        178.875,
+        0
+      ],
+      [
+        234.75,
+        0
+      ],
+      [
+        261.5,
+        0
+      ],
+      [
+        287.25,
+        0
+      ],
+      [
+        311.375,
+        0
+      ],
+      [
+        342.0,
+        0
+      ],
+      [
+        384.875,
+        2
+      ],
+      [
+        441.375,
+        1
+      ],
+      [
+        464.0,
+        1
+      ],
+      [
+        488.625,
+        1
+      ],
+      [
+        508.75,
+        1
+      ],
+      [
+        533.375,
+        1
+      ],
+      [
+        562.0,
+        1
+      ],
+      [
+        589.25,
+        1
+      ],
+      [
+        631.125,
+        2
+      ]
+    ],
+    "peak_stroke_mm": [
+      5.5811090088116755,
+      5.587252400359944,
+      5.573365609039788
+    ],
+    "command_sha256": "3d17cb32765dfbc96b39515b711f20bf3c12a0b9fbd5c61f5b4199a84e5364b9",
+    "action_source": "direct",
+    "frames": 671,
+    "tcp_peak_mm": 76.51406237040794,
+    "tcp_rms_mm": 17.95992781436135,
+    "tcp_peak_deg": 10.341730623415124,
+    "edited_fraction_vs_follower": 1.0,
+    "max_gap_change_mm": 76.76481247991323,
+    "params_sha256": "355f3cf9bc82deedda3255f4924e652816b490b41e1d2761f1da03f0400139a2",
+    "obs_sha256": "f007a80353206fc140389d895882eddd41af505ac1ed2553e268554c28399052",
+    "source": {
+      "states.npz": "29029e8fff991123f4166db5d122c50c9ee379173213ce052c9b425a983509cc",
+      "substeps.npz": "5eea0493238e3deb374de86f50a54bff32f7dd493b4cc401e2f3a8a16c8e8e94",
+      "construction.usdc": "b846d6c1128806f09dc85e515ad2368bfcdee8f505b4d772df7a418a22e9c36b"
+    }
+  }
+}

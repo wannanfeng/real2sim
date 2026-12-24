@@ -1,0 +1,18 @@
+{
+  "id": "transfer-master-2-m2-ep161",
+  "episode": 161,
+  "settings": "47de92b408e67e8eefa5f9e577412d925ccfa537108671214c1352c6eba61111",
+  "solver": {
+    "request": "007a7b8a4df54b16d5499a576a0cb34417ee1f4bbc6270521db8b60cdcea5e6b",
+    "measurement": "7ad782dafd440d2322d1a30abc90bf8998f0d606cb59a71d532879159c0fce94",
+    "model": "47de92b408e67e8eefa5f9e577412d925ccfa537108671214c1352c6eba61111",
+    "traces": {
+      "config.json": "35acbc10f368e03df17e56118f515d31973d9d5097d1e0b933970d1f9a68de7a",
+      "substeps.npz": "9adf3eafa95c0c51701889d16b50ac26f53c52bff0cca0d676719bc749c617c1",
+      "construction.usdc": "db2781c359697f67258cd3f1ef796395cae2240f8f218f3efb278573ee685af5",
+      "states.npz": "5bb509fc76aa87952e9028b79453c429e6fdfce139ae12558d5aa97bc5fe8384",
+      "switches.json": "6df257818da96ee4a7c53d98ed3624e3cf16f3e11fd2647062edc6b3734eb5b5"
+    },
+    "seconds": 10.51
+  }
+}

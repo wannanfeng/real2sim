@@ -1,0 +1,218 @@
+{
+  "task": 17,
+  "episode": 170,
+  "isaac_sim": "5.0",
+  "mode": "loop --no-render",
+  "scope": "Same-server CPU PhysX regression. Source tree with separately provided assets. No scoring API or video export.",
+  "candidates": [
+    {
+      "recipe": {
+        "axis": "Z",
+        "blend": 0.5,
+        "fade_start_mm": 60,
+        "fade_end_mm": 115,
+        "limit_mm": 12.0
+      },
+      "sequence": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "checks": {
+        "checked": 39,
+        "mismatch": 1,
+        "unknown": 0
+      },
+      "accepted": false
+    },
+    {
+      "recipe": {
+        "axis": "Z",
+        "blend": 0.6,
+        "fade_start_mm": 60,
+        "fade_end_mm": 115,
+        "limit_mm": 11.0
+      },
+      "sequence": [
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "checks": {
+        "checked": 40,
+        "mismatch": 0,
+        "unknown": 0
+      },
+      "accepted": true
+    }
+  ],
+  "runs": {
+    "direct": {
+      "sequence": [
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "count_order_ok": true,
+      "fully_released": true,
+      "local_return_ok": false,
+      "ledger_counts": {
+        "checked": 25,
+        "mismatch": 10,
+        "unknown": 0
+      },
+      "max_tcp_error_mm": [
+        49.81894808229323,
+        65.98212611060954
+      ],
+      "peak_drift_mm": [
+        0.7624552845954895,
+        5.768372058868408,
+        20.664016723632812,
+        0.0001258325792150572,
+        0.0002047214366029948
+      ]
+    },
+    "measured": {
+      "sequence": [],
+      "count_order_ok": false,
+      "fully_released": true,
+      "local_return_ok": false,
+      "ledger_counts": {
+        "checked": 30,
+        "mismatch": 5,
+        "unknown": 0
+      },
+      "max_tcp_error_mm": [
+        0.0,
+        0.0
+      ],
+      "peak_drift_mm": [
+        0.0001258305856026709,
+        6.839960406068712e-05,
+        3.057346475543454e-05,
+        0.0001258325792150572,
+        0.0002047214366029948
+      ]
+    },
+    "candidate_00": {
+      "sequence": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "count_order_ok": false,
+      "fully_released": true,
+      "local_return_ok": true,
+      "ledger_counts": {
+        "checked": 39,
+        "mismatch": 1,
+        "unknown": 0
+      },
+      "max_tcp_error_mm": [
+        11.999999999999956,
+        12.000000000000066
+      ],
+      "peak_drift_mm": [
+        1.2703815698623657,
+        0.010920639149844646,
+        0.23732204735279083,
+        0.0001258325792150572,
+        0.0002047214366029948
+      ]
+    },
+    "final": {
+      "sequence": [
+        1,
+        1,
+        2,
+        0,
+        2
+      ],
+      "count_order_ok": true,
+      "fully_released": true,
+      "local_return_ok": true,
+      "ledger_counts": {
+        "checked": 40,
+        "mismatch": 0,
+        "unknown": 0
+      },
+      "max_tcp_error_mm": [
+        11.00000000000015,
+        11.00000000000015
+      ],
+      "peak_drift_mm": [
+        1.3001303672790527,
+        0.010205689817667007,
+        0.20006881654262543,
+        0.0001258325792150572,
+        0.0002047214366029948
+      ]
+    },
+    "skip": {
+      "sequence": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "count_order_ok": false,
+      "fully_released": true,
+      "local_return_ok": true,
+      "ledger_counts": {
+        "checked": 39,
+        "mismatch": 1,
+        "unknown": 0
+      },
+      "max_tcp_error_mm": [
+        11.00000000000015,
+        33.00000000000006
+      ],
+      "peak_drift_mm": [
+        1.3001303672790527,
+        0.010205689817667007,
+        0.2003147155046463,
+        0.0001258325792150572,
+        0.0002047214366029948
+      ]
+    },
+    "stiff": {
+      "sequence": [
+        2,
+        0,
+        2
+      ],
+      "count_order_ok": false,
+      "fully_released": true,
+      "local_return_ok": true,
+      "ledger_counts": {
+        "checked": 38,
+        "mismatch": 2,
+        "unknown": 0
+      },
+      "max_tcp_error_mm": [
+        11.00000000000015,
+        11.00000000000015
+      ],
+      "peak_drift_mm": [
+        1.5063508749008179,
+        0.015232288278639317,
+        0.35071080923080444,
+        0.0001258325792150572,
+        0.0002047214366029948
+      ]
+    }
+  },
+  "markers": [
+    "INTERVENTIONS OK",
+    "REFERENCE MATCH",
+    "ONLINE MATCH 400",
+    "PRESS_OK loop"
+  ]
+}

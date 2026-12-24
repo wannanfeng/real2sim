@@ -1,0 +1,55 @@
+id,episode,split,owner,stage,status,weight,reasons,contact,interaction,response,observed,gates,optional_issues,dynamics
+nominal-ep487,487,nominal,original,green_transfer,no probes,1.0,[],1.0,0.9498168159230777,0.9498168159230777,"[[""R-2-body"", 94.0]]",[],0,
+nominal-ep487,487,nominal,original,bear_first,no probes,1.0,[],1.0,0.993458341559226,0.993458341559226,"[[""L-0-body"", 241.0]]",[],0,
+nominal-ep487,487,nominal,original,bear_second,no probes,1.0,[],1.0,0.9996420079221967,0.9996420079221967,"[[""R-1-body"", 292.0]]",[],0,
+nominal-ep487,487,nominal,original,green_place,no probes,2.0,"[""release near objects""]",1.0,0.9325293227827031,0.9325293227827031,"[[""L-2-body"", 474.0]]",[],0,
+nominal-ep487,487,nominal,original,yellow_transfer,no probes,1.0,[],1.0,0.9868172113763833,0.9868172113763833,"[[""R-3-body"", 505.0]]",[],0,
+nominal-ep487,487,nominal,original,yellow_place,no probes,2.0,"[""release near objects""]",1.0,0.8198493806464154,0.8198493806464154,"[[""L-3-body"", 626.0]]",[],0,
+nominal-ep487,487,nominal,original,red_transfer,no probes,1.0,[],1.0,0.8927226714753055,0.8927226714753055,"[[""R-4-body"", 679.0]]",[],0,
+nominal-ep487,487,nominal,original,red_place,no probes,2.0,"[""release near objects""]",1.0,0.7893099124051749,0.7893099124051749,"[[""L-4-body"", 835.0]]",[],0,
+nominal-ep487,487,nominal,original,black_right,clear,2.0,"[""flexible watch""]",1.0,0.9701565984836904,0.9701565984836904,"[[""R-5-case"", 864.0]]",[],0,0.9243171807263408
+nominal-ep487,487,nominal,original,yellow_left_miss,clear,2.0,"[""flexible watch"", ""failed pickup""]",1.0,1.0,1.0,"[[""L-7-case"", 1046.0]]",[],0,1.0
+nominal-ep487,487,nominal,original,red_right,failed,2.0,"[""flexible watch""]",1.0,0.9889296142831223,0.9889296142831223,"[[""R-6-case"", 1137.0]]","[""dynamics/red_right_end_span""]",0,0.7859192958033732
+nominal-ep487,487,nominal,original,yellow_left,failed,2.0,"[""flexible watch""]",1.0,0.9785132155487799,0.9785132155487799,"[[""L-7-case"", 1171.0]]","[""dynamics/yellow_left_end_span""]",0,0.8212023977234832
+expert-1-r1-m1-ep487,487,expert,expert-1,green_transfer,no probes,1.0,[],1.0,0.9498168159230777,0.9498168159230777,"[[""R-2-body"", 94.0]]",[],0,
+expert-1-r1-m1-ep487,487,expert,expert-1,bear_first,no probes,1.0,[],1.0,0.993458341559226,0.993458341559226,"[[""L-0-body"", 241.0]]",[],0,
+expert-1-r1-m1-ep487,487,expert,expert-1,bear_second,no probes,1.0,[],1.0,0.9996420079221967,0.9996420079221967,"[[""R-1-body"", 292.0]]",[],0,
+expert-1-r1-m1-ep487,487,expert,expert-1,green_place,no probes,2.0,"[""release near objects""]",1.0,0.9325293227827031,0.9325293227827031,"[[""L-2-body"", 474.0]]",[],0,
+expert-1-r1-m1-ep487,487,expert,expert-1,yellow_transfer,no probes,1.0,[],1.0,0.9868172113763833,0.9868172113763833,"[[""R-3-body"", 505.0]]",[],0,
+expert-1-r1-m1-ep487,487,expert,expert-1,yellow_place,no probes,2.0,"[""release near objects""]",1.0,0.8198493806464154,0.8198493806464154,"[[""L-3-body"", 626.0]]",[],0,
+expert-1-r1-m1-ep487,487,expert,expert-1,red_transfer,no probes,1.0,[],1.0,0.8927226714753055,0.8927226714753055,"[[""R-4-body"", 679.0]]",[],0,
+expert-1-r1-m1-ep487,487,expert,expert-1,red_place,no probes,2.0,"[""release near objects""]",1.0,0.7893090480669701,0.7893090480669701,"[[""L-4-body"", 835.0]]",[],0,
+expert-1-r1-m1-ep487,487,expert,expert-1,black_right,clear,2.0,"[""flexible watch""]",1.0,0.9693991278056472,0.9693991278056472,"[[""R-5-case"", 864.0]]",[],0,0.9224007628902149
+expert-1-r1-m1-ep487,487,expert,expert-1,yellow_left_miss,clear,2.0,"[""flexible watch"", ""failed pickup""]",1.0,1.0,1.0,"[[""L-7-case"", 1046.0]]",[],0,1.0
+expert-1-r1-m1-ep487,487,expert,expert-1,red_right,failed,2.0,"[""flexible watch""]",1.0,0.9889289598213469,0.9889289598213469,"[[""R-6-case"", 1137.0]]","[""dynamics/red_right_end_span""]",0,0.7197556993027708
+expert-1-r1-m1-ep487,487,expert,expert-1,yellow_left,failed,2.0,"[""flexible watch""]",1.0,0.9789151216500964,0.9789151216500964,"[[""L-7-case"", 1171.0]]","[""dynamics/yellow_left_end_span""]",0,0.774272779187095
+expert-1-r1-m2-ep487,487,expert,expert-1,green_transfer,no probes,1.0,[],1.0,0.9498168159230777,0.9498168159230777,"[[""R-2-body"", 94.0]]",[],0,
+expert-1-r1-m2-ep487,487,expert,expert-1,bear_first,no probes,1.0,[],1.0,0.993458341559226,0.993458341559226,"[[""L-0-body"", 241.0]]",[],0,
+expert-1-r1-m2-ep487,487,expert,expert-1,bear_second,no probes,1.0,[],1.0,0.9996420079221967,0.9996420079221967,"[[""R-1-body"", 292.0]]",[],0,
+expert-1-r1-m2-ep487,487,expert,expert-1,green_place,no probes,2.0,"[""release near objects""]",1.0,0.9325293227827031,0.9325293227827031,"[[""L-2-body"", 474.0]]",[],0,
+expert-1-r1-m2-ep487,487,expert,expert-1,yellow_transfer,no probes,1.0,[],1.0,0.9868172113763833,0.9868172113763833,"[[""R-3-body"", 505.0]]",[],0,
+expert-1-r1-m2-ep487,487,expert,expert-1,yellow_place,no probes,2.0,"[""release near objects""]",1.0,0.8198493806464154,0.8198493806464154,"[[""L-3-body"", 626.0]]",[],0,
+expert-1-r1-m2-ep487,487,expert,expert-1,red_transfer,no probes,1.0,[],1.0,0.8927226714753055,0.8927226714753055,"[[""R-4-body"", 679.0]]",[],0,
+expert-1-r1-m2-ep487,487,expert,expert-1,red_place,no probes,2.0,"[""release near objects""]",1.0,0.7893064963338736,0.7893064963338736,"[[""L-4-body"", 835.0]]",[],0,
+expert-1-r1-m2-ep487,487,expert,expert-1,black_right,clear,2.0,"[""flexible watch""]",1.0,0.9696752075593006,0.9696752075593006,"[[""R-5-case"", 864.0]]",[],0,0.923116114195947
+expert-1-r1-m2-ep487,487,expert,expert-1,yellow_left_miss,clear,2.0,"[""flexible watch"", ""failed pickup""]",1.0,1.0,1.0,"[[""L-7-case"", 1046.0]]",[],0,1.0
+expert-1-r1-m2-ep487,487,expert,expert-1,red_right,failed,2.0,"[""flexible watch""]",1.0,0.9889297246719561,0.9889297246719561,"[[""R-6-case"", 1137.0]]","[""dynamics/red_right_end_span""]",0,0.853261982087816
+expert-1-r1-m2-ep487,487,expert,expert-1,yellow_left,failed,2.0,"[""flexible watch""]",1.0,0.978552256944967,0.978552256944967,"[[""L-7-case"", 1171.0]]","[""dynamics/yellow_left_end_span""]",0,0.8729395150266942
+expert-1-r2-m1-ep487,487,expert,expert-1,green_transfer,no probes,1.0,[],1.0,0.9498168159230777,0.9498168159230777,"[[""R-2-body"", 94.0]]",[],0,
+expert-1-r2-m1-ep487,487,expert,expert-1,bear_first,no probes,1.0,[],1.0,0.993458341559226,0.993458341559226,"[[""L-0-body"", 241.0]]",[],0,
+expert-1-r2-m1-ep487,487,expert,expert-1,bear_second,no probes,1.0,[],1.0,0.9996420079221967,0.9996420079221967,"[[""R-1-body"", 292.0]]",[],0,
+expert-1-r2-m1-ep487,487,expert,expert-1,green_place,no probes,2.0,"[""release near objects""]",1.0,0.9325293227827031,0.9325293227827031,"[[""L-2-body"", 474.0]]",[],0,
+expert-1-r2-m1-ep487,487,expert,expert-1,yellow_transfer,no probes,1.0,[],1.0,0.9868172113763833,0.9868172113763833,"[[""R-3-body"", 505.0]]",[],0,
+expert-1-r2-m1-ep487,487,expert,expert-1,yellow_place,no probes,2.0,"[""release near objects""]",1.0,0.8198493806464154,0.8198493806464154,"[[""L-3-body"", 626.0]]",[],0,
+expert-1-r2-m1-ep487,487,expert,expert-1,red_transfer,no probes,1.0,[],1.0,0.8927226714753055,0.8927226714753055,"[[""R-4-body"", 679.0]]",[],0,
+expert-1-r2-m1-ep487,487,expert,expert-1,red_place,no probes,2.0,"[""release near objects""]",1.0,0.7893099124051749,0.7893099124051749,"[[""L-4-body"", 835.0]]",[],0,
+expert-1-r2-m1-ep487,487,expert,expert-1,black_right,clear,2.0,"[""flexible watch""]",1.0,0.9702459946492019,0.9702459946492019,"[[""R-5-case"", 864.0]]",[],0,0.9245569143731507
+expert-1-r2-m1-ep487,487,expert,expert-1,yellow_left_miss,clear,2.0,"[""flexible watch"", ""failed pickup""]",1.0,1.0,1.0,"[[""L-7-case"", 1046.0]]",[],0,1.0
+expert-1-r2-m1-ep487,487,expert,expert-1,red_right,clear,2.0,"[""flexible watch""]",1.0,0.9889290789430244,0.9889290789430244,"[[""R-6-case"", 1137.0]]",[],0,0.9721470367618612
+expert-1-r2-m1-ep487,487,expert,expert-1,yellow_left,failed,2.0,"[""flexible watch""]",1.0,0.9787191151682991,0.9787191151682991,"[[""L-7-case"", 1171.0]]","[""dynamics/yellow_left_end_span""]",0,0.8393189622725785
+test-k1-ep486,486,test,k1,black_right,missing,2.0,"[""flexible watch""]",1.0,0.45819323330324824,0.45819323330324824,"[[""R-5-case"", 149.0]]","[""dynamics/black_right_two_pad_duty"", ""dynamics/black_right_opposed"", ""dynamics/black_right_dropout"", ""dynamics/black_right_lift"", ""dynamics/black_right_bin_retention"", ""dynamics/black_right_opposed_normals""]",1,0.24974166242232315
+test-k1-ep486,486,test,k1,yellow_left_miss,failed,2.0,"[""flexible watch"", ""failed pickup""]",0.0,0.0,1.0,[],"[""contact/yellow_left_miss""]",0,1.0
+test-k1-ep486,486,test,k1,yellow_left_transfer,missing,2.0,"[""flexible watch""]",0.0,0.0,0.3488927846640978,[],"[""contact/yellow_left_transfer"", ""dynamics/yellow_left_transfer_two_pad_duty"", ""dynamics/yellow_left_transfer_opposed"", ""dynamics/yellow_left_transfer_dropout"", ""dynamics/yellow_left_transfer_lift"", ""dynamics/yellow_left_transfer_surface_error"", ""dynamics/yellow_left_transfer_opposed_normals""]",1,0.21181677296825618
+test-k1-ep486,486,test,k1,yellow_right_miss,failed,2.0,"[""flexible watch"", ""failed pickup""]",0.0,0.0,1.0,[],"[""contact/yellow_right_miss""]",0,1.0
+test-k1-ep486,486,test,k1,yellow_right,missing,2.0,"[""flexible watch""]",0.0,0.0,0.4445073168867732,[],"[""contact/yellow_right"", ""dynamics/yellow_right_two_pad_duty"", ""dynamics/yellow_right_opposed"", ""dynamics/yellow_right_dropout"", ""dynamics/yellow_right_lift"", ""dynamics/yellow_right_bin_retention"", ""dynamics/yellow_right_opposed_normals""]",0,0.23605069470177115
+test-k1-ep486,486,test,k1,red_right,missing,2.0,"[""flexible watch""]",0.0,0.0,0.45820395621290394,[],"[""contact/red_right"", ""dynamics/red_right_two_pad_duty"", ""dynamics/red_right_opposed"", ""dynamics/red_right_dropout"", ""dynamics/red_right_lift"", ""dynamics/red_right_bin_retention"", ""dynamics/red_right_opposed_normals""]",1,0.24957779747359685

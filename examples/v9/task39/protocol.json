@@ -1,0 +1,627 @@
+{
+  "task": 39,
+  "shots": [
+    1
+  ],
+  "calibration": [
+    487
+  ],
+  "roles": {
+    "expert-1": [
+      487
+    ]
+  },
+  "tests": [
+    486
+  ],
+  "panels": {
+    "1": [
+      486
+    ]
+  },
+  "version": "EvidenceReplay-9",
+  "code": {
+    "assets/i2rt/LICENSE": "7cd0a0224a287ebd6c45703eb6623d264c7810f8958d65de8f99e87ccd9f4891",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/base.stl": "d95a5aa0c06a5ef6da02788b0df5a14e4202c1ae8eb2771a7f6f8947e3a490c7",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/gripper.stl": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_left.stl": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/crank_4310/tip_right.stl": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/gripper.stl": "e0dad958755f0a9d58e6bea4f16fed2849146ae81c0dbd45487aff308cb49e58",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link1.stl": "41f7dfbd0471a0f96884c73782e82927f2bbc6aced9b55c0111da1b52d6e0c50",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link2.stl": "067b51567a95a631d50fc02515bd045a2eb7f2f34489d5aec31d9f3f6ce58b30",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link3.stl": "9650a114393881b54a68822ba3fb48fcd3318023ebecaf251e4f7804e91f801c",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link4.stl": "42740ce2bb8693760a35dc6e9e8fe0981999c02d6bf167a465c9936acf41c557",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/link5.stl": "f70eb1191d6a1ccbb748a46fe8ba541f38094c9829fd1859300e70360c5a07c7",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_left.stl": "281354d77e4914ccd994b6c71fecce49a91527701f268d318f801769a6913685",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/assets/tip_right.stl": "070925233d4b742c05c4d5508e951deba5947c2fabfa336a4e33db599c70ac3a",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/yam.urdf": "c0967cf85c4904a142c3aa2bb7453af609354ee94997900040fd0b3e1b756bb8",
+    "assets/i2rt/i2rt/robot_models/arm/yam/v1/yam.xml": "36203fe5c845afbd201d3cea4c94f6e4b8e1a2929038c1e4aa22ad30e076322e",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/gripper.stl": "efbe5e92e44c715d9c0ea0617e412a24db6ea0f3dabf18edc6746cd685a5d85f",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_left.stl": "b70f8c1e32ccfae03fec46ac10a0f04195347bc530ee761143a5d7c5bb07ae07",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/assets/tip_right.stl": "f074d03ca2a4fdc53cb7f47240111010b02b6fe7bae4465230b6ac3e5a1b32d6",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.urdf": "f714394c9826415d774e73eded9b6ec1012583cbbeebba5ad7a15c8a393e8061",
+    "assets/i2rt/i2rt/robot_models/gripper/crank_4310/crank_4310.xml": "8ce9f8ab63302cffcb03696258e5775583a2fbf6669ddf28b6455d450b8e28cf",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/gripper.stl": "d949c401186197d842ca8f9b23bfcbf24bed8461b421df06093c65e4ead21f5d",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_left.stl": "03d94f53d7b5e9e1871ea6f3925c68d7a2f894b08e0c575fa0b9ed4024684ff7",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_right.stl": "8f620aae9c15e00e2ea4e5bf5e9a49e7edb2d23128b8955cfacc0da8da45c72f",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.urdf": "94cff3d4b9db42b86b9a6f8264848aabddff04604ac457d6a48c10dc69c2525d",
+    "assets/i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.xml": "92a2eb7ad827b5567298583185109b05a16f8924524cc7f7c834281ff4dbaa9f",
+    "assets/i2rt/i2rt/robot_models/station/assets/d405_top.stl": "480453e27beb82122615d2f898623573bf50f202f54305c2407e69770c2ea173",
+    "assets/i2rt/i2rt/robot_models/station/assets/d405_wrist_linear_4310.stl": "f01bcd92b447c3a44c1ad9345367628d4157fe4c07b545ccbf9bc4ae81115112",
+    "assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.urdf": "5f7b5beee13c2df1986ac6e434c63e9fb9e381d33740d764556298a2a18919be",
+    "assets/i2rt/i2rt/robot_models/station/yam_station_linear_4310_d405/yam_station_linear_4310_d405.xml": "1c5180d39121a8ba92bb3ff526cc7681ef137b010297a7ff713695e2745edabd",
+    "assets/se3labs/0.0.4/se3labs-0.0.4-py3-none-any.whl": "99c0a1e212579daa097697104904c58ad17cc158e5f1eb1dba379c6dd8e7387f",
+    "experiments/candidate.py": "efd9c95d047af71ebc00441a6bb4954122d62c160568ee951b1e3032cec7b531",
+    "experiments/extract.py": "f309406ce0effd25b2458ea4d855f05780a9dc7a190cf24d463f59b9c291f39d",
+    "experiments/io.py": "5d58a0950dfd029ff948dd95e6e56e1e4e2db2f768eef5b71010e613c0344b42",
+    "experiments/metric.py": "df6e1924fe590e23c2a8bf459a9ba808ba681031045e3fbe45a345d1e9fe984b",
+    "experiments/protocols.py": "ea1e1ff1318d9816e16b84316a1e6479b3e0ded6a6b9c58af1c6b5299b0458cf",
+    "experiments/scene.py": "08cd7cf9d165c8b28681fa676ff4058a9605b7a8ee456b8851cdfd26993f9b80",
+    "multidemo/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "multidemo/author.py": "910fe5514c3a066b802e951eda3548d0d11cea7b312321df7a9c9e558b3a5f67",
+    "multidemo/cli.py": "4844f2905264f66b165f0c78ff689b8b4e99c76cba7e466dded0dc5f87a39b5e",
+    "multidemo/contract.py": "bb8bb15b6259ae3fef6bee826640578824b320bbd93203fee8af503259457700",
+    "multidemo/controller.py": "08705648a404cbe3c6626be103f3b83d95f0b696e961d352cad3516276a0c829",
+    "multidemo/physx.py": "a49e72a14b2647174b6a9f939bcf9d81d72ca1b15de2bf1deefbfc38c363366f",
+    "multidemo/press_data.py": "55ed112b8b590f0245d813aa8c51a1ffd251fcba6496e04d6e4abca858207ad7",
+    "multidemo/sampling.py": "6b992ec108930520032b7a93d32480755e9279b07d71a321f94bbea07faff0ba",
+    "scripts/real2sim/adapt.py": "02ce160a300aea63e29986a39b69caa3703c9d7d6e73a3fed2c38a3120e4a488",
+    "scripts/real2sim/arm21.py": "d5ab6a3205595ecef5edd747aeb3a35b155251000f47a33e3c683645b371a528",
+    "scripts/real2sim/audit_objects.py": "c5670d35a168023c1ff7c1d34a3eeac744f4dd07f8eab06288b6a187659a1fcf",
+    "scripts/real2sim/calibrate.py": "036c37b4fce291504547df562ff8f7b6f6e77a12963908a390cc2d275d79999e",
+    "scripts/real2sim/cameras.json": "075ef22bf2ad980cf57b68a97e91f5daed0552cfe3c02b7e3460f9d6a7fc8f5e",
+    "scripts/real2sim/common.py": "9ca056fd4f752b5d88d35e8b08e8ff0792c89295caa52720ad197b84b2acd718",
+    "scripts/real2sim/compare_runs.py": "2391f13002c1e22249b395ff2747e77955ea284c3a0330925a738f14afb3eeb3",
+    "scripts/real2sim/compose.py": "e01898682031c91c77be23599d9246538a33ecae0b9f49ba9bdf9c02ac66d1e5",
+    "scripts/real2sim/demo.json": "c8f4217289c520c9e43c29f1c037ce40b6d62a8c1e6701b349237beff834c118",
+    "scripts/real2sim/distribute.py": "ab6ba644e16daf6815921eb4f6a531a7eaf6e08e1e20b9828653e567317ca678",
+    "scripts/real2sim/evaluate.py": "762761242b1b055d7c37c10d5787cce59ce82067c2a055c5588a23f4c4d3cdcc",
+    "scripts/real2sim/geometry19.py": "5b4d4cc5133758015745d56159faa6670a6b63491e1b688f32a47516d3c6158d",
+    "scripts/real2sim/layout.json": "d7531ec08552ca7eb6509c5c65a882928a1a54f52dd9d6d02d1f739956f17985",
+    "scripts/real2sim/make_scene.py": "18c0081cbb97b46d763342ff2c58aa7554f44a700945613d2ee92ac5b9d58239",
+    "scripts/real2sim/model16.py": "53a97da68bb5c089d7e92afac8d47b1839e4841ce832dfcc92280fda597fa567",
+    "scripts/real2sim/physics17.py": "a96d63e6ef3d1b574eeedf6d536bc051aae29eefc5915a8fd1dfdc00f2416c29",
+    "scripts/real2sim/policy17.py": "835b6703bff470de0d9ac68dfdd57ad6f113f629f2bd682a6dbb717f29f396c3",
+    "scripts/real2sim/prepare.py": "fef009cce20f9719ecb1b95d36ce7eb06b9707f894bd6de30011b312d325cd12",
+    "scripts/real2sim/press_env.py": "bf258b221b0425362d231f09f3ffc89e20fecaabd64decbc3e82dfc44369c37f",
+    "scripts/real2sim/rays.npz": "8a43c02bd0427c6899446cd1092444c12ebc594d656f6c09ee196a6077f3766a",
+    "scripts/real2sim/replay.py": "df563e79ea9f3e089fc3b4b4fd62f8fbb3ca7a7417545593e6d3767eebfe7950",
+    "scripts/real2sim/review.py": "3b3d3edff36ccbf0fa9da90fc688c61a7326d6c03b2e65087bca13807ef47fc1",
+    "scripts/real2sim/run_press.py": "1703e2c949abcf4bd8d2af272c2bbb5b937f0294ce55521776d30e86eeba3617",
+    "scripts/real2sim/solve21.py": "3b8068e99836bc2da9aeb43433746071283f8370d229f35b0eed4bdcb2b0e72d",
+    "scripts/real2sim/station.json": "1ed47ad983146dd6c0e06c6b211aa28e60d7f60154a2b65dd00df7fdb99ebcb0",
+    "scripts/real2sim/station.py": "ae45af6830c821313cae936e0e8440954b9c1c792ac15b08ae18fa852b49c658",
+    "scripts/real2sim/studio.py": "8d4c5e3616fa8327459cabfd5388fef0496517eaa4423dd867ca6589bdfe66c5",
+    "scripts/real2sim/validations.py": "0ba345cd0b4854076fe460af32dc6ac156a58fc80aa1ff851ed533ac144cb1e1",
+    "scripts/real2sim/views.py": "65283e8ab7fb8ad1f62dbd29579e8b51448c9111a2039e9957502b062e1409f7",
+    "scripts/real2sim/world.json": "fb4413187eca8af1783a07a232970d020d58390e6406bc2a4cf04ba66db291dd",
+    "scripts/real2sim/yam.py": "757207c43818edd092d1530000e338d780c57ca9fc965f53d0fdb99ceb9f8d7c",
+    "examples/experiment/39-486/annotations.json": "f2a4af5756a8b354e5b5e1478e52c2232678fc75fb889be84caa399f2a531ed2",
+    "examples/experiment/39-486/inertia.json": "70968844d22757093f75519d1c4db154858a193924b6c7dcb3a1c5c60f6cdb36",
+    "examples/experiment/39-486/inputs.json": "870d1a7dcbf15284f4b89244f2861d6cbb843407fe76d9585114f38f931500a6",
+    "examples/experiment/39-486/layout.json": "9c865013a2be005c894e797658ae424f025451192832b0437c6bff904d64e0ef",
+    "examples/experiment/39-486/obs.npz": "5c743a12fe373eb6f5f0f2e3248bf353565014652c41afabdf6b9d618ba3207a",
+    "examples/experiment/39-487/annotations.json": "035f62b91395e9b719286ccb7827ea58d35178263f9a90a9bd1f61fc914770cf",
+    "examples/experiment/39-487/inertia.json": "70968844d22757093f75519d1c4db154858a193924b6c7dcb3a1c5c60f6cdb36",
+    "examples/experiment/39-487/inputs.json": "7d93e85ff89aac71c33539ab5fb337acea99f519d89561c893c28a62994be58a",
+    "examples/experiment/39-487/obs.npz": "b12f70dc7390e39e3a385c4b1990e8bb262707aec9ca5e5218bd8182d623bbd2",
+    "experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "experiments/archive.py": "8e0079f68eecfc70cdf055981ce6d20340eba09a59ed42a2f8983f40daa0f585",
+    "experiments/case_parts.py": "7795dc66966045f9a4b3e34d21f8bcc67695166c504af07cf22b5b2df4d3df59",
+    "experiments/cooked.py": "e0e3d2002f4bd64a139b158dfa5892574dbc91acda2df41a9163a4d7646d8393",
+    "experiments/cover.py": "4d4b0718446fcce60dfdedebd74cd806dcf5f00e59d1f157f945ce52247ff689",
+    "experiments/harness.py": "d84c879963509c76613c22eaaf84387ee540e630000cc454b4487e92c334220d",
+    "experiments/new_press.py": "d1c469bdbb2a425258e32a0beb5a172a21842b270c41972e17f6840e8cb16506",
+    "experiments/postflight.py": "cce41ca67239af937576718f65a16abe735f2d89f573cc87bb8180cabc448e2d",
+    "experiments/priors.py": "9b5901b7b54861972d84222601815ac78e43546c32c802c89fe51a7c0b120887",
+    "experiments/regression.py": "11721b02e8deb2cca175c0bcb4a0a48a1bbb8ab9780e371e1957e059fc3afda3",
+    "experiments/report.py": "4bdc0cefb50463a50ecbdadd8835096a0788beeb658799cbe71806345cbde825",
+    "experiments/runner.py": "1da2e80d2a3920dc4e368ed3246e7f4c1c85c2c83be2d49f999ab57cb2b6b87b",
+    "experiments/surface.py": "04b7f46a91e3b6906f05fdb0b72ccd4a6840874342b2b6288a830147ff00c5ea",
+    "experiments/tip_geometry.py": "f487b121df99085f7c3741c832242fbe5f23ff1af80ed41baf19852eeb5e5212",
+    "experiments/transfer.py": "5942d652f036b3b3f6905fd88070f0db038c1da757d0ede81ad05ed25c31a18c",
+    "experiments/trial_inputs.py": "e29a1fbc5dc756bf5cdb5dc5a3f4697f266179488f9884e42f0431718b73e3eb",
+    "experiments/watch.py": "abebc2682270418995d64444b029e8b06046d1bb4a5ad119985296bc450985c9",
+    "experiments/worker.py": "c226834713f76bd95ccc48cf678d171b953b2f156f11d6a4a40cbbe38a05f98b",
+    "scripts/flex39c/adapt39.py": "18c3c0b084fd04b7d18fbb77a0bbd705a1d802685e75c975026d49215acafa38",
+    "scripts/flex39c/base39.py": "495dcd882f5cbe9ed79c2206a351fbaca78728fcd9cedcee7eaa50f00162b844",
+    "scripts/flex39c/demo39.json": "262f9c45a5cc6bda7a6e05992c9b8f1b1c5934d91861ba4b70ce7ddd8d6aec6e",
+    "scripts/flex39c/env39.py": "25b155fc6a88e0a825992675030275a9946f6381981d327fa3093a70bc3ad19d",
+    "scripts/flex39c/geometry39.py": "6b296aecdf92774ab480f859a24fd10807b67fdff13c19d862bbcbc32a9d21a2",
+    "scripts/flex39c/layout39.json": "5d9c7567a96ead43049343d347f158759071a5cb439da2ffe83eacbfaedf4541",
+    "scripts/flex39c/replay39.py": "41ecca2210e09ef1ca360aef1f99552608aae95d4e607c3a1d4efa1c3f1f8c0b",
+    "scripts/flex39c/world39.json": "886f7f5b4d4bdeebac5a65f6ef114afd8b4b40276ab0d70fcf70c3a1a99a772a",
+    "v9/__init__.py": "ca2f67693bd7dd394338135847b3f77d5b62c246a8a50dfd9c14e05efef52015",
+    "v9/agent.py": "acf1f7530031a48be6e41f4c53404422fdfc237e32f64fb046d1aca713218503",
+    "v9/cli.py": "460c07d01643249e4527c2527de473e774f56a837114a45150da11314e7af560",
+    "v9/driver.py": "2456128f68f2639f7e8dc50abbbebcfa8e4da51533959a75abcd00c5c7abd3c4",
+    "v9/evidence.py": "55b96f2a7a2110345322196ab272ec20ae0bc91250cca45a2e3c3b4fd78f6d86",
+    "v9/hang.py": "217a480068c39b04d9aa8d9b15677aa5abb84df8dff07b8bae35480a958d7c3c",
+    "v9/metric.py": "49e49c937b399a66220de808c62d10abe03b7999017d432f6c026dbe19cd450e",
+    "v9/press.py": "8235a191a55ae44c29841b1b0fa5af7de6132070b60003887b1dd9e4f65507ea",
+    "v9/priors.py": "c058b14ed935e303f9f3199d0b81982f21df530410dba72bd51003a1e660832d",
+    "v9/sensors.py": "9eae3206bcfd9b20afedec7e18ace71513cbba4844c1bfe4f3c696130549861a",
+    "v9/watch.py": "7ab68ef2d3c4962bca1afd2f48bad12831afb7175827531f72bd130e63a0cdae",
+    "v9/worker.py": "dc3a0abd1e9c6ff353d31269c5dbfb659cd62f069d88b0b7cce74fcacf2223e5"
+  },
+  "priors": {
+    "task": 39,
+    "parameters": {
+      "digital_k": {
+        "object": "black_smartwatch",
+        "default": 0.0193378,
+        "lo": 0.008,
+        "hi": 0.035,
+        "unit": "N m/rad",
+        "source": "world39.json nominal and engineering search bounds. No hardware measurement.",
+        "prior_id": "P.digital_k",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "digital_watch_total_g"
+        ]
+      },
+      "analog_k": {
+        "object": "analog_watches",
+        "default": 0.013,
+        "lo": 0.004,
+        "hi": 0.025,
+        "unit": "N m/rad",
+        "source": "world39.json nominal and engineering search bounds. No hardware measurement.",
+        "prior_id": "P.analog_k",
+        "origin": "engineering",
+        "locked": false,
+        "references": [
+          "analog_watch_total_g"
+        ]
+      },
+      "analog_d": {
+        "object": "analog_watches",
+        "default": 9.2e-05,
+        "lo": 4e-05,
+        "hi": 0.00024,
+        "unit": "N m s/rad",
+        "source": "world39.json nominal and engineering search bounds. No hardware measurement.",
+        "prior_id": "P.analog_d",
+        "origin": "engineering",
+        "locked": false,
+        "references": []
+      },
+      "analog_lug_k": {
+        "object": "analog_watches",
+        "default": 0.00016,
+        "lo": 6e-05,
+        "hi": 0.0008,
+        "unit": "N m/rad",
+        "source": "world39.json nominal and engineering search bounds. No hardware measurement.",
+        "prior_id": "P.analog_lug_k",
+        "origin": "engineering",
+        "locked": false,
+        "references": []
+      }
+    },
+    "analogues": {
+      "analog_watch_total_g": {
+        "unit": "g",
+        "observations": [
+          25,
+          39
+        ],
+        "limits": "Complete watch including the entire strap. Unknown case and band materials.",
+        "urls": [
+          "https://www.casio.com/us/watches/casio/product.LRW-200H-1BV/",
+          "https://www.casio.com/us/watches/casio/product.MRW-200H-1BV/"
+        ]
+      },
+      "digital_watch_total_g": {
+        "unit": "g",
+        "observations": [
+          59
+        ],
+        "limits": "Complete digital watch. Device identity and internals are unknown.",
+        "urls": [
+          "https://www.casio.com/europe/watches/gshock/product.DW-H5600-1/"
+        ]
+      },
+      "pad_pair_static_mu": {
+        "unit": "1",
+        "observations": [
+          0.688,
+          0.692
+        ],
+        "limits": "Effective pair, dry analogue only. YAM tip composition, finish, normal force and humidity are not identified. The prior is a weak starting proposal.",
+        "urls": [
+          "https://www.eng.yale.edu/grablab/pubs/Spiers_RAL2018.pdf"
+        ]
+      }
+    },
+    "catalog_sha256": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+    "policy": "Official then independently measured values lock fields. Other values are engineering hypotheses. Analogues cannot override locked settings.",
+    "assumptions": [
+      "Assembly mass and collision surfaces are fixed. Retail watch masses are contextual.",
+      "The band coefficients are rotational joint properties. Do not convert linear stiffness to them without geometry.",
+      "Reject changes that obtain compact shape by losing the object or the grasp."
+    ],
+    "fixed": {
+      "geometry": "housing-4",
+      "digital_watch_total_g": 51.9494,
+      "analog_watch_total_g": 47.268,
+      "grip_mu": 1.32,
+      "physical_scope": "SDK case hulls, eight passive strap links per watch. Simulated masses include links.",
+      "scope": "Analog coefficients are shared by red_band_watch and yellow_band_watch. The black watch uses separate coefficients.",
+      "controls": "Fixed recorded follower joint and gripper adapter, demo39.json. No new edits.",
+      "bands": "The red and yellow analog bands should fold. A large final end span may indicate excessive stiffness."
+    }
+  },
+  "evidence": {
+    "487": {
+      "sha256": "73d2be05edfc9f03834bbef1597e399c0efd13d774edcbd56d02ac7afa5e3630",
+      "coverage": "6e5aab3a77856ba4e552d3f3907d2ba61b9f7d856d9dd4518af68e463aaa0499",
+      "case": {
+        "task": 39,
+        "episode": 487,
+        "stream": "replay",
+        "windows": [
+          {
+            "id": "green_transfer",
+            "start": 72,
+            "end": 216,
+            "arm": "right",
+            "object": "green_bell_pepper"
+          },
+          {
+            "id": "bear_first",
+            "start": 198,
+            "end": 405,
+            "arm": "left",
+            "object": "figurine_2"
+          },
+          {
+            "id": "bear_second",
+            "start": 245,
+            "end": 457,
+            "arm": "right",
+            "object": "figurine_1"
+          },
+          {
+            "id": "green_place",
+            "start": 456,
+            "end": 580,
+            "arm": "left",
+            "object": "green_bell_pepper"
+          },
+          {
+            "id": "yellow_transfer",
+            "start": 477,
+            "end": 608,
+            "arm": "right",
+            "object": "yellow_bell_pepper"
+          },
+          {
+            "id": "yellow_place",
+            "start": 604,
+            "end": 767,
+            "arm": "left",
+            "object": "yellow_bell_pepper"
+          },
+          {
+            "id": "red_transfer",
+            "start": 651,
+            "end": 797,
+            "arm": "right",
+            "object": "red_bell_pepper"
+          },
+          {
+            "id": "red_place",
+            "start": 803,
+            "end": 953,
+            "arm": "left",
+            "object": "red_bell_pepper"
+          },
+          {
+            "id": "black_right",
+            "start": 832,
+            "end": 1022,
+            "arm": "right",
+            "object": "black_smartwatch"
+          },
+          {
+            "id": "yellow_left_miss",
+            "start": 1014,
+            "end": 1128,
+            "arm": "left",
+            "object": "yellow_band_watch"
+          },
+          {
+            "id": "red_right",
+            "start": 1086,
+            "end": 1277,
+            "arm": "right",
+            "object": "red_band_watch"
+          },
+          {
+            "id": "yellow_left",
+            "start": 1140,
+            "end": 1397,
+            "arm": "left",
+            "object": "yellow_band_watch"
+          }
+        ],
+        "parameters": {
+          "digital_k": {
+            "object": "black_smartwatch",
+            "default": 0.0193378,
+            "lo": 0.008,
+            "hi": 0.035,
+            "unit": "N m/rad",
+            "source": "world39.json nominal and engineering search bounds. No hardware measurement."
+          },
+          "analog_k": {
+            "object": "analog_watches",
+            "default": 0.013,
+            "lo": 0.004,
+            "hi": 0.025,
+            "unit": "N m/rad",
+            "source": "world39.json nominal and engineering search bounds. No hardware measurement."
+          },
+          "analog_d": {
+            "object": "analog_watches",
+            "default": 9.2e-05,
+            "lo": 4e-05,
+            "hi": 0.00024,
+            "unit": "N m s/rad",
+            "source": "world39.json nominal and engineering search bounds. No hardware measurement."
+          },
+          "analog_lug_k": {
+            "object": "analog_watches",
+            "default": 0.00016,
+            "lo": 6e-05,
+            "hi": 0.0008,
+            "unit": "N m/rad",
+            "source": "world39.json nominal and engineering search bounds. No hardware measurement."
+          }
+        },
+        "fixed": {
+          "geometry": "housing-4",
+          "digital_watch_total_g": 51.9494,
+          "analog_watch_total_g": 47.268,
+          "grip_mu": 1.32,
+          "physical_scope": "SDK case hulls, eight passive strap links per watch. Simulated masses include links.",
+          "scope": "Analog coefficients are shared by red_band_watch and yellow_band_watch. The black watch uses separate coefficients.",
+          "controls": "Fixed recorded follower joint and gripper adapter, demo39.json. No new edits.",
+          "bands": "The red and yellow analog bands should fold. A large final end span may indicate excessive stiffness."
+        },
+        "obs_sha256": "b12f70dc7390e39e3a385c4b1990e8bb262707aec9ca5e5218bd8182d623bbd2"
+      },
+      "challenge": {
+        "green_transfer": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "bear_first": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "bear_second": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "green_place": {
+          "weight": 2.0,
+          "reasons": [
+            "release near objects"
+          ]
+        },
+        "yellow_transfer": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "yellow_place": {
+          "weight": 2.0,
+          "reasons": [
+            "release near objects"
+          ]
+        },
+        "red_transfer": {
+          "weight": 1.0,
+          "reasons": []
+        },
+        "red_place": {
+          "weight": 2.0,
+          "reasons": [
+            "release near objects"
+          ]
+        },
+        "black_right": {
+          "weight": 2.0,
+          "reasons": [
+            "flexible watch"
+          ]
+        },
+        "yellow_left_miss": {
+          "weight": 2.0,
+          "reasons": [
+            "flexible watch",
+            "failed pickup"
+          ]
+        },
+        "red_right": {
+          "weight": 2.0,
+          "reasons": [
+            "flexible watch"
+          ]
+        },
+        "yellow_left": {
+          "weight": 2.0,
+          "reasons": [
+            "flexible watch"
+          ]
+        }
+      }
+    },
+    "486": {
+      "sha256": "e5290d61f3d76b2ee6314f6e2e715c73511b25d99a6fbb14ae2dd290a64e9068",
+      "coverage": "a9ed4b7e270103088a60306c92fd2e984e8c9e712c8a7fe140a451fd700894bb",
+      "case": {
+        "task": 39,
+        "episode": 486,
+        "stream": "measured",
+        "windows": [
+          {
+            "id": "black_right",
+            "start": 118,
+            "end": 270,
+            "arm": "right",
+            "object": "black_smartwatch"
+          },
+          {
+            "id": "yellow_left_miss",
+            "start": 511,
+            "end": 565,
+            "arm": "left",
+            "object": "yellow_band_watch"
+          },
+          {
+            "id": "yellow_left_transfer",
+            "start": 580,
+            "end": 706,
+            "arm": "left",
+            "object": "yellow_band_watch"
+          },
+          {
+            "id": "yellow_right_miss",
+            "start": 722,
+            "end": 792,
+            "arm": "right",
+            "object": "yellow_band_watch"
+          },
+          {
+            "id": "yellow_right",
+            "start": 793,
+            "end": 980,
+            "arm": "right",
+            "object": "yellow_band_watch"
+          },
+          {
+            "id": "red_right",
+            "start": 1115,
+            "end": 1280,
+            "arm": "right",
+            "object": "red_band_watch"
+          }
+        ],
+        "parameters": {
+          "digital_k": {
+            "object": "black_smartwatch",
+            "default": 0.0193378,
+            "lo": 0.008,
+            "hi": 0.035,
+            "unit": "N m/rad",
+            "source": "world39.json nominal and engineering search bounds. No hardware measurement."
+          },
+          "analog_k": {
+            "object": "analog_watches",
+            "default": 0.013,
+            "lo": 0.004,
+            "hi": 0.025,
+            "unit": "N m/rad",
+            "source": "world39.json nominal and engineering search bounds. No hardware measurement."
+          },
+          "analog_d": {
+            "object": "analog_watches",
+            "default": 9.2e-05,
+            "lo": 4e-05,
+            "hi": 0.00024,
+            "unit": "N m s/rad",
+            "source": "world39.json nominal and engineering search bounds. No hardware measurement."
+          },
+          "analog_lug_k": {
+            "object": "analog_watches",
+            "default": 0.00016,
+            "lo": 6e-05,
+            "hi": 0.0008,
+            "unit": "N m/rad",
+            "source": "world39.json nominal and engineering search bounds. No hardware measurement."
+          }
+        },
+        "fixed": {
+          "geometry": "housing-4",
+          "digital_watch_total_g": 51.9494,
+          "analog_watch_total_g": 47.268,
+          "grip_mu": 1.32,
+          "physical_scope": "SDK case hulls, eight passive strap links per watch. Simulated masses include links.",
+          "scope": "Analog coefficients are shared by red_band_watch and yellow_band_watch. The black watch uses separate coefficients.",
+          "controls": "Measured follower positions and grippers. No new edits.",
+          "bands": "The right hand should pick up the yellow folded strap, not the adjacent red watch."
+        },
+        "obs_sha256": "5c743a12fe373eb6f5f0f2e3248bf353565014652c41afabdf6b9d618ba3207a"
+      },
+      "challenge": {
+        "black_right": {
+          "weight": 2.0,
+          "reasons": [
+            "flexible watch"
+          ]
+        },
+        "yellow_left_miss": {
+          "weight": 2.0,
+          "reasons": [
+            "flexible watch",
+            "failed pickup"
+          ]
+        },
+        "yellow_left_transfer": {
+          "weight": 2.0,
+          "reasons": [
+            "flexible watch"
+          ]
+        },
+        "yellow_right_miss": {
+          "weight": 2.0,
+          "reasons": [
+            "flexible watch",
+            "failed pickup"
+          ]
+        },
+        "yellow_right": {
+          "weight": 2.0,
+          "reasons": [
+            "flexible watch"
+          ]
+        },
+        "red_right": {
+          "weight": 2.0,
+          "reasons": [
+            "flexible watch"
+          ]
+        }
+      }
+    }
+  },
+  "metric": {
+    "version": "CRF-v2",
+    "weights": {
+      "assets": 0.05,
+      "interaction": 0.35,
+      "dynamics": 0.3,
+      "protection": 0.15,
+      "goal": 0.15
+    },
+    "pass_at": 80.0,
+    "tail_fraction": 0.2,
+    "aggregation": [
+      0.6,
+      0.25,
+      0.15
+    ],
+    "critical_weight": 2.0,
+    "policy": "Stage weights depend on source windows only. Episode results have equal weight. Missing required observations and all existing hard gates block a pass."
+  },
+  "turns": [
+    2,
+    1
+  ],
+  "known": {},
+  "selection": "Pass count, mean CRF-v2, minimum CRF-v2, earlier candidate. Invalid candidates cannot win.",
+  "policy": "Only authorized calibration evidence per role. No edits to motions or scoring. No test-driven changes."
+}

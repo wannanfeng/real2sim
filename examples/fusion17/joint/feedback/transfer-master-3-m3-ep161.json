@@ -1,0 +1,347 @@
+{
+  "episode": 161,
+  "score": 94.9092,
+  "passed": false,
+  "failed": [
+    "max_base_drift_mm",
+    "max_tilt_deg"
+  ],
+  "reset": true,
+  "unexpected": 0,
+  "bodies": {
+    "left": {
+      "max_drift_mm": 1.308,
+      "end_shift_mm": [
+        -0.007,
+        -0.028,
+        -0.0
+      ],
+      "max_tilt_deg": 2.206,
+      "attempts": 5,
+      "triggers": 5
+    },
+    "middle": {
+      "max_drift_mm": 24.525,
+      "end_shift_mm": [
+        -6.065,
+        -0.772,
+        0.0
+      ],
+      "max_tilt_deg": 32.545,
+      "attempts": 6,
+      "triggers": 6
+    },
+    "confirm": {
+      "max_drift_mm": 13.454,
+      "end_shift_mm": [
+        -12.835,
+        -3.976,
+        -0.116
+      ],
+      "max_tilt_deg": 11.009,
+      "attempts": 2,
+      "triggers": 2
+    }
+  },
+  "presses": [
+    {
+      "arm": "R",
+      "target": "middle",
+      "real_frame": 120,
+      "tip_z_mm": 47.25,
+      "off_center_mm": 10.23,
+      "load_proxy": -11.829,
+      "contacts": [
+        [
+          "R-middle",
+          119.93
+        ]
+      ],
+      "triggers": [
+        "middle"
+      ],
+      "travel_mm": 5.648,
+      "shift_xy_mm": [
+        0.005,
+        -0.012
+      ],
+      "max_tilt_deg": 0.657
+    },
+    {
+      "arm": "R",
+      "target": "middle",
+      "real_frame": 147,
+      "tip_z_mm": 44.82,
+      "off_center_mm": 8.35,
+      "load_proxy": -9.456,
+      "contacts": [
+        [
+          "R-middle",
+          147.72
+        ]
+      ],
+      "triggers": [
+        "middle"
+      ],
+      "travel_mm": 5.643,
+      "shift_xy_mm": [
+        0.001,
+        -0.0
+      ],
+      "max_tilt_deg": 0.55
+    },
+    {
+      "arm": "R",
+      "target": "middle",
+      "real_frame": 176,
+      "tip_z_mm": 44.14,
+      "off_center_mm": 9.57,
+      "load_proxy": -8.148,
+      "contacts": [
+        [
+          "R-middle",
+          175.07
+        ]
+      ],
+      "triggers": [
+        "middle"
+      ],
+      "travel_mm": 5.645,
+      "shift_xy_mm": [
+        0.004,
+        -0.001
+      ],
+      "max_tilt_deg": 1.422
+    },
+    {
+      "arm": "R",
+      "target": "middle",
+      "real_frame": 210,
+      "tip_z_mm": 44.66,
+      "off_center_mm": 6.93,
+      "load_proxy": -7.922,
+      "contacts": [
+        [
+          "R-middle",
+          208.95
+        ]
+      ],
+      "triggers": [
+        "middle"
+      ],
+      "travel_mm": 5.645,
+      "shift_xy_mm": [
+        -0.001,
+        -0.005
+      ],
+      "max_tilt_deg": 1.125
+    },
+    {
+      "arm": "R",
+      "target": "middle",
+      "real_frame": 241,
+      "tip_z_mm": 44.46,
+      "off_center_mm": 13.23,
+      "load_proxy": -9.102,
+      "contacts": [
+        [
+          "R-middle",
+          239.37
+        ]
+      ],
+      "triggers": [
+        "middle"
+      ],
+      "travel_mm": 5.644,
+      "shift_xy_mm": [
+        -6.06,
+        -0.735
+      ],
+      "max_tilt_deg": 32.545
+    },
+    {
+      "arm": "R",
+      "target": "middle",
+      "real_frame": 304,
+      "tip_z_mm": 48.31,
+      "off_center_mm": 14.68,
+      "load_proxy": -13.17,
+      "contacts": [
+        [
+          "R-middle",
+          303.64
+        ]
+      ],
+      "triggers": [
+        "middle"
+      ],
+      "travel_mm": 5.64,
+      "shift_xy_mm": [
+        -0.013,
+        -0.02
+      ],
+      "max_tilt_deg": 1.036
+    },
+    {
+      "arm": "R",
+      "target": "confirm",
+      "real_frame": 365,
+      "tip_z_mm": 41.68,
+      "off_center_mm": 11.47,
+      "load_proxy": -9.66,
+      "contacts": [
+        [
+          "R-confirm",
+          364.22
+        ]
+      ],
+      "triggers": [
+        "confirm"
+      ],
+      "travel_mm": 5.632,
+      "shift_xy_mm": [
+        -11.115,
+        -3.141
+      ],
+      "max_tilt_deg": 11.009
+    },
+    {
+      "arm": "L",
+      "target": "left",
+      "real_frame": 431,
+      "tip_z_mm": 44.11,
+      "off_center_mm": 17.19,
+      "load_proxy": -8.517,
+      "contacts": [
+        [
+          "L-left",
+          431.88
+        ]
+      ],
+      "triggers": [
+        "left"
+      ],
+      "travel_mm": 5.673,
+      "shift_xy_mm": [
+        0.001,
+        0.0
+      ],
+      "max_tilt_deg": 1.207
+    },
+    {
+      "arm": "L",
+      "target": "left",
+      "real_frame": 461,
+      "tip_z_mm": 39.36,
+      "off_center_mm": 16.46,
+      "load_proxy": -8.0,
+      "contacts": [
+        [
+          "L-left",
+          461.29
+        ]
+      ],
+      "triggers": [
+        "left"
+      ],
+      "travel_mm": 5.653,
+      "shift_xy_mm": [
+        0.001,
+        -0.0
+      ],
+      "max_tilt_deg": 0.499
+    },
+    {
+      "arm": "L",
+      "target": "left",
+      "real_frame": 491,
+      "tip_z_mm": 41.31,
+      "off_center_mm": 3.8,
+      "load_proxy": -4.874,
+      "contacts": [
+        [
+          "L-left",
+          491.01
+        ]
+      ],
+      "triggers": [
+        "left"
+      ],
+      "travel_mm": 5.648,
+      "shift_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "max_tilt_deg": 1.122
+    },
+    {
+      "arm": "L",
+      "target": "left",
+      "real_frame": 523,
+      "tip_z_mm": 42.32,
+      "off_center_mm": 5.39,
+      "load_proxy": -7.536,
+      "contacts": [
+        [
+          "L-left",
+          522.22
+        ]
+      ],
+      "triggers": [
+        "left"
+      ],
+      "travel_mm": 5.657,
+      "shift_xy_mm": [
+        -0.008,
+        -0.028
+      ],
+      "max_tilt_deg": 2.206
+    },
+    {
+      "arm": "L",
+      "target": "left",
+      "real_frame": 553,
+      "tip_z_mm": 41.0,
+      "off_center_mm": 7.42,
+      "load_proxy": -6.628,
+      "contacts": [
+        [
+          "L-left",
+          552.09
+        ]
+      ],
+      "triggers": [
+        "left"
+      ],
+      "travel_mm": 5.654,
+      "shift_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "max_tilt_deg": 0.882
+    },
+    {
+      "arm": "R",
+      "target": "confirm",
+      "real_frame": 588,
+      "tip_z_mm": 40.96,
+      "off_center_mm": 14.63,
+      "load_proxy": -8.18,
+      "contacts": [
+        [
+          "R-confirm",
+          588.14
+        ]
+      ],
+      "triggers": [
+        "confirm"
+      ],
+      "travel_mm": 5.639,
+      "shift_xy_mm": [
+        -1.72,
+        -0.835
+      ],
+      "max_tilt_deg": 2.371
+    }
+  ]
+}

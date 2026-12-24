@@ -1,0 +1,26 @@
+{
+  "rationale": "The nominal replay reproduces all ten intended triggers and releases with no unexpected events. Excessive base drift is the sole failed guard. Both candidates increase base friction and mass to resist sliding while preserving substantial press travel. The first isolates base stabilization. The second tests stronger stabilization with a lighter cap and moderately increased damping to reduce transient motion. These are shared hypotheses for all three buttons. Replay alone cannot identify the physical coefficients, and compliance with the drift guard remains unverified.",
+  "evidence": {
+    "base": "left accumulates signed displacement (-0.012233, -0.052198) m over seven presses. middle moves (-0.011449, -0.018854) m in one press. confirm moves (-0.008458, -0.006637) m over two presses. All exceed the 0.003 m guard, with consistently negative final coordinates despite different arms and contact offsets. This supports increasing base_mu to 1.90\u20132.00 and base_mass to 0.320\u20130.390 kg. middle shows that repeated contacts alone cannot explain the drift. confirm has the greatest tilt despite the smallest drift, so sliding and rocking require separate evaluation.",
+    "cap": "left, middle and confirm all trigger reliably. The fixed grip coefficient of 1.32 dominates nominal cap friction under the specified maximum rule, so lowering cap_mu would provide no effective friction reduction. Both candidates retain 0.50. The second reduces cap_mass from 0.023 to 0.016 kg as a weakly supported test of reduced moving inertia. No direct cap motion measurements establish its mass.",
+    "drive": "Simulated travel spans 0.005606\u20130.005677 m across left, middle and confirm, comfortably exceeding the 0.0027 m trigger threshold. Timing and release already pass. Both candidates retain stiffness at 1050 N/m, giving 0.5775 N preload force, greater than either proposed cap weight. The second increases damping to 9.0 N\u00b7s/m to test transient suppression. Load proxies and simulated travel provide insufficient evidence to identify damping or stiffness independently."
+  },
+  "models": [
+    {
+      "stiffness": 1050.0,
+      "damping": 6.5,
+      "base_mu": 1.9,
+      "cap_mu": 0.5,
+      "base_mass": 0.32,
+      "cap_mass": 0.023
+    },
+    {
+      "stiffness": 1050.0,
+      "damping": 9.0,
+      "base_mu": 2.0,
+      "cap_mu": 0.5,
+      "base_mass": 0.39,
+      "cap_mass": 0.016
+    }
+  ]
+}

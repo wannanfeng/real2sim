@@ -1,0 +1,1449 @@
+{
+  "version": "CRF-v2",
+  "score": 55.33328728369425,
+  "weights": {
+    "assets": 0.05,
+    "interaction": 0.35,
+    "dynamics": 0.3,
+    "protection": 0.15,
+    "goal": 0.15
+  },
+  "parts": {
+    "assets": 0.9999999999897349,
+    "interaction": 0.5118659959953471,
+    "dynamics": 0.6000057813126866,
+    "protection": 0.6611869323018551,
+    "goal": 0.3
+  },
+  "accepted": false,
+  "status": "provisional",
+  "failed": [
+    "max_base_drift_mm",
+    "max_tilt_deg",
+    "sequence",
+    "press_7_triggers",
+    "press_8_triggers",
+    "instruction_sequence"
+  ],
+  "missing": [],
+  "invalid": [],
+  "reference_supported": true,
+  "legacy_score": 80.79023113453715,
+  "legacy_physical_pass": false,
+  "contact_f1": 1.0,
+  "response": 0.8333333333333334,
+  "stages": {
+    "press_1": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 0.9663807094096639,
+      "interaction": 0.9663807094096639,
+      "response": 1.0,
+      "observed": [
+        [
+          "L-left",
+          155.44044677753786
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_1.travel",
+          "stage": "press_1",
+          "object": "left",
+          "kind": "min",
+          "value": 5.648883582842942,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "press_1.reset",
+          "stage": "press_1",
+          "object": "left",
+          "kind": "abs",
+          "value": 0.0006999263410055766,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9999992345367066,
+          "within": true
+        },
+        {
+          "id": "press_1.drift",
+          "stage": "press_1",
+          "object": "left",
+          "kind": "abs",
+          "value": 0.8374947708007889,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9277013964471846,
+          "within": true
+        },
+        {
+          "id": "press_1.tilt",
+          "stage": "press_1",
+          "object": "left",
+          "kind": "abs",
+          "value": 1.5371877077500364,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.8713198828460976,
+          "within": true
+        },
+        {
+          "id": "press_1.duration",
+          "stage": "press_1",
+          "object": "left",
+          "kind": "abs",
+          "value": 408.3333333333333,
+          "target": 317.6002540931014,
+          "tol": 206.4401651605159,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.8381025319304102,
+          "within": true
+        }
+      ],
+      "dynamics": 0.8916957782634118
+    },
+    "press_2": {
+      "weight": 2.0,
+      "reasons": [
+        "eccentric >=12 mm"
+      ],
+      "contact": 0.9891844999412707,
+      "interaction": 0.9891844999412707,
+      "response": 1.0,
+      "observed": [
+        [
+          "L-left",
+          212.68630622146864
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_2.travel",
+          "stage": "press_2",
+          "object": "left",
+          "kind": "min",
+          "value": 5.663570192770683,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "press_2.reset",
+          "stage": "press_2",
+          "object": "left",
+          "kind": "abs",
+          "value": 0.0007023571958676566,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9999992292105463,
+          "within": true
+        },
+        {
+          "id": "press_2.drift",
+          "stage": "press_2",
+          "object": "left",
+          "kind": "abs",
+          "value": 5.16756455640495,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.25207454942232377,
+          "within": false
+        },
+        {
+          "id": "press_2.tilt",
+          "stage": "press_2",
+          "object": "left",
+          "kind": "abs",
+          "value": 6.950732397835353,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.24878452871927415,
+          "within": false
+        },
+        {
+          "id": "press_2.duration",
+          "stage": "press_2",
+          "object": "left",
+          "kind": "abs",
+          "value": 408.3333333333333,
+          "target": 362.3617498165866,
+          "tol": 235.5351373807813,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9633030107163333,
+          "within": true
+        }
+      ],
+      "dynamics": 0.5152131696559269
+    },
+    "press_3": {
+      "weight": 2.0,
+      "reasons": [
+        "eccentric >=12 mm"
+      ],
+      "contact": 0.9978065031028469,
+      "interaction": 0.9978065031028469,
+      "response": 1.0,
+      "observed": [
+        [
+          "L-left",
+          275.85934129914716
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_3.travel",
+          "stage": "press_3",
+          "object": "left",
+          "kind": "min",
+          "value": 5.650163357193602,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "press_3.reset",
+          "stage": "press_3",
+          "object": "left",
+          "kind": "abs",
+          "value": 0.0007132625047841951,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9999992050890683,
+          "within": true
+        },
+        {
+          "id": "press_3.drift",
+          "stage": "press_3",
+          "object": "left",
+          "kind": "abs",
+          "value": 1.7892427032080265,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.7376209108114975,
+          "within": true
+        },
+        {
+          "id": "press_3.tilt",
+          "stage": "press_3",
+          "object": "left",
+          "kind": "abs",
+          "value": 0.5057126795694116,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.984267389200995,
+          "within": true
+        },
+        {
+          "id": "press_3.duration",
+          "stage": "press_3",
+          "object": "left",
+          "kind": "abs",
+          "value": 441.66666666666663,
+          "target": 416.903980360604,
+          "tol": 270.9875872343926,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9917189514983435,
+          "within": true
+        }
+      ],
+      "dynamics": 0.8606811391165875
+    },
+    "press_4": {
+      "weight": 2.0,
+      "reasons": [
+        "confirm"
+      ],
+      "contact": 0.9215339893486666,
+      "interaction": 0.9215339893486666,
+      "response": 1.0,
+      "observed": [
+        [
+          "R-confirm",
+          382.1246003631854
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_4.travel",
+          "stage": "press_4",
+          "object": "confirm",
+          "kind": "min",
+          "value": 5.6490973550444155,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "press_4.reset",
+          "stage": "press_4",
+          "object": "confirm",
+          "kind": "abs",
+          "value": 0.0006963902489814393,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9999992422515447,
+          "within": true
+        },
+        {
+          "id": "press_4.drift",
+          "stage": "press_4",
+          "object": "confirm",
+          "kind": "abs",
+          "value": 0.47028880011685914,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9760148095950923,
+          "within": true
+        },
+        {
+          "id": "press_4.tilt",
+          "stage": "press_4",
+          "object": "confirm",
+          "kind": "abs",
+          "value": 1.267481075285524,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9087548620655267,
+          "within": true
+        },
+        {
+          "id": "press_4.duration",
+          "stage": "press_4",
+          "object": "confirm",
+          "kind": "abs",
+          "value": 425.0,
+          "target": 388.27338690553006,
+          "tol": 252.37770148859454,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9792623820225992,
+          "within": true
+        }
+      ],
+      "dynamics": 0.9471857003383821
+    },
+    "press_5": {
+      "weight": 2.0,
+      "reasons": [
+        "eccentric >=12 mm"
+      ],
+      "contact": 0.8877822451192653,
+      "interaction": 0.8877822451192653,
+      "response": 1.0,
+      "observed": [
+        [
+          "L-middle",
+          473.9334067893033
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_5.travel",
+          "stage": "press_5",
+          "object": "middle",
+          "kind": "min",
+          "value": 5.668606127977424,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "press_5.reset",
+          "stage": "press_5",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.0006985148708275137,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.999999237620855,
+          "within": true
+        },
+        {
+          "id": "press_5.drift",
+          "stage": "press_5",
+          "object": "middle",
+          "kind": "abs",
+          "value": 3.4702304881608157,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.4277058407301005,
+          "within": false
+        },
+        {
+          "id": "press_5.tilt",
+          "stage": "press_5",
+          "object": "middle",
+          "kind": "abs",
+          "value": 1.769047092020153,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.8364032987657372,
+          "within": true
+        },
+        {
+          "id": "press_5.duration",
+          "stage": "press_5",
+          "object": "middle",
+          "kind": "abs",
+          "value": 445.83333333333337,
+          "target": 361.259342176434,
+          "tol": 234.8185724146821,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.8851746604813746,
+          "within": true
+        }
+      ],
+      "dynamics": 0.6689963008038082
+    },
+    "press_6": {
+      "weight": 2.0,
+      "reasons": [
+        "eccentric >=12 mm"
+      ],
+      "contact": 0.9951115229873715,
+      "interaction": 0.9951115229873715,
+      "response": 1.0,
+      "observed": [
+        [
+          "L-middle",
+          521.7897324929176
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_6.travel",
+          "stage": "press_6",
+          "object": "middle",
+          "kind": "min",
+          "value": 5.659138279552995,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "press_6.reset",
+          "stage": "press_6",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.0006982613810812551,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9999992381740861,
+          "within": true
+        },
+        {
+          "id": "press_6.drift",
+          "stage": "press_6",
+          "object": "middle",
+          "kind": "abs",
+          "value": 5.458407067169448,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.2319933962065524,
+          "within": false
+        },
+        {
+          "id": "press_6.tilt",
+          "stage": "press_6",
+          "object": "middle",
+          "kind": "abs",
+          "value": 4.079413738207677,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.49017180340149613,
+          "within": false
+        },
+        {
+          "id": "press_6.duration",
+          "stage": "press_6",
+          "object": "middle",
+          "kind": "abs",
+          "value": 350.0,
+          "target": 287.6870001336253,
+          "tol": 186.99655008685644,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9000553920978169,
+          "within": true
+        }
+      ],
+      "dynamics": 0.5274637380682152
+    },
+    "press_7": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 0.6860452152408237,
+      "interaction": 0.0,
+      "response": 0.0,
+      "observed": [
+        [
+          "L-middle",
+          569.0294503831027
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_7.travel",
+          "stage": "press_7",
+          "object": "middle",
+          "kind": "min",
+          "value": 1.7967803681456875,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.6907842399287171,
+          "within": false
+        },
+        {
+          "id": "press_7.reset",
+          "stage": "press_7",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.0007065937626143375,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.999999219883819,
+          "within": true
+        },
+        {
+          "id": "press_7.drift",
+          "stage": "press_7",
+          "object": "middle",
+          "kind": "abs",
+          "value": 5.456163340363886,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.2321399373578868,
+          "within": false
+        },
+        {
+          "id": "press_7.tilt",
+          "stage": "press_7",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.4954305617521333,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9848910667455666,
+          "within": true
+        },
+        {
+          "id": "press_7.duration",
+          "stage": "press_7",
+          "object": "middle",
+          "kind": "abs",
+          "value": 145.83333333333334,
+          "target": 368.1326666849486,
+          "tol": 239.2862333452166,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.5367514205394849,
+          "within": true
+        }
+      ],
+      "dynamics": 0.5062038810778117
+    },
+    "press_8": {
+      "weight": 2.0,
+      "reasons": [
+        "eccentric >=12 mm"
+      ],
+      "contact": 0.8820881752698623,
+      "interaction": 0.0,
+      "response": 0.0,
+      "observed": [
+        [
+          "L-middle",
+          619.9031583466277
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_8.travel",
+          "stage": "press_8",
+          "object": "middle",
+          "kind": "min",
+          "value": 1.7707845168798282,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.6785330426244099,
+          "within": false
+        },
+        {
+          "id": "press_8.reset",
+          "stage": "press_8",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.000713823037875151,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9999992038391817,
+          "within": true
+        },
+        {
+          "id": "press_8.drift",
+          "stage": "press_8",
+          "object": "middle",
+          "kind": "abs",
+          "value": 5.457459725124338,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.2320552533068733,
+          "within": false
+        },
+        {
+          "id": "press_8.tilt",
+          "stage": "press_8",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.4948547427024229,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9849256382294604,
+          "within": true
+        },
+        {
+          "id": "press_8.duration",
+          "stage": "press_8",
+          "object": "middle",
+          "kind": "abs",
+          "value": 270.8333333333333,
+          "target": 382.2138467155469,
+          "tol": 248.43900036510547,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.8326449772933668,
+          "within": true
+        }
+      ],
+      "dynamics": 0.5402010751579444
+    },
+    "press_9": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 0.9569347428388757,
+      "interaction": 0.9569347428388757,
+      "response": 1.0,
+      "observed": [
+        [
+          "L-middle",
+          673.6364197020507
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_9.travel",
+          "stage": "press_9",
+          "object": "middle",
+          "kind": "min",
+          "value": 5.610897486796792,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "press_9.reset",
+          "stage": "press_9",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.0006778013479692553,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9999992821650975,
+          "within": true
+        },
+        {
+          "id": "press_9.drift",
+          "stage": "press_9",
+          "object": "middle",
+          "kind": "abs",
+          "value": 10.579910544816206,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.07442044634833227,
+          "within": false
+        },
+        {
+          "id": "press_9.tilt",
+          "stage": "press_9",
+          "object": "middle",
+          "kind": "abs",
+          "value": 1.1101819041603815,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9284779582633493,
+          "within": true
+        },
+        {
+          "id": "press_9.duration",
+          "stage": "press_9",
+          "object": "middle",
+          "kind": "abs",
+          "value": 416.6666666666667,
+          "target": 430.7261618526468,
+          "tol": 279.9720052042204,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9974845457963172,
+          "within": true
+        }
+      ],
+      "dynamics": 0.5098140464481044
+    },
+    "press_10": {
+      "weight": 2.0,
+      "reasons": [
+        "eccentric >=12 mm"
+      ],
+      "contact": 0.5042550819450279,
+      "interaction": 0.5042550819450279,
+      "response": 1.0,
+      "observed": [
+        [
+          "L-middle",
+          727.9745772240188
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_10.travel",
+          "stage": "press_10",
+          "object": "middle",
+          "kind": "min",
+          "value": 4.038540665748365,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "press_10.reset",
+          "stage": "press_10",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.0007106544386569158,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9999992108916677,
+          "within": true
+        },
+        {
+          "id": "press_10.drift",
+          "stage": "press_10",
+          "object": "middle",
+          "kind": "abs",
+          "value": 11.144953442702292,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.06756250177987697,
+          "within": false
+        },
+        {
+          "id": "press_10.tilt",
+          "stage": "press_10",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.7862948008783553,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9627963738698606,
+          "within": true
+        },
+        {
+          "id": "press_10.duration",
+          "stage": "press_10",
+          "object": "middle",
+          "kind": "abs",
+          "value": 312.5,
+          "target": 439.5104861163835,
+          "tol": 285.6818159756493,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.8349630408976443,
+          "within": true
+        }
+      ],
+      "dynamics": 0.4908635360046366
+    },
+    "press_11": {
+      "weight": 1.0,
+      "reasons": [],
+      "contact": 0.9991524382608176,
+      "interaction": 0.9991524382608176,
+      "response": 1.0,
+      "observed": [
+        [
+          "L-middle",
+          783.0873757768784
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_11.travel",
+          "stage": "press_11",
+          "object": "middle",
+          "kind": "min",
+          "value": 5.537936209555796,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "press_11.reset",
+          "stage": "press_11",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.0007242301192649452,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9999991804549442,
+          "within": true
+        },
+        {
+          "id": "press_11.drift",
+          "stage": "press_11",
+          "object": "middle",
+          "kind": "abs",
+          "value": 11.150282929806956,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.06750229031149453,
+          "within": false
+        },
+        {
+          "id": "press_11.tilt",
+          "stage": "press_11",
+          "object": "middle",
+          "kind": "abs",
+          "value": 0.9095647320719091,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.950835391986697,
+          "within": true
+        },
+        {
+          "id": "press_11.duration",
+          "stage": "press_11",
+          "object": "middle",
+          "kind": "abs",
+          "value": 445.83333333333337,
+          "target": 560.2161335836438,
+          "tol": 364.14048682936846,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9101917174631865,
+          "within": true
+        }
+      ],
+      "dynamics": 0.49842434575055644
+    },
+    "press_12": {
+      "weight": 2.0,
+      "reasons": [
+        "eccentric >=12 mm",
+        "confirm"
+      ],
+      "contact": 0.9337670089816114,
+      "interaction": 0.9337670089816114,
+      "response": 1.0,
+      "observed": [
+        [
+          "R-confirm",
+          859.2010139886625
+        ]
+      ],
+      "probes": [
+        {
+          "id": "press_12.travel",
+          "stage": "press_12",
+          "object": "confirm",
+          "kind": "min",
+          "value": 5.6342515384130225,
+          "target": 2.7,
+          "tol": 1.35,
+          "unit": "mm",
+          "source": "Trigger threshold. No extra credit for pressing harder.",
+          "origin": "guard",
+          "required": false,
+          "credit": 1.0,
+          "within": true
+        },
+        {
+          "id": "press_12.reset",
+          "stage": "press_12",
+          "object": "confirm",
+          "kind": "abs",
+          "value": 0.0007047403320692552,
+          "target": 0.0,
+          "tol": 0.8,
+          "unit": "mm",
+          "source": "Engineering end-of-window reset margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9999992239710151,
+          "within": true
+        },
+        {
+          "id": "press_12.drift",
+          "stage": "press_12",
+          "object": "confirm",
+          "kind": "abs",
+          "value": 0.25250192494301177,
+          "target": 0.0,
+          "tol": 3.0,
+          "unit": "mm",
+          "source": "Free base stability margin from initial state",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9929656961745987,
+          "within": true
+        },
+        {
+          "id": "press_12.tilt",
+          "stage": "press_12",
+          "object": "confirm",
+          "kind": "abs",
+          "value": 0.8314088143328303,
+          "target": 0.0,
+          "tol": 4.0,
+          "unit": "deg",
+          "source": "Base tilt margin",
+          "origin": "guard",
+          "required": false,
+          "credit": 0.9585866244199416,
+          "within": true
+        },
+        {
+          "id": "press_12.duration",
+          "stage": "press_12",
+          "object": "confirm",
+          "kind": "abs",
+          "value": 358.3333333333333,
+          "target": 299.17791204979187,
+          "tol": 194.46564283236472,
+          "unit": "ms",
+          "source": "Contact occupancy vs local follower effort half-prominence width. Weak proxy.",
+          "origin": "proxy",
+          "required": false,
+          "credit": 0.9153029653474315,
+          "within": true
+        }
+      ],
+      "dynamics": 0.950143727328531
+    }
+  },
+  "signature": "81355345ab2b65dd24acbe02ee65b2964f3c841c173377ff35d1013d06411b15",
+  "n_probes": 60,
+  "instrumented_stages": 12,
+  "probe_coverage": 1.0,
+  "diagnostics": {
+    "presses": {
+      "press_1": {
+        "button": "left",
+        "attempt_frame": 156,
+        "offset_mm": 8.369,
+        "target_contacts": [
+          [
+            "L-left",
+            155.44044677753786
+          ]
+        ],
+        "max_stroke_mm": 5.6489,
+        "triggered": [
+          0
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 10.236577,
+        "load_width_ms": 317.6,
+        "contact_ms": 408.333,
+        "base_shift_mm": [
+          0.001,
+          0.0,
+          -0.0
+        ]
+      },
+      "press_2": {
+        "button": "left",
+        "attempt_frame": 213,
+        "offset_mm": 13.043,
+        "target_contacts": [
+          [
+            "L-left",
+            212.68630622146864
+          ]
+        ],
+        "max_stroke_mm": 5.6636,
+        "triggered": [
+          0
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 10.077728,
+        "load_width_ms": 362.362,
+        "contact_ms": 408.333,
+        "base_shift_mm": [
+          -1.751,
+          -0.308,
+          -0.025
+        ]
+      },
+      "press_3": {
+        "button": "left",
+        "attempt_frame": 276,
+        "offset_mm": 16.713,
+        "target_contacts": [
+          [
+            "L-left",
+            275.85934129914716
+          ]
+        ],
+        "max_stroke_mm": 5.6502,
+        "triggered": [
+          0
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 9.608351,
+        "load_width_ms": 416.904,
+        "contact_ms": 441.667,
+        "base_shift_mm": [
+          0.001,
+          0.0,
+          0.025
+        ]
+      },
+      "press_4": {
+        "button": "confirm",
+        "attempt_frame": 383,
+        "offset_mm": 8.194,
+        "target_contacts": [
+          [
+            "R-confirm",
+            382.1246003631854
+          ]
+        ],
+        "max_stroke_mm": 5.6491,
+        "triggered": [
+          2
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 9.329997,
+        "load_width_ms": 388.273,
+        "contact_ms": 425.0,
+        "base_shift_mm": [
+          -0.001,
+          -0.0,
+          0.009
+        ]
+      },
+      "press_5": {
+        "button": "middle",
+        "attempt_frame": 475,
+        "offset_mm": 23.094,
+        "target_contacts": [
+          [
+            "L-middle",
+            473.9334067893033
+          ]
+        ],
+        "max_stroke_mm": 5.6686,
+        "triggered": [
+          1
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 10.689524,
+        "load_width_ms": 361.259,
+        "contact_ms": 445.833,
+        "base_shift_mm": [
+          -2.544,
+          -2.17,
+          0.0
+        ]
+      },
+      "press_6": {
+        "button": "middle",
+        "attempt_frame": 522,
+        "offset_mm": 20.008,
+        "target_contacts": [
+          [
+            "L-middle",
+            521.7897324929176
+          ]
+        ],
+        "max_stroke_mm": 5.6591,
+        "triggered": [
+          1
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 7.609893,
+        "load_width_ms": 287.687,
+        "contact_ms": 350.0,
+        "base_shift_mm": [
+          -2.342,
+          -0.255,
+          -0.005
+        ]
+      },
+      "press_7": {
+        "button": "middle",
+        "attempt_frame": 567,
+        "offset_mm": 7.547,
+        "target_contacts": [
+          [
+            "L-middle",
+            569.0294503831027
+          ]
+        ],
+        "max_stroke_mm": 1.7968,
+        "triggered": [],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 0.226808,
+        "load_width_ms": 368.133,
+        "contact_ms": 145.833,
+        "base_shift_mm": [
+          -0.0,
+          0.0,
+          0.005
+        ]
+      },
+      "press_8": {
+        "button": "middle",
+        "attempt_frame": 621,
+        "offset_mm": 16.638,
+        "target_contacts": [
+          [
+            "L-middle",
+            619.9031583466277
+          ]
+        ],
+        "max_stroke_mm": 1.7708,
+        "triggered": [],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 0.449182,
+        "load_width_ms": 382.214,
+        "contact_ms": 270.833,
+        "base_shift_mm": [
+          -0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "press_9": {
+        "button": "middle",
+        "attempt_frame": 673,
+        "offset_mm": 9.397,
+        "target_contacts": [
+          [
+            "L-middle",
+            673.6364197020507
+          ]
+        ],
+        "max_stroke_mm": 5.6109,
+        "triggered": [
+          1
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 6.770247,
+        "load_width_ms": 430.726,
+        "contact_ms": 416.667,
+        "base_shift_mm": [
+          -2.277,
+          -5.357,
+          0.0
+        ]
+      },
+      "press_10": {
+        "button": "middle",
+        "attempt_frame": 725,
+        "offset_mm": 19.487,
+        "target_contacts": [
+          [
+            "L-middle",
+            727.9745772240188
+          ]
+        ],
+        "max_stroke_mm": 4.0385,
+        "triggered": [
+          1
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 1.179101,
+        "load_width_ms": 439.51,
+        "contact_ms": 312.5,
+        "base_shift_mm": [
+          -0.783,
+          -0.027,
+          -0.006
+        ]
+      },
+      "press_11": {
+        "button": "middle",
+        "attempt_frame": 783,
+        "offset_mm": 11.711,
+        "target_contacts": [
+          [
+            "L-middle",
+            783.0873757768784
+          ]
+        ],
+        "max_stroke_mm": 5.5379,
+        "triggered": [
+          1
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 2.28988,
+        "load_width_ms": 560.216,
+        "contact_ms": 445.833,
+        "base_shift_mm": [
+          -0.0,
+          -0.0,
+          0.002
+        ]
+      },
+      "press_12": {
+        "button": "confirm",
+        "attempt_frame": 860,
+        "offset_mm": 22.834,
+        "target_contacts": [
+          [
+            "R-confirm",
+            859.2010139886625
+          ]
+        ],
+        "max_stroke_mm": 5.6343,
+        "triggered": [
+          2
+        ],
+        "reset_mm": 0.0007,
+        "simulated_impulse_magnitudes_Ns": 7.00547,
+        "load_width_ms": 299.178,
+        "contact_ms": 358.333,
+        "base_shift_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "source_supported": true,
+    "max_drift_by_button_mm": [
+      5.168,
+      11.15,
+      0.47
+    ],
+    "max_tilt_by_button_deg": [
+      6.951,
+      4.079,
+      1.267
+    ]
+  }
+}

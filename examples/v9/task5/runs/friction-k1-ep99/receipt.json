@@ -1,0 +1,19 @@
+{
+  "id": "friction-k1-ep99",
+  "episode": 99,
+  "settings": "22575ed04afb96f2b5d28b2f9260c7ec50c2047526ca6f1f63b0846ad847444c",
+  "solver": {
+    "request": "123d6ab94ae0efbabecbc11eaf146148ab06546e2dae277fce9cc9aaba1b6ebc",
+    "measurement": "65b4d16334b9aae9aee484100ba32a93af50877be6fa6f349526002aeebceb66",
+    "model": "22575ed04afb96f2b5d28b2f9260c7ec50c2047526ca6f1f63b0846ad847444c",
+    "traces": {
+      "config.json": "68b2e0246651d911315694872256675a93271bcb39d0e8143546436579db4dc3",
+      "substeps.npz": "68ec6ab3d15b57d20139c54befb3672eef02db7bcf70c7fd6b5e5000df70588e",
+      "construction.usdc": "bb6945e294dbef2fca34f92be7d437a8e604513d4b2768421d6507fd83ff9d09",
+      "geometry.json": "dd0fc4e67e0aa4373a9a93c8c5ede73129347b1337afe19d9284801473778a7c",
+      "cooked.json": "fdfd804c6c4dea4a47a2e827179de2e44f291abb0de75c5575daf8dce3ac4133",
+      "states.npz": "433fd0efdabe729d8241a997729aa91ad67e88beeaf22f3ac8703619d4062b44"
+    },
+    "seconds": 56.0506
+  }
+}

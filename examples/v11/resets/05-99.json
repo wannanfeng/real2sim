@@ -1,0 +1,31 @@
+{
+  "layout": [
+    [
+      876.8,
+      437.5,
+      0.35,
+      137.5
+    ],
+    [
+      291.69,
+      325.3,
+      0.55,
+      -64
+    ],
+    [
+      807.6,
+      240.3,
+      0.55,
+      -0.66
+    ]
+  ],
+  "table_mm": 16,
+  "model": {
+    "rack_mass": 0.203,
+    "mug_mass": 0.046,
+    "table_mu": 0.85,
+    "rack_mu": 0.85,
+    "mug_mu": 0.52
+  },
+  "evidence": "Grip F121-140: test lower end of corrected table height at higher wood and desk traction. Wrist cap and first overhead rim centers with clearance from the right initial pad."
+}

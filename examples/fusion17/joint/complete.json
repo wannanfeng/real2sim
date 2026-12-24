@@ -1,0 +1,23 @@
+{
+  "freeze": "56022194fd5511a3aeabb2afe5ed9c6163c86a85895bbcfd70ada4045654d463",
+  "tests": "acf16474e0ece98d8481067ab3d86d9d5b2f129936f517703c74eb974f16bbd1",
+  "total": 71,
+  "turns": 10,
+  "threads": 5,
+  "stages": [
+    "nominal-s0",
+    "nominal-s1",
+    "expert-r1-s0",
+    "expert-r1-s1",
+    "expert-r2-s0",
+    "expert-r2-s1",
+    "transfer-s0",
+    "transfer-s1",
+    "master-r1-s0",
+    "master-r1-s1",
+    "master-r2-s0",
+    "master-r2-s1",
+    "heldout-s0",
+    "heldout-s1"
+  ]
+}

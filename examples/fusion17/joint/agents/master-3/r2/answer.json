@@ -1,0 +1,18 @@
+{
+  "rationale": "The latest 1050 N/m model retains both mandatory passes and improves mean performance over the 1450 N/m model. The 210 N/m experiment increases shallow compression but still misses both unresolved triggers and loses stability in 161. Pursue a smaller stiffness reduction to 900 N/m while preserving the successful base, cap and damping configuration. This isolates the compliance hypothesis and prioritizes retaining two mandatory passes. The proposed shared model remains unverified, and replay cannot uniquely identify the physical coefficients.",
+  "evidence": {
+    "base": "Retain base_mass 0.400 kg and base_mu 2.0. Nominal middle displacement in 161 reaches (+0.054784, -0.068811) m, while left in 159 reaches (-0.012233, -0.052198) m. The current best reduces these residuals to (-0.000783, -0.000119) m and (-0.000022, -0.000022) m respectively. The 159 expert's winner passes locally but exceeds both middle stability limits in 161. The 173 expert's lighter base configuration fails stability across all three joint tests. Even with maximum base stabilization, the latest very soft model produces 0.009520 m middle peak drift despite ending at (+0.000277, +0.000075) m in 161, indicating severe transient rocking. The current best's 0.002846 m middle peak leaves limited margin.",
+    "cap": "Retain cap_mass 0.045 kg because both models passing 161 and 159 share this value. The latest 0.011 kg experiment passes 159 but produces middle and confirm tilt of approximately 0.2204 and 0.1282 rad in 161. Its simultaneous drive changes prevent attribution to cap inertia alone. The current best also reduces 159 left peak drift to 0.001043 m, weakening the earlier case for a lighter cap. Retain cap_mu 0.5 because the fixed grip coefficient determines effective friction at 1.32 throughout the lower range. Cap friction remains weakly constrained.",
+    "drive": "Reducing stiffness alone from 1450 to 1050 N/m increases the two unresolved middle travels in 173 from 0.001670 and 0.001693 m to 0.001857 and 0.001888 m while preserving both other episode passes. The 480 N/m expert model reaches 0.002136 and 0.002179 m. The latest 210 N/m experiment reaches 0.002359 and 0.002403 m, still short of 0.0027 m despite negligible lateral motion. This suggests prescribed motion may limit compression. Test 900 N/m within a conservative exploratory range of 850\u20131050 N/m, retaining 6.5 N\u00b7s/m damping because both joint two-pass models use it. Preload force is 0.495 N against cap weight of 0.44145 N, preserving positive spring return. The unresolved 173 sequence is unlikely to recover through modest softening alone. Stability in 161 and release timing also require verification. Load proxies provide no direct switch or displacement measurements."
+  },
+  "models": [
+    {
+      "stiffness": 900,
+      "damping": 6.5,
+      "base_mu": 2,
+      "cap_mu": 0.5,
+      "base_mass": 0.4,
+      "cap_mass": 0.045
+    }
+  ]
+}

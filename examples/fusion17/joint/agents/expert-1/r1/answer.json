@@ -1,0 +1,26 @@
+{
+  "rationale": "Prioritize resistance to accumulated sliding. Nominal replay produces 11 of 13 intended triggers, with both misses following substantial middle displacement. Both candidates increase base friction and mass. The first preserves nominal cap and drive dynamics to isolate stabilization. The second tests a lighter cap, softer spring and increased damping to reduce transient loading while retaining spring return. These are shared hypotheses from one demonstration, with no claim of physical identifiability. Neither candidate has been replayed, so drift, timing and sequence recovery remain unresolved.",
+  "evidence": {
+    "base": "Simulated maximum drift for left, middle and confirm is respectively 0.019355, 0.087957 and 0.058862 m against a 0.003 m limit. End shifts are (+0.004644, -0.018789), (+0.054784, -0.068811) and (-0.027496, -0.052046) m. Common negative y motion and opposing x directions support greater sliding resistance across all bodies. Middle accumulates displacement before missing two contacts. Confirm has the greatest tilt, 0.05376 rad, still below the 0.06981 rad limit. Left retains all five triggers despite intermittent slip. Test base_mu 1.92\u20132.0 and base_mass 0.35\u20130.395 kg. Replay weakly distinguishes friction from inertia.",
+    "cap": "Left and confirm trigger on every inferred attempt, while middle triggers four times before losing contact. Successful simulated travel spans 0.005608\u20130.005690 m, well above the 0.0027 m threshold. The two missed middle attempts show essentially zero travel. With grip_mu 1.32, reducing nominal cap_mu below 0.5 would leave effective grip friction unchanged under the specified mixing rule. Retain 0.5 and test cap_mass 0.016\u20130.023 kg. Evidence for changing cap inertia is weak.",
+    "drive": "Successful contacts occur within approximately 1.01 frames of inferred attempts. Nominal reset succeeds and there are no unexpected events. Preserve 1050 N/m and 6.5 N\u00b7s/m in the first candidate. The second tests 800 N/m and 9 N\u00b7s/m to reduce elastic resistance and damp relative motion. Its preload force of 0.44 N exceeds cap weight of approximately 0.157 N. Near-full simulated travel supports testing compliance, but the load proxies provide no direct switch or displacement measurements. Increased damping could affect trigger timing and release."
+  },
+  "models": [
+    {
+      "stiffness": 1050,
+      "damping": 6.5,
+      "base_mu": 2,
+      "cap_mu": 0.5,
+      "base_mass": 0.395,
+      "cap_mass": 0.023
+    },
+    {
+      "stiffness": 800,
+      "damping": 9,
+      "base_mu": 1.92,
+      "cap_mu": 0.5,
+      "base_mass": 0.35,
+      "cap_mass": 0.016
+    }
+  ]
+}

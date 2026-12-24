@@ -1,0 +1,2 @@
+id,episode,split,owner,geometry,initial,contact,motion,dynamics,physical,goal,coverage,physical_status,initial_status,physical_coverage,initial_coverage,independent,position_max_mm,rotation_max_deg
+strict-ep99,99,replay,registered,1.0,0.9313660825667684,0.375,0.593736582155601,0.2664938222512565,,0.0,0.8500000000000001,unverified,registered,0.0,1.0,False,0.4631510955837674,0.7521871897146817

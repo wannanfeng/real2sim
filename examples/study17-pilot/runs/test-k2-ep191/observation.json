@@ -1,0 +1,188 @@
+{
+  "case": "17-191",
+  "values": {
+    "sequence": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "max_base_drift_mm": 0.4642291045113152,
+    "max_digit_drift_mm": 0.0002995104476987243,
+    "max_tilt_deg": 1.1657054732852037,
+    "reset_after_each": true,
+    "outside_pad_events": 0,
+    "press_1_triggers": [],
+    "press_1_other_stroke_mm": 0.030474239734989365,
+    "press_2_triggers": [
+      2
+    ],
+    "press_2_other_stroke_mm": 0.026134687163197636,
+    "press_3_triggers": [
+      0
+    ],
+    "press_3_other_stroke_mm": 0.026134687163197636,
+    "press_4_triggers": [
+      0
+    ],
+    "press_4_other_stroke_mm": 0.026134687163197636,
+    "press_5_triggers": [
+      0
+    ],
+    "press_5_other_stroke_mm": 0.026134687163197636,
+    "press_6_triggers": [
+      0
+    ],
+    "press_6_other_stroke_mm": 0.026134687163197636,
+    "press_7_triggers": [
+      0
+    ],
+    "press_7_other_stroke_mm": 0.026134687163197636,
+    "press_8_triggers": [
+      2
+    ],
+    "press_8_other_stroke_mm": 0.026134687163197636,
+    "dynamic_bodies": true,
+    "active_colliders": true,
+    "static_table": true,
+    "joint_topology": true,
+    "slider_0_mm": 5.499999970197678,
+    "slider_1_mm": 5.499999970197678,
+    "slider_2_mm": 5.499999970197678,
+    "body_0_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_1_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_2_extent_mm": [
+      88.30000087618828,
+      88.20000290870667,
+      25.200000032782555
+    ],
+    "body_3_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_4_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ],
+    "body_5_extent_mm": [
+      70.50000131130219,
+      71.10000029206276,
+      15.49999974668026
+    ]
+  },
+  "events": {
+    "press_1": [
+      [
+        "R-middle",
+        128.72343496473565
+      ]
+    ],
+    "press_2": [
+      [
+        "R-confirm",
+        201.93452527868536
+      ]
+    ],
+    "press_3": [
+      [
+        "L-left",
+        282.6097887361612
+      ]
+    ],
+    "press_4": [
+      [
+        "L-left",
+        327.96351046646834
+      ]
+    ],
+    "press_5": [
+      [
+        "L-left",
+        364.60478116634414
+      ]
+    ],
+    "press_6": [
+      [
+        "L-left",
+        398.7752750405868
+      ]
+    ],
+    "press_7": [
+      [
+        "L-left",
+        437.1430171713777
+      ]
+    ],
+    "press_8": [
+      [
+        "R-confirm",
+        486.7565503915781
+      ]
+    ]
+  },
+  "diagnostics": {
+    "hit_frames": [
+      [
+        198.75,
+        2
+      ],
+      [
+        277.375,
+        0
+      ],
+      [
+        322.125,
+        0
+      ],
+      [
+        362.875,
+        0
+      ],
+      [
+        394.0,
+        0
+      ],
+      [
+        432.5,
+        0
+      ],
+      [
+        485.0,
+        2
+      ]
+    ],
+    "peak_stroke_mm": [
+      5.55313328174664,
+      1.8116036039340095,
+      5.526577339658333
+    ],
+    "command_sha256": "2c9146ba585d8f5e3efe939ddadf8ad64c44b57703e13f05fd11068b1b8e13a8",
+    "action_source": "replay",
+    "frames": 523,
+    "tcp_peak_mm": 11.000000000000204,
+    "tcp_rms_mm": 3.1387424048634625,
+    "tcp_peak_deg": 1.7075472925031877e-06,
+    "edited_fraction_vs_follower": 0.342911877394636,
+    "max_gap_change_mm": 0.0,
+    "params_sha256": "ca7ffec255863385f686f27d7bcce496508fe3a68a345b360229b6ec1b87200d",
+    "obs_sha256": "da376979705fd2daa29afa4259ef7e67395da2a55c46f61db45908300ad72367",
+    "source": {
+      "states.npz": "a3ea9a4597f8391c3ff7a9941afcb18a9afdf46c014483bf43d7d0e3e64558d9",
+      "substeps.npz": "cc7853ed15f7c53b518bb3d06e16f37a2d4296576e280fb77e3e57ecb076d2d6",
+      "construction.usdc": "3f429fbbb5f3c45479c96714640042b325d9972ff7e87da2f4b4ff37fcadae74"
+    }
+  }
+}

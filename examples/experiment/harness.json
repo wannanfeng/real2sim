@@ -1,0 +1,68 @@
+{
+  "cases": [
+    "17-170"
+  ],
+  "model": "cli-default",
+  "repeats": 1,
+  "budget": {
+    "calls": 3,
+    "wall_s": 600,
+    "tokens": 80000
+  },
+  "conditions": [
+    {
+      "name": "vanilla",
+      "control": "replay",
+      "backend": "codex",
+      "skill": false,
+      "tools": false,
+      "rounds": 1,
+      "stop_when_valid": false
+    },
+    {
+      "name": "skill_only",
+      "control": "replay",
+      "backend": "codex",
+      "skill": true,
+      "tools": false,
+      "rounds": 1,
+      "stop_when_valid": false
+    },
+    {
+      "name": "tools_only",
+      "control": "replay",
+      "backend": "codex",
+      "skill": false,
+      "tools": true,
+      "rounds": 1,
+      "stop_when_valid": false
+    },
+    {
+      "name": "one_pass",
+      "control": "replay",
+      "backend": "codex",
+      "skill": true,
+      "tools": true,
+      "rounds": 1,
+      "stop_when_valid": false
+    },
+    {
+      "name": "three_pass",
+      "control": "replay",
+      "backend": "codex",
+      "skill": true,
+      "tools": true,
+      "rounds": 3,
+      "stop_when_valid": false
+    },
+    {
+      "name": "until_valid",
+      "control": "replay",
+      "backend": "codex",
+      "skill": true,
+      "tools": true,
+      "rounds": 3,
+      "stop_when_valid": true
+    }
+  ]
+}

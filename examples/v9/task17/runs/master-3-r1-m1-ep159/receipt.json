@@ -1,0 +1,18 @@
+{
+  "id": "master-3-r1-m1-ep159",
+  "episode": 159,
+  "settings": "befc1f061eceaaeafd4bb2ff66813d778e9dc217e4165a4cd417c969a41e694d",
+  "solver": {
+    "request": "f36561346094d6933138ea8dd3dd52589f0e063f360f27b92b7766b517893b97",
+    "measurement": "14d1eb14c1f57fbcc57bbb7b5e264874b618a4dc1871436f542393dc3811b1f9",
+    "model": "befc1f061eceaaeafd4bb2ff66813d778e9dc217e4165a4cd417c969a41e694d",
+    "traces": {
+      "config.json": "b5de67aaa360adc6c3dc95a8cfe6daec3bd6832fd9c4533b01109eabd9022804",
+      "substeps.npz": "a11ba7b1c832b81e142d2341a6afb3c8b717abe6b833256696bdca8ee6f3fc48",
+      "construction.usdc": "0b9a8b78bd518ce480b55ad8fce9f6409d89b62a53308988a2614dac1eeffb93",
+      "states.npz": "62a165961eeb67a5284f116ee7221e4a7a198f0947c556a669553522e4de35f3",
+      "switches.json": "ba9f589e14110723e57b40913bfae9e9b8380e85e6692f1ad823e22ffae56c4e"
+    },
+    "seconds": 10.5843
+  }
+}

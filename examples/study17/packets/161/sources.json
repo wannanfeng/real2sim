@@ -1,0 +1,11 @@
+{
+  "revision": "648c6ea4ef64a3434be402fd9b149199053c3270",
+  "files": {
+    "meta/episodes/chunk-000/file-000.parquet": "aed52aca1a799ef5aae9309020f336b5fe7b667c893d474054c5dd6a179cc9aa",
+    "data/chunk-000/file-000.parquet": "91142aeafdef6946ae9d96f1d42989e46eaaad2f48d15345c40330962604d508",
+    "videos/observation.images.topdown_left/chunk-000/file-008.mp4": "060809dbf1440c64f6d7271b33cc5d01a762832e786f65717db07e699dcd3ab1"
+  },
+  "obs_sha256": "17d4fe7fc109682af8e698acfc7364505e5324b86fb49dca714df7cd858a68da",
+  "initial_sha256": "25bf5f200dd43ae91c35e9392cebfd7d8355239604bd0c07d90fa52936d3810b",
+  "metadata_sha256": "a53645693996d4d7bf8e07f2932decd880e96f22b6784d9a8f069cc50c273249"
+}

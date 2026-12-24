@@ -1,0 +1,78 @@
+{
+  "layout": [
+    [
+      156.62,
+      92.78,
+      0.6,
+      242.07
+    ],
+    [
+      516,
+      226,
+      0.6,
+      174
+    ],
+    [
+      776,
+      96,
+      0.6,
+      -24
+    ],
+    [
+      762,
+      214,
+      0.6,
+      111
+    ],
+    [
+      1044,
+      126,
+      0.6,
+      70
+    ],
+    [
+      978,
+      270,
+      5.6,
+      -3
+    ],
+    [
+      966.0,
+      327.0,
+      4.9,
+      15.0
+    ],
+    [
+      702.0,
+      291.0,
+      4.9,
+      -139.0
+    ],
+    [
+      231,
+      451,
+      0.6,
+      -1.8
+    ],
+    [
+      529.0,
+      461.0,
+      0.6,
+      3.0
+    ],
+    [
+      959.0,
+      475.0,
+      0.6,
+      1.4
+    ]
+  ],
+  "model": {
+    "digital_k": 0.0193378,
+    "analog_k": 0.013,
+    "analog_d": 9.2e-05,
+    "analog_lug_k": 0.00016
+  },
+  "table_mm": 0,
+  "evidence": "Episode 487. Fix all successful F06 stages and test the black camera midpoint with a 2 degree wrist azimuth residual as in F19. Retain all measured apertures. Check transient overlap and support."
+}

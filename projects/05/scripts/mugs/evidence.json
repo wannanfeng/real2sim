@@ -1,0 +1,421 @@
+{
+  "objects": [
+    "wooden_mug_tree_six_pegs",
+    "white_mug",
+    "pink_mug"
+  ],
+  "stages": [
+    {
+      "id": "A",
+      "begin": 0,
+      "end": 109,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "target",
+        "white_mug": "waiting",
+        "pink_mug": "waiting"
+      }
+    },
+    {
+      "id": "B",
+      "begin": 110,
+      "end": 145,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "target",
+        "white_mug": "waiting",
+        "pink_mug": "waiting"
+      }
+    },
+    {
+      "id": "C",
+      "begin": 146,
+      "end": 226,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "target",
+        "white_mug": "waiting",
+        "pink_mug": "waiting"
+      }
+    },
+    {
+      "id": "D",
+      "begin": 227,
+      "end": 390,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "target",
+        "white_mug": "waiting",
+        "pink_mug": "waiting"
+      }
+    },
+    {
+      "id": "E",
+      "begin": 391,
+      "end": 440,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "support",
+        "white_mug": "target",
+        "pink_mug": "waiting"
+      }
+    },
+    {
+      "id": "F",
+      "begin": 441,
+      "end": 529,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "support",
+        "white_mug": "target",
+        "pink_mug": "waiting"
+      }
+    },
+    {
+      "id": "G",
+      "begin": 530,
+      "end": 573,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "support",
+        "white_mug": "target",
+        "pink_mug": "waiting"
+      }
+    },
+    {
+      "id": "H",
+      "begin": 574,
+      "end": 650,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "support",
+        "white_mug": "target",
+        "pink_mug": "waiting"
+      }
+    },
+    {
+      "id": "I",
+      "begin": 651,
+      "end": 744,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "support",
+        "white_mug": "protected",
+        "pink_mug": "target"
+      }
+    },
+    {
+      "id": "J",
+      "begin": 745,
+      "end": 843,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "support",
+        "white_mug": "protected",
+        "pink_mug": "target"
+      }
+    },
+    {
+      "id": "K",
+      "begin": 844,
+      "end": 912,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "support",
+        "white_mug": "protected",
+        "pink_mug": "target"
+      }
+    },
+    {
+      "id": "L",
+      "begin": 913,
+      "end": 983,
+      "roles": {
+        "wooden_mug_tree_six_pegs": "support",
+        "white_mug": "protected",
+        "pink_mug": "target"
+      }
+    }
+  ],
+  "summarize": [
+    "x_mm",
+    "y_mm",
+    "clearance_mm",
+    "tilt_deg",
+    "yaw_deg",
+    "grip",
+    "peg",
+    "speed_mm_s"
+  ],
+  "checks": [
+    {
+      "object": "wooden_mug_tree_six_pegs",
+      "metric": "drift_mm",
+      "begin": 0,
+      "end": 109,
+      "lower": 0,
+      "upper": 10,
+      "source": "At rest before approach. The overhead view shows the endpoints. Continuity is assumed.",
+      "scope": "invariant"
+    },
+    {
+      "object": "wooden_mug_tree_six_pegs",
+      "metric": "tilt_deg",
+      "begin": 0,
+      "end": 109,
+      "lower": 0,
+      "upper": 8,
+      "source": "At rest before approach. The overhead view shows the endpoints. Continuity is assumed.",
+      "scope": "invariant"
+    },
+    {
+      "object": "white_mug",
+      "metric": "drift_mm",
+      "begin": 0,
+      "end": 390,
+      "lower": 0,
+      "upper": 10,
+      "source": "At rest before approach. The overhead view shows the endpoints. Continuity is assumed.",
+      "scope": "invariant"
+    },
+    {
+      "object": "white_mug",
+      "metric": "tilt_deg",
+      "begin": 0,
+      "end": 390,
+      "lower": 0,
+      "upper": 8,
+      "source": "At rest before approach. The overhead view shows the endpoints. Continuity is assumed.",
+      "scope": "invariant"
+    },
+    {
+      "object": "pink_mug",
+      "metric": "drift_mm",
+      "begin": 0,
+      "end": 650,
+      "lower": 0,
+      "upper": 10,
+      "source": "At rest before approach. The overhead view shows the endpoints. Continuity is assumed.",
+      "scope": "invariant"
+    },
+    {
+      "object": "pink_mug",
+      "metric": "tilt_deg",
+      "begin": 0,
+      "end": 650,
+      "lower": 0,
+      "upper": 8,
+      "source": "At rest before approach. The overhead view shows the endpoints. Continuity is assumed.",
+      "scope": "invariant"
+    },
+    {
+      "object": "wooden_mug_tree_six_pegs",
+      "metric": "grip",
+      "begin": 123,
+      "end": 140,
+      "lower": 1,
+      "upper": 1,
+      "source": "Opening and effort plateaus indicate load. Require simultaneous contact on both fingers in each frame.",
+      "scope": "anchor"
+    },
+    {
+      "object": "wooden_mug_tree_six_pegs",
+      "metric": "clearance_mm",
+      "begin": 140,
+      "end": 140,
+      "lower": 10,
+      "upper": 500,
+      "source": "Wrist and overhead views confirm lift-off",
+      "scope": "anchor"
+    },
+    {
+      "object": "white_mug",
+      "metric": "grip",
+      "begin": 426,
+      "end": 440,
+      "lower": 1,
+      "upper": 1,
+      "source": "Opening and effort plateaus indicate load. Require simultaneous contact on both fingers in each frame.",
+      "scope": "anchor"
+    },
+    {
+      "object": "white_mug",
+      "metric": "clearance_mm",
+      "begin": 440,
+      "end": 440,
+      "lower": 10,
+      "upper": 500,
+      "source": "Wrist and overhead views confirm lift-off",
+      "scope": "anchor"
+    },
+    {
+      "object": "pink_mug",
+      "metric": "grip",
+      "begin": 735,
+      "end": 744,
+      "lower": 1,
+      "upper": 1,
+      "source": "Opening and effort plateaus indicate load. Require simultaneous contact on both fingers in each frame.",
+      "scope": "anchor"
+    },
+    {
+      "object": "pink_mug",
+      "metric": "clearance_mm",
+      "begin": 744,
+      "end": 744,
+      "lower": 10,
+      "upper": 500,
+      "source": "Wrist and overhead views confirm lift-off",
+      "scope": "anchor"
+    },
+    {
+      "object": "wooden_mug_tree_six_pegs",
+      "metric": "clearance_mm",
+      "begin": 180,
+      "end": 180,
+      "lower": 20,
+      "upper": 500,
+      "source": "Right arm carrying the stand",
+      "scope": "anchor"
+    },
+    {
+      "object": "wooden_mug_tree_six_pegs",
+      "metric": "clearance_mm",
+      "begin": 220,
+      "end": 226,
+      "lower": -1,
+      "upper": 20,
+      "source": "Base descends. Contact in the last few frames is occluded.",
+      "scope": "anchor"
+    },
+    {
+      "object": "wooden_mug_tree_six_pegs",
+      "metric": "location_error_mm",
+      "begin": 345,
+      "end": 345,
+      "lower": 0,
+      "upper": 20,
+      "source": "Overhead F345 base near (588, 312) mm",
+      "scope": "anchor"
+    },
+    {
+      "object": "wooden_mug_tree_six_pegs",
+      "metric": "yaw_deg",
+      "begin": 345,
+      "end": 345,
+      "lower": 180,
+      "upper": 200,
+      "source": "Overhead F345 peg heading along SDK +X",
+      "scope": "anchor"
+    },
+    {
+      "object": "wooden_mug_tree_six_pegs",
+      "metric": "tilt_deg",
+      "begin": 245,
+      "end": 983,
+      "lower": 0,
+      "upper": 8,
+      "source": "Stand remains upright after placement",
+      "scope": "invariant"
+    },
+    {
+      "object": "wooden_mug_tree_six_pegs",
+      "metric": "grip",
+      "begin": 245,
+      "end": 983,
+      "lower": 0,
+      "upper": 0,
+      "source": "No regrasp of the stand after placement",
+      "scope": "invariant"
+    },
+    {
+      "object": "white_mug",
+      "metric": "grip",
+      "begin": 441,
+      "end": 573,
+      "lower": 1,
+      "upper": 1,
+      "source": "Continuous grasp inferred from images and measured opening",
+      "scope": "invariant"
+    },
+    {
+      "object": "white_mug",
+      "metric": "clearance_mm",
+      "begin": 441,
+      "end": 573,
+      "lower": 10,
+      "upper": 600,
+      "source": "Clear of table during transport",
+      "scope": "invariant"
+    },
+    {
+      "object": "pink_mug",
+      "metric": "grip",
+      "begin": 745,
+      "end": 912,
+      "lower": 1,
+      "upper": 1,
+      "source": "Continuous grasp inferred from images and measured opening",
+      "scope": "invariant"
+    },
+    {
+      "object": "pink_mug",
+      "metric": "clearance_mm",
+      "begin": 745,
+      "end": 912,
+      "lower": 10,
+      "upper": 600,
+      "source": "Clear of table during transport",
+      "scope": "invariant"
+    },
+    {
+      "object": "white_mug",
+      "metric": "peg",
+      "begin": 573,
+      "end": 573,
+      "lower": 1,
+      "upper": 1,
+      "source": "White handle on peg before release. Occlusion makes the timing an assumption.",
+      "scope": "anchor"
+    },
+    {
+      "object": "pink_mug",
+      "metric": "peg",
+      "begin": 897,
+      "end": 907,
+      "lower": 5,
+      "upper": 5,
+      "source": "Right wrist view shows the pink handle on peg 5",
+      "scope": "anchor"
+    },
+    {
+      "object": "white_mug",
+      "metric": "peg",
+      "begin": 650,
+      "end": 983,
+      "lower": 1,
+      "upper": 1,
+      "source": "Peg stays through the handle after release",
+      "scope": "invariant"
+    },
+    {
+      "object": "white_mug",
+      "metric": "hang",
+      "begin": 650,
+      "end": 983,
+      "lower": 1,
+      "upper": 1,
+      "source": "Peg through handle with past contact and no finger, table or base support",
+      "scope": "invariant"
+    },
+    {
+      "object": "pink_mug",
+      "metric": "peg",
+      "begin": 949,
+      "end": 983,
+      "lower": 5,
+      "upper": 5,
+      "source": "Peg stays through the handle after release",
+      "scope": "invariant"
+    },
+    {
+      "object": "pink_mug",
+      "metric": "hang",
+      "begin": 949,
+      "end": 983,
+      "lower": 1,
+      "upper": 1,
+      "source": "Peg through handle with past contact and no finger, table or base support",
+      "scope": "invariant"
+    }
+  ]
+}

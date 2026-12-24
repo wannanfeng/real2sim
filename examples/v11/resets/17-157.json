@@ -1,0 +1,44 @@
+{
+  "layout": [
+    [
+      387.9,
+      342.7,
+      0.4,
+      0.0
+    ],
+    [
+      615.8,
+      339.1,
+      0.4,
+      0.0
+    ],
+    [
+      811.9,
+      349.0,
+      0.4,
+      0.0
+    ],
+    [
+      371.8,
+      497.0,
+      0.4,
+      0.0
+    ],
+    [
+      582.3,
+      495.5,
+      0.4,
+      0.0
+    ]
+  ],
+  "model": {
+    "stiffness": 455,
+    "damping": 4.4,
+    "base_mu": 1.12,
+    "cap_mu": 0.5,
+    "base_mass": 0.132,
+    "cap_mass": 0.019
+  },
+  "table_mm": 9.08,
+  "evidence": "E157. Static fit from registered overhead F0 centers, 240 Hz measured FK sweep and J2 minus J3 load peaks. The first 157 registration generated extra impulse near the lower slider stop at F469. Lower the table while preserving independent triggers at F492, F635. Keep the 159 model and all horizontal initial estimates fixed for this ablation. All robot and solver inputs remain locked."
+}

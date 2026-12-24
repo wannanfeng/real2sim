@@ -1,0 +1,197 @@
+{
+  "task": 5,
+  "parameters": {
+    "rack_mass": {
+      "default": 0.203,
+      "lo": 0.11,
+      "hi": 0.3,
+      "unit": "kg",
+      "object": "rack",
+      "source": "SDK mesh estimate 311.803 cm3 times assumed wood density 650 kg/m3",
+      "prior_id": "P.rack_mass",
+      "origin": "engineering",
+      "locked": false,
+      "references": [
+        "solid_wood_density_kg_m3"
+      ]
+    },
+    "mug_mass": {
+      "default": 0.046,
+      "lo": 0.03,
+      "hi": 0.07,
+      "unit": "kg",
+      "object": "white_mug",
+      "source": "Both cups share SDK shell volume 42.043 cm3 times assumed density 1100 kg/m3",
+      "prior_id": "P.mug_mass",
+      "origin": "engineering",
+      "locked": false,
+      "references": [
+        "stacking_cup_mass_g"
+      ]
+    },
+    "rack_mu": {
+      "default": 0.6,
+      "lo": 0.2,
+      "hi": 0.95,
+      "unit": "1",
+      "object": "rack",
+      "source": "Weak engineering range for the rack material. Pair friction differs.",
+      "prior_id": "P.rack_mu",
+      "origin": "engineering",
+      "locked": false,
+      "references": [
+        "sliding_pair_dynamic_mu"
+      ]
+    },
+    "mug_mu": {
+      "default": 0.52,
+      "lo": 0.2,
+      "hi": 0.95,
+      "unit": "1",
+      "object": "white_mug",
+      "source": "Shared cup material. Applies to both white_mug and pink_mug.",
+      "prior_id": "P.mug_mu",
+      "origin": "engineering",
+      "locked": false,
+      "references": []
+    },
+    "table_mu": {
+      "default": 0.58,
+      "lo": 0.2,
+      "hi": 0.95,
+      "unit": "1",
+      "object": "rack",
+      "source": "Supporting table material, estimated. Rack-table static friction is the product.",
+      "prior_id": "P.table_mu",
+      "origin": "engineering",
+      "locked": false,
+      "references": [
+        "sliding_pair_dynamic_mu"
+      ]
+    }
+  },
+  "analogues": {
+    "sliding_pair_dynamic_mu": {
+      "unit": "1",
+      "observations": [
+        0.15,
+        0.13,
+        0.16,
+        0.12,
+        0.28,
+        0.24,
+        0.29,
+        0.28
+      ],
+      "limits": "Sliding contact in a tabletop pushing experiment. Inapplicable to finger static friction or rolling resistance. Pair materials and speed must be checked.",
+      "urls": [
+        "https://arxiv.org/pdf/1604.04038"
+      ]
+    },
+    "solid_wood_density_kg_m3": {
+      "unit": "kg/m3",
+      "observations": [
+        403.51,
+        517.92,
+        518.19
+      ],
+      "limits": "Solid rectangular blocks only. Use measured external volume. Do not infer solid volume from a hollow shell.",
+      "urls": [
+        "https://arxiv.org/pdf/1502.03143"
+      ]
+    },
+    "stacking_cup_mass_g": {
+      "unit": "g",
+      "observations": [
+        13,
+        14,
+        17,
+        19,
+        21,
+        26,
+        28,
+        31,
+        35,
+        38
+      ],
+      "limits": "Small plastic stacking cups only. A different shape or wall thickness changes mass.",
+      "urls": [
+        "https://arxiv.org/pdf/1502.03143"
+      ]
+    }
+  },
+  "catalog_sha256": "5e0020cc45584fdf8b69849e6d1164b70b106c6cadb651879ec2ed6c171b5259",
+  "policy": "Official then independently measured values lock fields. Other values are engineering hypotheses. Analogues cannot override locked settings.",
+  "assumptions": [
+    "Mass estimate uses registered shell volume and assumed density.",
+    "The YCB references are stacking cups and solid blocks. A handle and hollow wall change the mass.",
+    "Rack and table friction may trade off. Check rotation and translation together."
+  ],
+  "fixed": {
+    "physics_hz": 480,
+    "source_frames": 984,
+    "extra_hold_frames": 0,
+    "peg_white": 1,
+    "peg_pink": 5,
+    "action_source": "All 14 measured follower channels. Kinematic arms and fingers.",
+    "ownership": "The two mugs have tied mass and friction. A free rigid rack includes its base and six pegs.",
+    "combination": "Product below unity for both materials. Otherwise maximum. Dynamic friction is 0.83 static.",
+    "objects": [
+      "rack",
+      "white_mug",
+      "pink_mug"
+    ],
+    "layout": [
+      [
+        890.286,
+        437.292,
+        0.35,
+        132.0605
+      ],
+      [
+        285.36,
+        332.7,
+        0.55,
+        -64.0
+      ],
+      [
+        811.55,
+        238.31,
+        0.55,
+        -0.66
+      ]
+    ],
+    "offset": [
+      [
+        0.06151581118,
+        -0.05282114254,
+        -0.01806439214
+      ],
+      [
+        -0.03920966955,
+        -0.05961050581,
+        -0.01806439214
+      ]
+    ],
+    "follow": [
+      1,
+      1
+    ],
+    "rate": 4,
+    "grip_rate": [
+      1.2,
+      1.2
+    ],
+    "grip_mu": 1.32,
+    "pad_spring": 3000,
+    "transverse": 1550,
+    "pad_limit": 7.5,
+    "trans_limit": 15,
+    "iterations": [
+      48,
+      6
+    ],
+    "contact_mm": 0.2,
+    "torsion_mm": 3.5
+  }
+}

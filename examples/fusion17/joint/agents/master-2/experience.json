@@ -1,0 +1,663 @@
+{
+  "episodes": [
+    161,
+    159
+  ],
+  "rounds": [
+    {
+      "rationale": "The 161 expert's winner passes both episodes, whereas the 159 winner fails middle drift and tilt in 161. Retain the jointly successful base and cap properties. Candidate 1 isolates increased damping using the 159 expert's successful setting. Candidate 2 independently tests moderately increased stiffness while preserving the jointly successful damping. Both target greater transient stability without sacrificing the 23 intended triggers and successful resets. Neither proposal has been replayed. The coefficients are calibration hypotheses, with no claim of physical identifiability.",
+      "evidence": {
+        "base": "Nominal 161 middle displacement reaches (+0.054784, -0.068811) m and confirm reaches (-0.027496, -0.052046) m. Nominal 159 left reaches (-0.012233, -0.052198) m, while middle moves (-0.011449, -0.018854) m in one attempt. These signed movements support substantially increased sliding resistance. The 161 base-only revision recovers every trigger but leaves 0.005300 m middle drift and 0.12303 rad tilt. The lighter, lower-friction combination worsens these to 0.023519 m and 0.54280 rad. In 159, increasing base mass alone from 0.390 to 0.400 kg slightly worsens left and middle stability while improving confirm. Favor 0.390\u20130.400 kg and friction 2.0, retaining 0.400 kg because the joint winner passes both episodes. Its 161 middle peak drift of 0.002624 m despite final XY displacement of (-0.000336, 0.000013) m indicates residual transient rocking.",
+        "cap": "The 0.016 kg cap combination performs well in 159, particularly on left, but transfers to 161 with middle drift of 0.003310 m and tilt of 0.07877 rad, exceeding both limits. The 0.045 kg combination reduces those values to 0.002624 m and 0.06791 rad while keeping 161 confirm drift at 0.002168 m. Its 159 left drift increases to 0.002277 m, although confirm improves to 0.000926 m and all guards pass. Retain 0.045 kg to protect the more restrictive middle response. The independent contribution of cap inertia remains weakly established because drive and base properties changed concurrently. Retain cap friction 0.5 because the fixed grip coefficient determines effective friction at 1.32.",
+        "drive": "The jointly successful 1450 N/m and 6.5 N\u00b7s/m combination preserves timing and release in both episodes, with simulated travel of 0.005552\u20130.005591 m against a 0.0027 m threshold. The 1050 N/m and 9 N\u00b7s/m combination passes 159 but leaves excessive middle rocking in 161. The 800 N/m combination produces severe instability in 161 despite successful triggering. Candidate 1 tests whether 9 N\u00b7s/m damping improves transient suppression with the heavier cap and proven stiffness. Candidate 2 tests 1650 N/m to reduce compression and bottoming transients, retaining 6.5 N\u00b7s/m to isolate stiffness. Their respective preload forces of 0.7975 and 0.9075 N exceed the 0.44145 N cap weight. Increased transmitted forces, delayed triggering, residual rocking and simulated travel beyond the nominal stroke remain concerns. Load proxies provide no direct switch or displacement measurements."
+      },
+      "models": [
+        {
+          "stiffness": 1450,
+          "damping": 9,
+          "base_mu": 2,
+          "cap_mu": 0.5,
+          "base_mass": 0.4,
+          "cap_mass": 0.045
+        },
+        {
+          "stiffness": 1650,
+          "damping": 6.5,
+          "base_mu": 2,
+          "cap_mu": 0.5,
+          "base_mass": 0.4,
+          "cap_mass": 0.045
+        }
+      ]
+    },
+    {
+      "rationale": "Both latest candidates pass both episodes with all 23 intended triggers, successful resets and no unexpected events. Increasing damping substantially improves transient stability, although the original 161 winner retains the highest mean score. Increasing stiffness also improves several stability margins but reduces both episode scores. Propose a modest stiffness reduction to 1350 N/m while retaining the demonstrated damping of 9 N\u00b7s/m and the jointly successful masses and friction coefficients. This tests whether greater compliance improves replay agreement while preserving the additional stability margin. The new candidate remains unverified, and replay does not uniquely identify the physical coefficients.",
+      "evidence": {
+        "base": "Nominal signed displacement of (+0.054784, -0.068811) m for 161 middle and (-0.012233, -0.052198) m for 159 left establishes the need for substantial sliding resistance. The 161 base-only revision recovered all triggers but retained 0.005300 m middle drift and 0.12303 rad tilt. The 159 expert's winner also failed both middle guards when transferred to 161. Increasing base mass alone from 0.390 to 0.400 kg in 159 produced mixed results, slightly worsening left and middle while improving confirm. Retain 0.400 kg and friction 2.0 because all three jointly passing models share these values. With increased damping, 161 middle ends at (-0.000015, -0.000095) m and confirm at (+0.000044, -0.000092) m. Their larger peak movements indicate remaining transient rocking with little accumulated sliding.",
+        "cap": "Retain 0.045 kg because the latest damping test establishes that this cap mass can support both stable 161 middle behavior and improved 159 left behavior. The lighter 0.016 kg expert combination passed 159 but transferred poorly to 161, reaching 0.003310 m middle drift and 0.07877 rad tilt. At 0.045 kg and increased damping, 159 left drift falls to 0.001019 m, outperforming the lighter expert combination's 0.001238 m. The separate effect of cap mass remains uncertain because the transferred combinations also differ in stiffness and base mass. Retain cap friction 0.5 because the fixed grip coefficient determines effective grip friction at 1.32.",
+        "drive": "At 1450 N/m, increasing damping from 6.5 to 9 N\u00b7s/m reduces 161 middle peak drift from 0.002624 to 0.000768 m and tilt from 0.06791 to 0.02045 rad. It also reduces 159 left tilt from 0.05981 to 0.03126 rad. Confirm becomes the limiting body in 161 at 0.001988 m drift and 0.05297 rad tilt. Increasing stiffness alone to 1650 N/m provides smaller middle improvements and worsens confirm tilt in both episodes. Mean scores decline from 97.61525 for the incumbent to 97.59770 with increased damping and 97.58520 with increased stiffness. Explore 1350\u20131450 N/m with damping fixed at 9 N\u00b7s/m. The proposed preload force of 0.7425 N exceeds cap weight of 0.44145 N. Previous simulated travel around 0.00555\u20130.00559 m provides substantial trigger margin but slightly exceeds the nominal stroke. Renewed rocking, excess travel and timing changes remain possible. Load-derived attempts cannot independently establish spring or damping values."
+      },
+      "models": [
+        {
+          "stiffness": 1350,
+          "damping": 9,
+          "base_mu": 2,
+          "cap_mu": 0.5,
+          "base_mass": 0.4,
+          "cap_mass": 0.045
+        }
+      ]
+    }
+  ],
+  "winner": {
+    "stiffness": 1350,
+    "damping": 9,
+    "base_mu": 2,
+    "cap_mu": 0.5,
+    "base_mass": 0.4,
+    "cap_mass": 0.045
+  },
+  "selected": 5,
+  "trials": [
+    {
+      "model": {
+        "stiffness": 1050.0,
+        "damping": 6.5,
+        "base_mu": 1.12,
+        "cap_mu": 0.5,
+        "base_mass": 0.132,
+        "cap_mass": 0.023
+      },
+      "episodes": [
+        {
+          "episode": 161,
+          "score": 83.7209,
+          "passed": false,
+          "failed": [
+            "max_base_drift_mm",
+            "sequence",
+            "contact/press_5",
+            "press_5_triggers",
+            "contact/press_6",
+            "press_6_triggers"
+          ],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 19.355,
+              "end_shift_mm": [
+                4.644,
+                -18.789,
+                0.0
+              ],
+              "max_tilt_deg": 1.301,
+              "attempts": 5,
+              "triggers": 5
+            },
+            "middle": {
+              "max_drift_mm": 87.957,
+              "end_shift_mm": [
+                54.784,
+                -68.811,
+                -0.0
+              ],
+              "max_tilt_deg": 1.722,
+              "attempts": 6,
+              "triggers": 4
+            },
+            "confirm": {
+              "max_drift_mm": 58.862,
+              "end_shift_mm": [
+                -27.496,
+                -52.046,
+                -0.0
+              ],
+              "max_tilt_deg": 3.08,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        },
+        {
+          "episode": 159,
+          "score": 97.8267,
+          "passed": false,
+          "failed": [
+            "max_base_drift_mm"
+          ],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 53.613,
+              "end_shift_mm": [
+                -12.233,
+                -52.198,
+                0.0
+              ],
+              "max_tilt_deg": 2.586,
+              "attempts": 7,
+              "triggers": 7
+            },
+            "middle": {
+              "max_drift_mm": 22.058,
+              "end_shift_mm": [
+                -11.449,
+                -18.854,
+                -0.0
+              ],
+              "max_tilt_deg": 1.454,
+              "attempts": 1,
+              "triggers": 1
+            },
+            "confirm": {
+              "max_drift_mm": 10.758,
+              "end_shift_mm": [
+                -8.458,
+                -6.637,
+                0.0
+              ],
+              "max_tilt_deg": 2.937,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": {
+        "stiffness": 1450,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "episodes": [
+        {
+          "episode": 161,
+          "score": 96.4229,
+          "passed": true,
+          "failed": [],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 0.803,
+              "end_shift_mm": [
+                -0.003,
+                -0.009,
+                -0.0
+              ],
+              "max_tilt_deg": 1.495,
+              "attempts": 5,
+              "triggers": 5
+            },
+            "middle": {
+              "max_drift_mm": 2.624,
+              "end_shift_mm": [
+                -0.336,
+                0.013,
+                -0.001
+              ],
+              "max_tilt_deg": 3.891,
+              "attempts": 6,
+              "triggers": 6
+            },
+            "confirm": {
+              "max_drift_mm": 2.168,
+              "end_shift_mm": [
+                0.013,
+                -0.023,
+                -0.022
+              ],
+              "max_tilt_deg": 3.28,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        },
+        {
+          "episode": 159,
+          "score": 98.8076,
+          "passed": true,
+          "failed": [],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 2.277,
+              "end_shift_mm": [
+                -0.006,
+                -0.043,
+                0.0
+              ],
+              "max_tilt_deg": 3.427,
+              "attempts": 7,
+              "triggers": 7
+            },
+            "middle": {
+              "max_drift_mm": 0.903,
+              "end_shift_mm": [
+                -0.004,
+                -0.005,
+                -0.0
+              ],
+              "max_tilt_deg": 1.629,
+              "attempts": 1,
+              "triggers": 1
+            },
+            "confirm": {
+              "max_drift_mm": 0.926,
+              "end_shift_mm": [
+                -0.018,
+                -0.019,
+                0.009
+              ],
+              "max_tilt_deg": 1.644,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": {
+        "stiffness": 1050.0,
+        "damping": 9.0,
+        "base_mu": 2.0,
+        "cap_mu": 0.5,
+        "base_mass": 0.39,
+        "cap_mass": 0.016
+      },
+      "episodes": [
+        {
+          "episode": 161,
+          "score": 96.0783,
+          "passed": false,
+          "failed": [
+            "max_base_drift_mm",
+            "max_tilt_deg"
+          ],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 0.722,
+              "end_shift_mm": [
+                -0.004,
+                -0.008,
+                0.0
+              ],
+              "max_tilt_deg": 1.387,
+              "attempts": 5,
+              "triggers": 5
+            },
+            "middle": {
+              "max_drift_mm": 3.31,
+              "end_shift_mm": [
+                -0.061,
+                -0.011,
+                -0.001
+              ],
+              "max_tilt_deg": 4.513,
+              "attempts": 6,
+              "triggers": 6
+            },
+            "confirm": {
+              "max_drift_mm": 2.06,
+              "end_shift_mm": [
+                -0.665,
+                -0.044,
+                -0.024
+              ],
+              "max_tilt_deg": 3.043,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        },
+        {
+          "episode": 159,
+          "score": 98.7953,
+          "passed": true,
+          "failed": [],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 1.238,
+              "end_shift_mm": [
+                -0.017,
+                -0.034,
+                -0.028
+              ],
+              "max_tilt_deg": 2.107,
+              "attempts": 7,
+              "triggers": 7
+            },
+            "middle": {
+              "max_drift_mm": 0.589,
+              "end_shift_mm": [
+                -0.013,
+                -0.009,
+                0.0
+              ],
+              "max_tilt_deg": 1.224,
+              "attempts": 1,
+              "triggers": 1
+            },
+            "confirm": {
+              "max_drift_mm": 1.291,
+              "end_shift_mm": [
+                -0.009,
+                -0.028,
+                0.0
+              ],
+              "max_tilt_deg": 2.157,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": {
+        "stiffness": 1450,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "episodes": [
+        {
+          "episode": 161,
+          "score": 96.4022,
+          "passed": true,
+          "failed": [],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 0.845,
+              "end_shift_mm": [
+                0.001,
+                -0.0,
+                -0.0
+              ],
+              "max_tilt_deg": 1.55,
+              "attempts": 5,
+              "triggers": 5
+            },
+            "middle": {
+              "max_drift_mm": 0.768,
+              "end_shift_mm": [
+                -0.015,
+                -0.095,
+                -0.0
+              ],
+              "max_tilt_deg": 1.172,
+              "attempts": 6,
+              "triggers": 6
+            },
+            "confirm": {
+              "max_drift_mm": 1.988,
+              "end_shift_mm": [
+                0.044,
+                -0.092,
+                -0.028
+              ],
+              "max_tilt_deg": 3.035,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        },
+        {
+          "episode": 159,
+          "score": 98.7932,
+          "passed": true,
+          "failed": [],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 1.019,
+              "end_shift_mm": [
+                -0.011,
+                -0.018,
+                -0.0
+              ],
+              "max_tilt_deg": 1.791,
+              "attempts": 7,
+              "triggers": 7
+            },
+            "middle": {
+              "max_drift_mm": 0.632,
+              "end_shift_mm": [
+                -0.001,
+                -0.001,
+                0.0
+              ],
+              "max_tilt_deg": 1.275,
+              "attempts": 1,
+              "triggers": 1
+            },
+            "confirm": {
+              "max_drift_mm": 0.935,
+              "end_shift_mm": [
+                -0.014,
+                -0.018,
+                -0.0
+              ],
+              "max_tilt_deg": 1.672,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": {
+        "stiffness": 1650,
+        "damping": 6.5,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "episodes": [
+        {
+          "episode": 161,
+          "score": 96.3888,
+          "passed": true,
+          "failed": [],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 0.613,
+              "end_shift_mm": [
+                0.0,
+                0.0,
+                -0.016
+              ],
+              "max_tilt_deg": 1.249,
+              "attempts": 5,
+              "triggers": 5
+            },
+            "middle": {
+              "max_drift_mm": 2.207,
+              "end_shift_mm": [
+                -0.018,
+                -0.013,
+                0.0
+              ],
+              "max_tilt_deg": 3.328,
+              "attempts": 6,
+              "triggers": 6
+            },
+            "confirm": {
+              "max_drift_mm": 2.163,
+              "end_shift_mm": [
+                -0.013,
+                0.007,
+                -0.005
+              ],
+              "max_tilt_deg": 3.338,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        },
+        {
+          "episode": 159,
+          "score": 98.7816,
+          "passed": true,
+          "failed": [],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 0.997,
+              "end_shift_mm": [
+                -0.014,
+                -0.023,
+                -0.0
+              ],
+              "max_tilt_deg": 1.755,
+              "attempts": 7,
+              "triggers": 7
+            },
+            "middle": {
+              "max_drift_mm": 0.547,
+              "end_shift_mm": [
+                -0.002,
+                -0.001,
+                -0.0
+              ],
+              "max_tilt_deg": 1.23,
+              "attempts": 1,
+              "triggers": 1
+            },
+            "confirm": {
+              "max_drift_mm": 0.988,
+              "end_shift_mm": [
+                -0.014,
+                -0.019,
+                0.0
+              ],
+              "max_tilt_deg": 1.744,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": {
+        "stiffness": 1350,
+        "damping": 9,
+        "base_mu": 2,
+        "cap_mu": 0.5,
+        "base_mass": 0.4,
+        "cap_mass": 0.045
+      },
+      "episodes": [
+        {
+          "episode": 161,
+          "score": 96.5155,
+          "passed": true,
+          "failed": [],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 0.736,
+              "end_shift_mm": [
+                -0.004,
+                -0.009,
+                -0.0
+              ],
+              "max_tilt_deg": 1.405,
+              "attempts": 5,
+              "triggers": 5
+            },
+            "middle": {
+              "max_drift_mm": 1.972,
+              "end_shift_mm": [
+                0.001,
+                0.013,
+                -0.0
+              ],
+              "max_tilt_deg": 2.934,
+              "attempts": 6,
+              "triggers": 6
+            },
+            "confirm": {
+              "max_drift_mm": 2.459,
+              "end_shift_mm": [
+                -1.027,
+                -0.216,
+                -0.005
+              ],
+              "max_tilt_deg": 3.402,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        },
+        {
+          "episode": 159,
+          "score": 98.8004,
+          "passed": true,
+          "failed": [],
+          "reset": true,
+          "unexpected": 0,
+          "bodies": {
+            "left": {
+              "max_drift_mm": 1.067,
+              "end_shift_mm": [
+                -0.014,
+                -0.024,
+                0.0
+              ],
+              "max_tilt_deg": 2.183,
+              "attempts": 7,
+              "triggers": 7
+            },
+            "middle": {
+              "max_drift_mm": 0.666,
+              "end_shift_mm": [
+                -0.004,
+                -0.004,
+                0.0
+              ],
+              "max_tilt_deg": 1.317,
+              "attempts": 1,
+              "triggers": 1
+            },
+            "confirm": {
+              "max_drift_mm": 0.918,
+              "end_shift_mm": [
+                -0.012,
+                -0.022,
+                -0.0
+              ],
+              "max_tilt_deg": 1.65,
+              "attempts": 2,
+              "triggers": 2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
