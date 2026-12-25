@@ -1,293 +1,237 @@
-"""Unified CLI for registered Real2Sim task adapters. Natural-language prompts are handled by Codex."""
+"""Independent public-input construction and command replay pilot."""
+import argparse
+from contextlib import contextmanager
+from ar2s import study
+from ar2s.study import amend
+import json
+import os
 from pathlib import Path
-import argparse,datetime,os,re,subprocess,sys,tempfile
-ROOT=Path(__file__).resolve().parent
-S=ROOT/'scripts/real2sim'
-SKILL=ROOT/'real2sim-replay'
-DYNAMIC_EXAMPLES={(5,99):SKILL/'assets/dynamics/task05_99.json'}
+import subprocess
+import sys
+import time
 
-def check_dynamics(args,parser,task,episode):
-    spec=args.dynamics_spec or DYNAMIC_EXAMPLES.get((task,episode))
-    if not spec:
-        parser.error('Supply --dynamics-spec or run the offline example with --task 5 --episode 99')
-    tool=SKILL/'scripts/audit_dynamics.py'
-    if not (tool.is_file() and spec.is_file()):
-        parser.error('Dynamic checks require the real2sim-replay v4 tool and a readable JSON plan')
-    out=args.out
-    if out is None:
-        parent=ROOT/'outputs/dynamics'
-        parent.mkdir(parents=True,exist_ok=True)
-        out=Path(tempfile.mkdtemp(prefix='audit-',dir=parent))
-    cmd=[sys.executable,str(tool),str(spec),'--out',str(out)]
-    for flag,value in [('--task',task),('--episode',episode),('--candidate',args.candidate)]:
-        if value is not None:cmd += [flag,str(value)]
-    if args.strict:cmd.append('--strict')
-    env=dict(os.environ,PYTHONDONTWRITEBYTECODE='1',OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1')
-    if Path(sys.executable).resolve().parent==Path('/usr/bin') and Path('/usr/lib/python3/dist-packages/scipy').is_dir():
-        env['PYTHONPATH']='/usr/lib/python3/dist-packages'
-    raise SystemExit(subprocess.run(cmd,env=env).returncode)
+from ar2s.source import PKG,load,write,sha
 
-def registry():
-    data={(17,170):'Press By Number'}
-    if (ROOT/'scripts/cover13/run_cover.py').is_file():data[13,130]='Cover Blocks'
-    if (ROOT/'scripts/wire20/run_wire.py').is_file():data[20,238]='Plug In Charger · flexible cord'
-    if (ROOT/'scripts/wire20b/run_wire.py').is_file():data[20,238]='Plug In Charger · flexible cord and stable insertion'
-    if (ROOT/'run39c.sh').is_file() or (ROOT/'projects/39/run.py').is_file():data[39,487]='Classify Objects By Language · C'
-    for t,e in ((17,180),(17,197),(39,486)):
-        if (ROOT/f"examples/experiment/{t}-{e}/inputs.json").is_file():
-            data[t,e]="Press By Number (transfer)" if t==17 else "Classify Objects By Language (transfer)"
-    return data
-def score_run(task,episode,mode,folder,strict=False):
-    cmd=[os.environ.get("R2S_VERIFY_PYTHON",sys.executable),"-m","experiments.postflight",
-         "--task",str(task),"--episode",str(episode),"--run",str(folder.resolve()),"--mode",mode]
-    if strict:cmd+=["--strict"]
-    ret=subprocess.run(cmd,cwd=ROOT)
-    if ret.returncode:raise SystemExit(ret.returncode)
 
-def transfer_run(t,ep,m,args,env):
-    parent=ROOT/"outputs/experiments"/f"{t}-{ep}"
-    parent.mkdir(exist_ok=True,parents=True)
-    run=Path(tempfile.mkdtemp(prefix=m+"-",dir=parent)).resolve()
-    print("Output",run,flush=True)
-    cmd=["-u","-m","experiments.transfer",f"{t}-{ep}",m,str(run),"--gpu",str(args.gpu),
-         "--geometry",args.watch_geometry]
-    if args.pad_probe:cmd.append("--pad-probe")
-    child=env.copy()
-    child.pop("PYTHONPATH",None)
-    existing=ROOT.parent/"RoboLab/activate_robolab.sh"
-    if child.get("ISAAC_PYTHON"):
-        cmd=[child["ISAAC_PYTHON"]]+cmd
-    elif existing.exists():
-        cmd=["bash","-c",'set -e; source "$1"; cd "$2"; shift 2; exec python "$@"',"trial",str(existing),str(ROOT)]+cmd
-    else:cmd=[sys.executable]+cmd
-    log=run/"kit.log"
-    with log.open("x") as f:
-        ret=subprocess.run(cmd,cwd=ROOT,env=child,stdout=f,stderr=subprocess.STDOUT,start_new_session=True)
-    if ret.returncode or f"TRIAL_COMPLETE {t}-{ep} {m}" not in log.read_text(errors="replace"):
-        raise SystemExit(f"Trial failed. See {log}")
-    score_run(t,ep,m,run,args.strict)
-    print("Done",run,flush=True)
+def wait(path,proc,timeout):
+    end=time.monotonic()+timeout
+    while not path.is_file():
+        if (proc and proc.poll() is not None) or time.monotonic()>=end:
+            raise RuntimeError('No Isaac response. Inspect '+str(path.parent/'worker.log'))
+        time.sleep(.3)
 
-def main():
-    parser=argparse.ArgumentParser(description=__doc__, epilog="Additional commands: study, experiment, verify-run, priors, regression. Use the subcommand followed by --help.")
-    parser.add_argument('request',nargs='?',help='e.g. Replay Task 17 episode 170')
-    parser.add_argument('--watch-geometry',choices=['legacy','cases','cases-and-tips','housing-4','housing-8'],default=None,
-                        help='Explicit Task 39 geometry intervention, recorded in the trial metadata')
-    parser.add_argument('--pad-probe',action='store_true',help='Task 39 sensitivity probe using the prior center')
-    parser.add_argument('--task',type=int)
-    parser.add_argument('--budget',type=int,help='Maximum repair interventions per role, zero for diagnostics only')
-    parser.add_argument('--backend',choices=['python','codex'],help='Source-driven choices or supervised Codex repair choices')
-    parser.add_argument('--episode',type=int)
-    parser.add_argument('--mode',default='replay',choices=['check','dynamics','construct','physics','replay','loop','console','test','custom','direct','measured','skip','stiff','open','home','soft','probe'])
-    parser.add_argument('--dynamics-spec',type=Path,help='offline JSON plan for dynamics or an additional audit after check')
-    parser.add_argument('--out',type=Path,help='directory for dynamic reports')
-    parser.add_argument('--strict',action='store_true',help='fail on missing evidence, incomplete construction or rejected CRF')
-    parser.add_argument('--candidate',help='restrict strict verdict to a run ID in the plan')
-    parser.add_argument('--gpu',type=int,default=int(os.environ.get('REPLAY_GPU','0')))
-    parser.add_argument('--revision',choices=['stable','original'],help='Task 20 #238, default stable when present')
-    parser.add_argument('--actions',type=Path)
-    parser.add_argument('--no-render',action='store_true',help='Task 17 loop without RTX frames or comparison movies')
-    parser.add_argument('--legacy-adapter',action='store_true',help='Explicitly run historical motion adapters outside v12')
-    parser.add_argument('--environment',type=Path,help='One evidence-based, constant reset manifest for strict replay')
-    parser.add_argument('--nominal',action='store_true',help='Replay before environment calibration')
-    parser.add_argument('--list',action='store_true')
-    args=parser.parse_args();reg=registry()
-    if args.list:
-        from v11.evidence import TASKS
-        for t,eps in TASKS.items():print(f'{t:02}  strict-state  {eps}')
-        print('Historical adapters and offline examples')
-        for (task,ep),label in reg.items():print(f'{task:02}  #{ep}  {label}')
-        for (task,ep),spec in DYNAMIC_EXAMPLES.items():
-            if spec.is_file():print(f'{task:02}  #{ep}  --mode dynamics (offline example only)')
-        return
-    if args.request:
-        for key,pattern in [('task',r'(?:task|task id|\u4efb\u52a1)\s*0*(\d+)'),('episode',r'(?:episode|episode id|#|demo|\u7b2c|\u793a\u8303)\s*0*(\d+)')]:
-            match=re.search(pattern,args.request,re.I)
-            if match:
-                num=int(match.group(1))
-                if getattr(args,key) not in (None,num):parser.error('Conflicting '+key)
-                setattr(args,key,num)
-        if args.task is None:parser.error('Specify a task number or use --list')
-    if not args.legacy_adapter and args.mode in ("replay","physics","measured","loop","construct"):
-        from v11.evidence import TASKS
-        from v16.handling.entry import dispatch
-        t=args.task
-        if t is None:
-            t=next((t for t,eps in TASKS.items() if args.episode in eps),17)
-        if t not in TASKS or (args.episode is not None and args.episode not in TASKS[t]):
-            parser.error("No strict-state adapter for that episode. Use --list. Historical workflows require --legacy-adapter.")
-        if args.actions or args.pad_probe or args.watch_geometry or args.revision or args.candidate or args.dynamics_spec:
-            parser.error("Motion and geometry overrides are unavailable for strict recorded playback")
 
-        ep=args.episode if args.episode is not None else TASKS[t][0]
-        parent=ROOT/"outputs"/"strict"
-        if not args.out:parent.mkdir(parents=True,exist_ok=True)
-        out=args.out or Path(tempfile.mkdtemp(prefix=f"{t:02}-{ep}-",dir=parent))
-        command=["repair" if args.mode in ("loop","replay") else "replay","--task",str(t),"--episode",str(ep),"--gpu",str(args.gpu),"--out",str(out)]
-        if args.budget is not None:command.extend(["--budget",str(args.budget)])
-        if args.backend:command.extend(["--backend",args.backend])
-        if args.environment:command.extend(["--environment",str(args.environment)])
-        if args.nominal:command.append("--nominal")
-        if args.mode=="replay" and not args.no_render:command.append("--usd")
-        if args.strict:command.append("--require-pass")
-        print("Measured-state",command[0],t,ep,out,flush=True)
-        raise SystemExit(dispatch(command))
-    if args.environment or args.nominal:parser.error("Registration flags require strict replay")
-    if args.no_render and (args.mode!='loop' or args.task!=17):
-        parser.error('--no-render requires --task 17 --mode loop')
-    if args.candidate is not None and not args.strict:parser.error('--candidate requires --strict')
-    if args.mode=='dynamics':
-        if args.revision or args.actions:parser.error('offline dynamics reads only the declared signals')
-        check_dynamics(args,parser,args.task,args.episode)
-    if args.dynamics_spec and (args.mode!='check' or args.task is None or args.episode is None):
-        parser.error('use --mode dynamics or --mode check --task N --episode E with --dynamics-spec')
-    if not args.dynamics_spec and args.out:
-        parser.error('use --mode dynamics or provide --dynamics-spec for check')
-    if args.task is None and args.episode is None:args.task=17
-    if args.episode is None and args.task in (17,39):
-        args.episode={17:170,39:487}[args.task]
-    matches=[k for k in reg if args.task in (None,k[0]) and args.episode in (None,k[1])]
-    if len(matches)!=1:parser.error('No adapter matches this task and episode. Use --list to see registered pairs.')
-    t,ep=matches[0];m=args.mode
-    if t!=20 and args.revision:parser.error('--revision applies to Task 20 only')
-    if m=='custom' and not args.actions:parser.error('--mode custom requires --actions')
-    if args.actions and m!='custom':parser.error('--actions only applies to --mode custom')
-    if not 0<=args.gpu:parser.error('GPU index must be nonnegative')
-    print('Task',t,'episode',ep,reg[t,ep],m,flush=True)
-    env=dict(os.environ,PYTHONDONTWRITEBYTECODE='1',REPLAY_GPU=str(args.gpu),OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1')
-    if args.no_render:env['R2S_PRESS_HEADLESS']='1'
-    else:env.pop('R2S_PRESS_HEADLESS',None)
-    if Path(sys.executable).resolve().parent==Path('/usr/bin') and Path('/usr/lib/python3/dist-packages/numpy').is_dir():
-        # On this server the system scipy is built against Debian numpy, not /usr/local numpy.
-        env['PYTHONPATH']='/usr/lib/python3/dist-packages'
-    if m=='home' and t not in (13,20):parser.error('home applies to Task 13 and Task 20')
-    if m in ('soft','probe') and t!=20:parser.error('soft and probe apply to Task 20 only')
-    if (args.watch_geometry or args.pad_probe) and (t!=39 or m not in ("physics","replay","construct","measured","direct","open","stiff")):
-        parser.error("Watch interventions require a Task 39 experiment mode.")
-    if (t,ep) in ((17,180),(17,197),(39,486)) or (t==39 and m in ("construct","physics","replay","measured","direct","open","stiff")):
-        if (t,ep)!=(39,487) and m not in ("physics","measured","direct","replay"):
-            parser.error("Transfer episodes support physics, measured, direct or replay.")
-        args.watch_geometry=args.watch_geometry or 'legacy'
-        transfer_run(t,ep,m,args,env)
-        return
-    if t==39:
-        if m in ('loop','skip'):parser.error('39/487 does not provide loop or skip.')
-        if (ROOT/"run39c.sh").exists():
-            cmd=["bash",str(ROOT/"run39c.sh"),m]
-            if args.actions:cmd.append(str(args.actions.resolve(strict=True)))
-        else:
-            interpreter = sys.executable if m=='check' else os.environ.get('ISAAC_PYTHON',sys.executable)
-            cmd=[interpreter,str(ROOT/'projects/39/run.py'),m,'--gpu',str(args.gpu)]
-            if args.actions:cmd+=['--actions',str(args.actions.resolve(strict=True))]
-        if m!='check':env.pop('PYTHONPATH',None)
-        env["R2S_PIPELINE_VERIFY"]="1"
-        proc=subprocess.Popen(cmd,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,
-                              text=True,errors="replace",bufsize=1)
-        output=None
-        for line in proc.stdout:
-            if line.startswith(("Run folder ","Output: ")):
-                output=Path(line.split(" ",2)[-1].strip() if line.startswith("Run folder ") else line[8:].strip())
-            print(line,end="",flush=True)
-        if proc.wait():raise SystemExit(proc.returncode)
-        if m not in ("check","console","custom"):
-            if not output:raise RuntimeError("Missing Task 39 output path")
-            score_run(t,ep,m,output,args.strict)
-        if args.dynamics_spec:check_dynamics(args,parser,t,ep)
-        return
-    if t==13 and m in ('skip','stiff'):parser.error('use --mode open for 13/130')
-    if t==17 and m=='open':parser.error('use --mode skip for 17/170')
-    if t==20:
-        stable=(args.revision=='stable' or (not args.revision and (ROOT/'scripts/wire20b/run_wire.py').is_file()))
-        suffix='wire20b' if stable else 'wire20'
-        scripts=ROOT/'scripts'/suffix
-        d=ROOT/'outputs'/(suffix+'_238')
-        if not (scripts/'run_wire.py').is_file():parser.error('This revision requires the corresponding full project or archive.')
-        print('Revision','stable' if stable else 'original',flush=True)
-        check,runner,compose,marker='verify20.py','run_wire.py','compose20.py','WIRE_OK'
-    elif t==13:
-        scripts=ROOT/'scripts/cover13'
-        d=ROOT/'outputs/cover13_130'
-        check,runner,compose,marker='validate13.py','run_cover.py','compose13.py','COVER_OK'
-    else:
-        scripts=S
-        d=ROOT/'outputs/press17_170'
-        check,runner,compose,marker='validations.py','run_press.py','compose.py','PRESS_OK'
-    if m=='check':
-        subprocess.run([sys.executable,str(scripts/check)],env=env,check=True)
-        if args.dynamics_spec:check_dynamics(args,parser,t,ep)
-        return
-    parent=d/'runs';parent.mkdir(parents=True,exist_ok=True)
-    run=Path(tempfile.mkdtemp(prefix=m+'-',dir=parent))
-    print('Output',run,flush=True)
-    args2=[str(scripts/runner),m,str(run),str(args.gpu),str(args.actions.resolve(strict=True))if args.actions else '-']
-    child_env=env.copy();child_env.pop('PYTHONPATH',None)
-    if os.environ.get('ISAAC_PYTHON'):cmd=[os.environ['ISAAC_PYTHON'],'-u']+args2
-    elif (ROOT.parent/'RoboLab/activate_robolab.sh').exists():
-        cmd=['bash','-c','set -e;source "$1";shift;exec python -u "$@"','replay',
-             str(ROOT.parent/'RoboLab/activate_robolab.sh')]+args2
-    else:cmd=[sys.executable,'-u']+args2
-    if m=='console':
-        subprocess.run(cmd,env=child_env,check=True)
-        return
-    log=run/'kit.log'
-    with log.open('w')as f:
-        ret=subprocess.run(cmd,env=child_env,stdout=f,stderr=subprocess.STDOUT)
-    messages=log.read_text(errors='replace')
-    if ret.returncode or marker+' '+m not in messages:
-        candidate=run/'final' if m=='loop' else run
-        if m not in ('custom','home','probe') and (candidate/'substeps.npz').is_file() and not (t==20 and not stable):
-            print('Checking available evidence from the failed adapter process.',flush=True)
-            score_run(t,ep,m,candidate,False)
-        print(messages[-2000:],file=sys.stderr)
-        raise SystemExit(f'Isaac run failed. See {log}')
-    print('\n'.join(x for x in messages.splitlines() if x.startswith(('SOLVE','AUDIT',marker,'ONLINE MATCH','REFERENCE MATCH','INTERVENTIONS'))))
-    if m not in ('custom','console','home','probe') and not (t==20 and not stable):
-        if m=="loop":
-            for d in sorted(run.iterdir()):
-                if (d.name not in ("home","final") and (d/"substeps.npz").is_file()
-                        and (d/"construction.usdc").is_file() and (d/"config.json").exists()):
-                    score_run(t,ep,d.name,d,False)
-        score_run(t,ep,m,run/'final' if m=='loop' else run,args.strict)
-    else:
-        print('No matching CRF protocol for this control or legacy adapter.')
-    if m in ('loop','replay') and not args.no_render:
-        folder=run/'final' if m=='loop' else run
-        subprocess.run([sys.executable,str(scripts/compose),str(folder)],check=True,env=env)
-        print('Compare',folder/'compare.mp4')
-        if t==20 and stable:
-            subprocess.run([sys.executable,str(scripts/'close20.py'),str(folder)],check=True,env=env)
-            print('Insertion',folder/'twist.mp4')
-            if m=='loop':
-                for loc,job in [(run,'cable'),(run,'controls'),(run,'probe'),(run/'home','home')]:
-                    subprocess.run([sys.executable,str(scripts/compose),str(loc),job],check=True,env=env)
-                subprocess.run([sys.executable,str(scripts/'review20.py'),str(run)],check=True,env=env)
-    if t==20 and m in ('home','probe'):
-        subprocess.run([sys.executable,str(scripts/compose),str(run),m],check=True,env=env)
-    elif m=='home':
-        subprocess.run([sys.executable,str(scripts/'compose_home.py'),str(run)],check=True,env=env)
-        print('Return',run/'return.mp4')
-    print('Done',run)
-def configure_study_controller():
-    """Use the active controller environment. Kit runs in a separate process."""
-    for variable in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
-        os.environ.setdefault(variable, "1")
+@contextmanager
+def isaac(root,gpu,existing=None):
+    queue=existing or root/'worker'
+    worker=None
+    if existing is None:
+        queue.mkdir()
+        cmd=[os.environ.get('ISAAC_PYTHON',sys.executable),'-Bu','-m','ar2s.worker',str(queue),str(gpu)]
+        env=os.environ.copy()
+        env.pop('PYTHONPATH',None)
+        with (queue/'worker.log').open('xb') as log:
+            worker=subprocess.Popen(cmd,env=env,cwd=PKG.parent,stdout=log,stderr=subprocess.STDOUT)
+    try:
+        wait(queue/'ready.json',worker,600)
+        if load(queue/'ready.json')['gpu']!=gpu or (queue/'stop').exists():
+            raise RuntimeError('Stopped or mismatched solver')
+        def solve(request):
+            n=len(list(queue.glob('request-*.json')))
+            if len(list(queue.glob('result-*.json')))!=n:
+                raise RuntimeError('Busy solver')
+            tmp=queue/'pending.json'
+            write(tmp,request)
+            tmp.rename(queue/f'request-{n}.json')
+            path=queue/f'result-{n}.json'
+            wait(path,worker,1200)
+            response=load(path)
+            if 'error' in response:
+                raise RuntimeError(response['error'])
+            return response
+        yield solve
+    finally:
+        if worker:
+            (queue/'stop').touch()
+            try:
+                worker.wait(timeout=60)
+            except subprocess.TimeoutExpired:
+                worker.terminate()
+                worker.wait(timeout=20)
+
+
+def propose(root,context,trial,thread,model):
+    from ar2s.session import ask
+    home=root/'evidence'
+    runs=root/'trials'
+    prompt=(PKG.parent/"skill/SKILL.md").read_text()+"\n"+"""Calibrate one static physical scene. Only public data and original analytic primitives are available.
+Use run and view_image to inspect frame-zero RGB, observed.npz (action, q, v, effort, t),
+known acquisition geometry, analytic parameters, achieved control states, contacts and earlier results.
+Read verdict.json and check the first failed event against earlier successful stages and all affected objects.
+Inspect the provided time-aligned review video and event images if present. Check both moving supports and the hands.
+The data folder has analogues.json with sources. Use these as weak priors. Propose only changes
+supported by visible geometry or contact evidence. Consider shape, positioning, release and support.
+Never modify the station, controls, goals, clocks or evaluation. No state resets or pose trajectories.
+Choose base as the ID of a previously evaluated trial. Give a prediction that can be checked.
+Return only JSON such as {"base":"000","changes":{"left_button":{"mass":0.15}},"evidence":"...","prediction":"..."}
+or {"finish":"...","limitations":"..."}. Pose units are [x_m,y_m,yaw_deg,clearance_m].
+Keep unobserved quantities uncertain. An improved tracking error cannot certify the task.
+All paths and the latest result follow.\n"""
+    facts=dict(evidence=str(home),studies=str(runs),current=trial,results=context)
+    images=sorted(home.glob('*.png'))+sorted((runs/trial).glob('compare-event-*.jpg'))[:2]
+    reply,meta=ask(root/'scratch',prompt+json.dumps(facts),thread,model=model,images=images,
+                   read_roots=[home,runs],timeout=600)
+    write(root/f'proposal-{trial}.json',dict(reply=reply,tool_counts=meta['successful_tools']))
+    return reply,meta['thread']
+
+
+def present(root,summary):
+    key=summary['selected']
+    trial=summary['trials'][key]
+    print(json.dumps(dict(path=str(root),selected=key,**{k:trial[k] for k in (
+        'accepted','task_success','score','passed','attempts','failed','reference')})),flush=True)
+    return trial['accepted']
+
+
+def movie(root,key,dataset,dest=None):
+    from ar2s.media import compare
+    run=root/'trials'/key
+    compare(dataset,root/'evidence',run,dest or run/'compare.mp4')
+
+
+def execute(a,root,base,cfg,solve,budget):
+    thread=None
+    configs={}
+    stats={}
+    status='frozen'
+    for index in range(budget+1):
+        key=f'{index:03d}'
+        out=root/'trials'/key
+        if base['code']!=study.pins(base['task']):
+            raise ValueError('Model or evaluator changed after launch')
+        payload={k:base[k] for k in ('metadata','signals','clicks','profile','mode','servo','identification')}
+        reply=solve(dict(**payload,evidence=str(root/'evidence'),configuration=cfg,out=str(out)))
+        write(out/'receipt.json',reply)
+        configs[key]=cfg
+        stats[key]=study.measure(root/'evidence',out,base,cfg)
+        entry=stats[key]
+        print('TRIAL',key,'accepted',entry['accepted'],'CRF',round(entry['score'],4),entry['failed'],flush=True)
+        if index==budget:
+            break
+        if entry['accepted'] and not a.refine:
+            status='accepted'
+            break
+        if not a.no_review:
+            movie(root,key,a.dataset)
+        try:
+            correction,thread=propose(root,stats,key,thread,a.model)
+            if correction.get('finish'):
+                status='owner_finished'
+                break
+            if not correction.get('evidence') or not correction.get('prediction'):
+                raise ValueError('Missing measurement or prediction')
+            cfg=amend(configs[correction['base']],correction['changes'])
+            status='budget_consumed'
+        except Exception as err:
+            # Leave a fully auditable solved trial if the agent or a tool is unavailable.
+            status='proposal_failed'
+            study.finish(root,base,stats,status)
+            raise RuntimeError('Proposal failed. Completed trials remain available for audit.') from err
+    summary=study.finish(root,base,stats,status)
+    if a.movie and not (root/'trials'/summary['selected']/'compare.mp4').exists():
+        movie(root,summary['selected'],a.dataset)
+    present(root,summary)
+    return summary,configs[summary['selected']]
+
+
+def launch(a):
+    root=a.out.resolve()
+    if a.audit:
+        summary=study.review(root,a.dataset)
+        ok=present(root,summary)
+        if a.movie:
+            movie(root,summary['selected'],a.dataset,a.movie_path)
+        ledger=root/'transfer.json'
+        if ledger.is_file():
+            base=load(root/'inputs.json')
+            freeze=load(root/'freeze.json')
+            selected=load(root/'trials'/summary['selected']/'construction.json')['configuration']
+            if study.freeze(base,selected)!=freeze:
+                raise ValueError('Frozen recipe changed')
+            for ep,expected in load(ledger).items():
+                sub=root/'transfer'/ep
+                r=study.review(sub,a.dataset)
+                scene=load(sub/'trials/000/construction.json')['configuration']
+                if (len(r['trials'])!=1 or r['episode']!=int(ep) or sha(sub/'summary.json')!=expected
+                        or study.freeze(load(sub/'inputs.json'),scene)!=freeze):
+                    raise ValueError('Invalid transfer ledger')
+                ok=present(sub,r) and ok
+        return ok
+    task=a.task
+    changes=load(a.edits) if a.edits else None
+    if a.recipe:
+        name=f'{task:02d}-'+('shared' if task==17 else str(a.episode))+'.json'
+        file=PKG.parent/'recipes'/name
+        alternative=file.with_name('loaded-'+name)
+        changes=load(alternative if a.profile=='loaded' and alternative.is_file() else file)
+    ident=load(a.identification or PKG/'identified.json') if a.profile in ('identified','loaded') else None
+    base,cfg=study.setup(root,a.dataset,task,a.episode,a.profile,ident,a.servo,
+                         load(a.clicks) if a.clicks else None,changes)
+    if a.preflight:
+        print('Verified input and stationary construction parameters',root/'inputs.json')
+        return True
+    with isaac(root,a.gpu,a.worker) as solve:
+        summary,selected=execute(a,root,base,cfg,solve,a.budget)
+        ok=summary['trials'][summary['selected']]['accepted']
+        if a.test_episodes:
+            frozen=study.freeze(base,selected)
+            write(root/'freeze.json',frozen)
+            ledger={}
+            for ep in a.test_episodes:
+                sub=root/'transfer'/str(ep)
+                spec,trial=study.setup(sub,a.dataset,task,ep,a.profile,ident,a.servo,template=frozen)
+                result,_=execute(a,sub,spec,trial,solve,0)
+                ok=result['trials']['000']['accepted'] and ok
+                ledger[str(ep)]=sha(sub/'summary.json')
+            write(root/'transfer.json',ledger)
+    return ok
 
 
 if __name__=='__main__':
-    if sys.argv[1:2]==["study"] or (not sys.argv[1:2] or sys.argv[1] not in ("experiment","regression","priors","verify-run")):
-        configure_study_controller()
-    if sys.argv[1:2] == ["study"]:
-        from v16.handling.entry import dispatch as study
-        raise SystemExit(study(sys.argv[2:]))
-    if sys.argv[1:2] == ["verify-run"]:
-        from experiments.postflight import main as verify
-        raise SystemExit(verify(sys.argv[2:]))
-    if sys.argv[1:2] == ["priors"]:
-        from experiments.priors import main as priors
-        raise SystemExit(priors(sys.argv[2:]))
-    if sys.argv[1:2] == ["regression"]:
-        from experiments.regression import main as regression
-        raise SystemExit(regression(sys.argv[2:]))
-    if sys.argv[1:2] == ['experiment']:
-        os.execv(sys.executable, [sys.executable, str(ROOT/'experiment.py'), *sys.argv[2:]])
-    main()
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--out',type=Path,required=True)
+    p.add_argument('--dataset',type=Path,help='Pinned public LeRobot root. Optional in offline audit mode.')
+    p.add_argument('--audit',action='store_true',help='Recompute without running Isaac. Include --dataset to verify public source rows again.')
+    p.add_argument('--task',type=int,choices=(5,17,39))
+    p.add_argument('--episode',type=int)
+    p.add_argument('--test-episodes',type=int,nargs='+',help='Freeze physics then place switches from RGB frame zero')
+    p.add_argument('--profile',choices=('vendor','unity','identified','loaded'),default='identified')
+    p.add_argument('--servo',choices=('bounded','reference'),default='bounded')
+    p.add_argument('--preflight',action='store_true')
+    p.add_argument('--identification',type=Path,help='Alternative frozen station file from ar2s.calibrate')
+    p.add_argument('--gpu',type=int,default=0)
+    p.add_argument('--worker',type=Path,help='Same-release idle public worker')
+    p.add_argument('--budget',type=int,default=0,help='Optional calibration proposals from a persistent Codex session')
+    p.add_argument('--refine',action='store_true',help='Let the calibration owner continue after acceptance')
+    p.add_argument('--model')
+    p.add_argument('--no-review',action='store_true',help='Skip automatic comparison rendering during calibration')
+    p.add_argument('--clicks',type=Path,help='Independent frame-zero annotations')
+    p.add_argument('--movie',action='store_true',help='Render synchronized RGB and simulated observations')
+    p.add_argument('--movie-path',type=Path,help='Destination for an audit rendering')
+    p.add_argument('--strict',action='store_true',help='Exit 2 if any selected trial fails acceptance')
+    group=p.add_mutually_exclusive_group()
+    group.add_argument('--edits',type=Path,help='Static object fields for an explicit experiment')
+    group.add_argument('--recipe',action='store_true',help='Use the supplied calibrated public recipe')
+    args=p.parse_args()
+    if not args.audit and (not args.dataset or not args.task or args.episode is None):
+        p.error('Simulation requires --task --episode --dataset')
+    if args.budget<0 or args.profile not in ('identified','loaded') and args.identification:
+        p.error('Invalid budget or incompatible profile')
+    if args.movie and args.dataset is None or args.movie_path and not (args.movie and args.audit):
+        p.error('Rendering requires --dataset. --movie-path applies to --audit --movie.')
+    if args.test_episodes and (args.task!=17 or args.clicks or args.episode in args.test_episodes or
+                               len(set(args.test_episodes))!=len(args.test_episodes)):
+        p.error('Transfer requires separate recordings of the registered switch layout')
+    ok=launch(args)
+    if args.strict and not ok:
+        sys.exit(2)

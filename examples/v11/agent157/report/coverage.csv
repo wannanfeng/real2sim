@@ -1,9 +1,0 @@
-episode,modality,available,unreliable,missing,occluded,total,fraction
-157,action,18,0,0,0,18,1.0
-157,depth,18,0,0,0,18,1.0
-157,effort,18,0,0,0,18,1.0
-157,raw,18,0,0,0,18,1.0
-157,rgb,18,0,0,0,18,1.0
-157,state,18,0,0,0,18,1.0
-157,velocity,18,0,0,0,18,1.0
-157,wrist,18,0,0,0,18,1.0

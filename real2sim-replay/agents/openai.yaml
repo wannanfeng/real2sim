@@ -1,4 +1,0 @@
-interface:
-  display_name: "Real2Sim replay"
-  short_description: "Rebuild and audit a measured replay with object-level diagnosis, controlled physical repairs and automatic rollback."
-  default_prompt: "Use $real2sim-replay with EvidenceReplay 16.2. Run a measured arm-only pass, register initial poses to real sensors and fingertips, trace earlier contacts and use bounded asset-only counterfactuals. Preserve the full robot clock, both solver rates, protected observations and rollback. Report accepted and diagnostic trials separately."

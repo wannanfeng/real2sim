@@ -1,9 +1,0 @@
-{
-  "offset":[[0.046,-0.051,-0.00931],[-0.054,-0.053,-0.00470]],
-  "follow":[1,1],"rate":4,"grip_rate":[1.05338,1.03799],
-  "cup_mass":0.016,"cube_mass":0.009,
-  "table_mu":0.68,"cup_mu":0.65,"cube_mu":0.73,"grip_mu":1.32,
-  "pad_spring":3000,"transverse":1550,"pad_limit":7.5,"trans_limit":15,
-  "iterations":[32,4],"facets":24,"contact_offset_mm":0.45,
-  "profile_z_outer_inner_mm":[[0,39.55,37.7],[15,37.0,35.9],[42,32.0,31.0],[104.8,27.8,26.8]]
-}

@@ -1,5 +1,4 @@
 # Controller only. Keep the Isaac Sim runtime in its own Python environment.
 -r requirements-cpu.txt
-Pillow>=10.2,<13
 pyarrow==20.0.0
 usd-core==25.5.1

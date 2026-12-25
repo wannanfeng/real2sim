@@ -1,129 +1,87 @@
-# Real2Sim
+# AutoReal2Sim · Public command replay
 
-## AutoReal2Sim · Public command replay
+A Python experiment runner, an optional persistent Codex modeling session and an Isaac Sim 5 PhysX backend. Start with [the measured results and known failures](RESULTS.md) and [the CPU evaluation method](EVALUATION.md). The three task constructors use public inputs and original analytic geometry. Each simulation consumes the unedited operator commands. Any change to a scene requires a new run from reset.
 
-Start in [**public_replay/**](public_replay/README.md) to reconstruct tabletop scenes in Isaac Sim 5 from public YAM teleoperation recordings. The runner preserves all 14 action channels at 30 Hz. PhysX computes arm and object motion at 600 Hz. An optional Codex session can propose changes to the initial scene between full runs.
+[Modeling skill](skill/SKILL.md) · [Experiment runner](pipeline.py) · [Tests](tests)
 
-[Setup and replay](public_replay/README.md) · [Results and failure cases](public_replay/RESULTS.md) · [Evaluation and CRF](public_replay/EVALUATION.md) · [Modeling skill](public_replay/skill/SKILL.md) · [Source notices](NOTICES.md)
+## Run the selected scenes
 
-The selected mug, button and sorting demonstrations passed the local checks. With shared switch parameters, three calibration recordings and four of seven additional recordings passed. These are development results.
+Run the commands from the repository root. For a Git checkout, install the controller dependencies with `python -m pip install -r requirements.txt` in a separate Python 3.11 or 3.12 environment. For CPU tests alone, use `python -m pip install -r requirements-cpu.txt`.
 
-Run the CPU checks from the repository root after installing the [Python dependencies](public_replay/README.md#run-the-selected-scenes).
+The controller uses NumPy, SciPy, Pillow, PyArrow and FFmpeg. Run the physics backend in an external Python environment with Isaac Sim 5, Torch and SciPy. Set `ISAAC_PYTHON` to that interpreter. For a host with separate incompatible Arrow and USD packages, `ARROW_PATH` selects an alternate dependency directory for the isolated Parquet reader. The optional Codex analysis mode requires a logged-in CLI with local MCP support and a Linux Landlock/seccomp-capable host.
 
-~~~bash
-cd public_replay
+Set `HF` to the local dataset root. Required releases and shard hashes are recorded in `ar2s/dataset.json`. The controller verifies telemetry, episode goals, intrinsics and available left-view streams against that manifest. No unverified substitutes are downloaded. Source preparation requires the metadata and episode parquet shards. Use an empty output path for every run.
+
+The review renderer also requires the Python `pxr` USD bindings, a C++17 compiler, ffprobe, libx264 and DejaVu Sans. The headless simulation uses a renderer-capable device selected by `--gpu`. PhysX dynamics use CPU TGS. Install the simulator separately. Use a fresh solver process after changing code. Leave `--worker` unset for normal use.
+
+```bash
+export HF=/path/to/real-robodojo-teleop-500
+export ISAAC_PYTHON=/path/to/isaac/python
 python -m unittest discover -s tests -v
-~~~
+python pipeline.py --dataset "$HF" --out demo99 --task 5 --episode 99 --profile loaded --recipe --movie --strict
+python pipeline.py --dataset "$HF" --out demo173 --task 17 --episode 173 --profile loaded --recipe --movie --strict
+python pipeline.py --dataset "$HF" --out demo487 --task 39 --episode 487 --profile loaded --recipe --movie --strict
+```
 
-## Archived workflow · EvidenceReplay 16.2
+Use `--preflight` for input verification and initial geometry only. Recipes in `recipes/` are calibration results. Omitting `--recipe` starts with geometric priors. `--edits` supplies a custom static parameter map. A separate station must be declared for a control comparison. `identified` is the earlier gravity-only profile. `loaded` is the recommended common J2 response experiment. The reference jaw servo is available with `--servo reference`. All three profile-specific studies have a fixed configuration for their entire duration.
 
-**EvidenceReplay 16.2** reconstructs tabletop interactions from bimanual teleoperation. It keeps every measured arm joint and gripper sample on the original 30 Hz clock. Kinematic robot links contact free PhysX bodies. The search can change a bounded initial scene and declared physical parameters. No prop is moved by a scripted replay path.
+## See the results
 
-[Download ZIP](https://github.com/wannanfeng/real2sim/archive/refs/heads/main.zip) · [Interactive viewer file](examples/v16/arm-contact.html) · [Pipeline guide](V16.md) · [Data and attribution](NOTICES.md)
+Open `trials/000/compare.mp4` for the first simulation. A study with multiple trials identifies the selected ID in `summary.json`. The comparison uses the original 30 Hz overhead and wrist views, both solved arms and plots of measured and simulated finger opening and tool height. A software depth buffer projects analytic shapes and clustered public CAD from the simulated states. The simplified room, colors, printed digits, lighting and shadows are visualization choices. Video pixels never control the solver.
 
-## Start with the 16.2 examples
+```bash
+python pipeline.py --audit --out demo99
+python pipeline.py --audit --out demo99 --dataset "$HF" --movie --movie-path mugs.mp4
+python -m ar2s.review --dest index.html --pair demo99 mugs.mp4
+python -m ar2s.playback demo99/trials/000 preview.usdc
+```
 
-**Browser only.** Download and extract the ZIP. Open **examples/v16/arm-contact.html** locally in a browser. GitHub's file viewer displays the HTML source. The page works offline and the robot arms are visible as measured tool paths.
+Keep the index and its movies in the same directory. In the offline viewer, select a trial and an event, then step through it. `preview.usdc` is a display-only timeline written after simulation. `construction.usdc` is the distinct, unanimated physical input. Opening a USD alone does not install the motor driver. Run the pipeline for live physics.
 
-- Choose **Task 17 · #159**, select a press and switch between **Robot only** and **Robot + object**. The wrist image is a fixed reference at the measured event.
-- Choose **Task 39 · #487**, **black right**, **V16.1 · r02**. Enable **Compare rates**. Use **Real anchor** and **Window end** to see how the two physics integrations separate after release. The scene was rolled back.
-- Select **r01** on that same event to see why an unintended second pickup blocks the grasp. The viewer includes the 16.2 carry check on archived 16.1 traces.
+## Calibrate and validate
 
-**CPU example.** Run the following from a shell with Python 3.12. If you downloaded the ZIP, enter its extracted directory and start at the virtual environment command. No Isaac installation, GPU, dataset download or model account is required for this example.
+```bash
+python pipeline.py --dataset "$HF" --task 17 --episode 173 --profile loaded --budget 2 --out search
+python pipeline.py --dataset "$HF" --task 17 --episode 173 --profile loaded --recipe --out batch   --test-episodes 159 161 164 167 171 157 191 192 196
+python pipeline.py --audit --out batch --dataset "$HF"
+python -m ar2s.press_review batch/transfer/164 --out reference-164.json
+```
 
-~~~bash
-git clone https://github.com/wannanfeng/real2sim.git
-cd real2sim
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements-cpu.txt
-python demo.py
-python pipeline.py study plan --task 17 --episode 159
-~~~
+The optional modeler reads the public skill, sensor samples, reference views and all completed trials. During calibration it can run local analysis and inspect synchronized video and event images. It chooses the evidence, hypothesis and parameter changes. Python checks passive static fields, immutable inputs and drive arithmetic, executes a full simulation, recomputes the event tests and keeps a trial ledger. `--budget 0` skips the model entirely. `--no-review` skips the additional movie in calibration. `--refine` allows another proposal after acceptance. A failed modeling turn raises an error and preserves completed trials. Selection preserves previously passed goals and stages. It compares acceptance, task outcome, successful events, terminal goals and CRF in that order. A missing proof or tampered journal aborts verification.
 
-The demo verifies the 488 × 14 measured follower samples, the saved commands and the 240 Hz simulation log. It reconstructs cap travel, triggers and releases from the saved PhysX trace and checks all ten press windows. Use `python demo.py --json` for machine-readable measurements.
+Transfer locks the selected mechanics and shared station in `freeze.json`. Only the three-button family has automatic new-episode registration here. It detects colored caps in the first overhead image and uses calibrated card slots. Every test episode runs once with no model calls. Audit mode recomputes completed ledgers, including the transfer series. Add `--dataset` to reread recorded channels, identity, goals and available RGB references. The public-runner hashes in `previous.json` allow offline scoring of the preceding identified-profile evidence. Hashes detect changes relative to the saved records and are not an external signature.
 
-Expected output includes **Verified 10 press windows**, **CRF 0.900**, **Accepted False** and **24 unresolved tracking windows**. The CRF and scene decision are archived values. Ten verified presses do not establish complete scene fidelity. Real switch readings were unavailable. Effort and proximity provide timing evidence.
+Other layouts require independent frame-zero annotations via `--clicks`. Supply a JSON array containing four tabletop corners in far-left, far-right, near-right, near-left order and an object map. Each map value is [pixel X, pixel Y, feature height in mm, yaw in degrees]. New grasp recordings also require independent intent annotations in `eval_data.py` for full acceptance. New object types require an original constructor, a provenance record and geometry tests.
 
-## Run a 16.2 Isaac Sim experiment
+## Station identification
 
-The reference setup uses Linux, FFmpeg and a separate Isaac Sim 5.0 Python environment with PyTorch, NumPy, SciPy and a compatible NVIDIA GPU and driver. Use an absolute path to the Isaac Python executable. Follow the applicable runtime terms when installing and launching Isaac. The CPU controller uses its own USD bindings. Keep the two Python environments separate. Run commands from the repository root. The simulator is headless and works over SSH.
+The robot starts at the first follower measurement. During the 0.25 s settle the drives hold the initial targets and the arm can sag before active compensation. The first-frame transient is included in tracking. Each source row is presented for 20 ticks. The joint transport interpolator has a fixed 16.67 ms hinge delay. Jaw motion is slew limited. The bounded jaw servo limits the internal spring compression by available motor force divided by stiffness, relative to solved finger separation. Nothing prescribes the later link or prop poses.
 
-### 1. Prepare the controller and inputs
+Use `--profile unity` and `--profile vendor` to independently solve two gravity probes of episode 159 on identical physical scenes. Run `python -m ar2s.calibrate --data unit/evidence --unity unit/trials/000 --vendor vendor-probe/trials/000 --frames 90 --out frozen.json` after naming those outputs `unit` and `vendor-probe`. The fixed J2–J4 factors in `ar2s/identified.json` came from an earlier pair on the first 90 pre-contact frames. The difference between probe responses approximates the gravity sensitivity for joint-wise least squares. A fresh fit on changed geometry or servo settings can differ. Treat it as another study.
 
-~~~bash
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-ffmpeg -version
-python tools/prepare.py --task 17 --episode 159 --plan
-python tools/prepare.py --task 17 --episode 159
-~~~
+The loaded profile adds the same estimated J2 loss on both arms. It uses current simulated speed and gravity before motor saturation. Its torque is −6 min((|G₂| / 10)², 1) ω₂, with torque in N m and speed in rad/s. It never reads future motion. The model represents an estimated speed-dependent effect. The motor coefficients, free-space error and logged contact distances are not measurements of real actuator damping or material properties.
 
-The first command with **--plan** prints the exact recording shards without downloading anything. The live example needs about 905 MB of recording files plus the robot model and SDK. Several episodes share the same shards. The helper verifies SHA-256 hashes, imports the original I2RT license and reads the pinned SDK wheel as an archive. The upstream models, wheels and full camera streams stay outside Git. See [input sources](NOTICES.md) before downloading.
+To reproduce the offline fit with the evidence archive, point `E` at its extracted root.
 
-The default data cache is **.deps/real-robodojo-teleop-500**. Set **HF_ENDPOINT** to an accessible HTTPS Hugging Face mirror if needed. Set **ROBO_HF** to use a different cache location and keep that setting for all subsequent commands. To import existing files without network access, use a dataset directory containing data, meta, raw and videos, and an assets directory containing i2rt and se3labs/0.0.4.
+```bash
+python -m ar2s.identify_loss "$E/identified/39-487" "$E/identified/05-099"   "$E/identified/17-173/transfer/159" "$E/identified/17-173/transfer/161"   "$E/identified/17-173" --out loss-fit.json
+```
 
-~~~bash
-python tools/prepare.py --task 17 --episode 159 --offline \
-  --from-assets /path/to/assets --from-dataset /path/to/recordings
-~~~
+The fit excludes the first eight rows and simulated hand or arm contact plus three adjacent frames on either side for estimation only. It pairs opposing velocities by episode, arm and gravity range. All frames count in evaluation. The pressure detector and CRF are unchanged across the two profiles.
 
-### 2. Inspect the initial pose and run one continuous replay
+## Trial data
 
-~~~bash
-python pipeline.py study preflight --task 17 --episode 159 --out outputs/press-preflight.json
-export ISAAC_PYTHON=/absolute/path/to/isaac/python
-python pipeline.py study replay --task 17 --episode 159 \
-  --configuration examples/v16/press-159/configuration.json \
-  --gpu 0 --usd --out outputs/press-replay
-~~~
+* `inputs.json`, `evidence/` and `summary.json` hold fingerprints, measurements, annotations and selection history.
+* `construction.json` describes the stage, actuator settings and collider manifest. `states.npz` contains full-rate policy rows and the 30 Hz solved poses.
+* `steps.npz` holds the 600 Hz command, interpolator, feedback, pose, gravity and drive logs. The loaded profile also logs J2 speed.
+* `contacts.npz` contains all observed positive-impulse collider pairs above the logging floor, aggregated impulse magnitude, closest reported contact point and separation. `verdict.json` contains event and object histories. `integrity.json` contains independent input and drive checks.
+* `python package.py source.zip` generates an allowlisted source-only archive. External simulator software, experiment logs and raw recordings stay separate.
 
-Preflight tests the nominal registration and reports candidate corrections. A pose failure here is a useful diagnostic. Replay constructs a new world using the supplied constant scene settings and runs the entire measured sequence. It does not read the example's saved simulation states. Choose an available GPU index and a new output directory for each run.
+## Sources
 
-### 3. Run the automatic search and audit
 
-~~~bash
-python pipeline.py study repair --task 17 --episode 159 \
-  --backend python --budget 2 --gpu 0 --usd --out outputs/press-fit
-python pipeline.py study audit --deep --out outputs/press-fit
-python -m tools.v16_inspect outputs/press-fit --out outputs/press-contact.html
-~~~
-
-The nominal solve, short screening runs and integration-rate checks are additional to the two-intervention budget. The Python backend makes no model requests. A deep audit verifies recorded evidence and decisions. It does not start a second physical solve. Use **--require-pass** with a study command when a provisional scene should cause a nonzero exit status.
-
-| Open after repair | What it shows |
-|---|---|
-| outputs/press-fit/report/index.html | Trial scores, unresolved checks and selection |
-| outputs/press-contact.html | Measured tools, load anchors, physical contacts and both solver rates |
-| outputs/press-fit/models/expert-1/robot-only.json | Forward kinematics before initial-pose search |
-| outputs/press-fit/decisions/ | Reasons for promotion or rollback |
-| outputs/press-fit/runs/ | The selected trial contains construction.usdc and replay.usdc when exported with --usd |
-
-For SSH, copy the HTML files to your workstation and open them locally. Open **replay.usdc** in Isaac and play the timeline to view the recorded solution. For new interactions use the construction code and physical controller. The exported animation is a viewing artifact.
-
-## How the 16.2 pipeline works
-
-1. Verify the source revision, robot state, timestamps, camera data, task windows and asset inventory.
-2. Compute both tool paths, aperture, approach, rotation and load-compatible timing from recorded follower motion.
-3. Test candidate initial poses against first-frame RGB, wrist depth, fingertip reach, support and collision geometry.
-4. Solve continuously from reset. Track each object's motion, direct and indirect contacts, lift, release and later disturbance.
-5. Trace early displacement to possible upstream collisions. Test bounded interventions under identical controls. Preserve a failed attempt and every already verified observation.
-6. Compare solver rates, check unintended pickups and reject regressions. Report CRF on [0, 1] alongside the independent acceptance decision.
-
-[Python entry point](pipeline.py) · [Current controller](v16/handling/entry.py) · [Physical screening](v16/admission/manager.py) · [Replay skill](real2sim-replay/SKILL.md) · [Tests](tests)
-
-The default single-recording study has one owner. The optional Codex harness and older multi-demonstration protocols remain available. A new task needs an adapter, source observations, object identities, contact semantics and evaluation windows. The pipeline does not automatically solve arbitrary videos.
-
-## Registered recordings and evidence
-
-| Task | Registered episodes | Development recording to inspect |
-|---|---|---|
-| 17 · Press buttons | 157, 159, 161, 164, 167, 171, 173, 191, 192, 196 | 159 |
-| 05 · Hang mugs | 99 | 99 |
-| 39 · Sort objects and watches | 486, 487 | 487 |
-
-For another recording, substitute the same task and episode in both the preparation and study commands, with new output paths. The fixed scene in this README belongs only to Task 17 episode 159.
-
-The four retained development scenes in the [trial table](examples/v16/trials.csv) passed 31 of 52 interaction checks. **None passed all scene-level requirements.** See the [carry recheck](examples/v16/carry-check.json), [solver sensitivity](examples/v16/divergence.csv) and [repeatability measurements](examples/v16/independent-repeat.json). The four cases are calibration diagnostics. They do not establish held-out transfer or real-robot safety.
-
-Run **python -m unittest discover -s tests -v** with the full controller requirements. Integration tests skip if their external assets or archived traces are absent. The **examples/v9**, **v10** and **v11** studies preserve historical scoring and decisions. Follow [V16.md](V16.md) for the current workflow. No project-wide software license has been selected. Third-party materials retain their own terms.
+* [Real robot demonstrations by SE3 Labs](https://huggingface.co/datasets/se3labs/real-robodojo-teleop-500/tree/648c6ea4ef64a3434be402fd9b149199053c3270) are external experiment inputs under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The checked-in annotations are our estimates of table corners, object features, height and heading on selected first frames. Measurements, extracted telemetry and derived statistics are adaptations. Do not imply endorsement. The source archive does not include recordings or rendered trial results.
+* [I2RT YAM station](https://github.com/i2rt-robotics/i2rt/tree/efd1e43186abfc5a9659d8d50823dbc900198447) provides the MJCF, meshes, inertia, slide coupling and [published control gains](https://github.com/i2rt-robotics/i2rt/blob/efd1e43186abfc5a9659d8d50823dbc900198447/i2rt/robots/config/yam_v1.yml). A verified subset is included under vendor/i2rt with its original [MIT notice](vendor/i2rt/LICENSE). The driver uses an independently estimated table-relative mount for each arm. Mechanical force limits, slide gains, contact materials and delay are estimates.
+* Props use the original constructors in `ar2s/scene.py`, `ar2s/sorting.py` and `ar2s/mugs.py`. The independent camera fit uses public intrinsics and corners observed in the public videos. Table width sets scale. Effective depth has a soft prior of 60 mm standard deviation about the sampled table dimension. The displayed corner residual is an in-sample error. The sampled footprint is a layout hint. It cannot establish a true wall thickness, collision geometry or mass.
+* The public analogues in `ar2s/analogues.json` include their individual sources. Properties are hypotheses. The project represents cups with open segmented walls, a half-ellipse handle, a free rack, passive button caps, hollow trays, approximate toy bodies and ten rigid strap segments per watch with passive hinges. It omits continuous tissue or fabric mechanics. Cards are rectangular proxies. Peg identities are local to the inferred structure. Surface dimensions and initial band curvature remain estimates.
+* No private starter kit, proprietary wheel, exported template, precomputed collider or prior trial geometry is consumed. Proprietary simulator software is external. The project owner must choose terms for their own code before public distribution. This archive grants no new license for third-party content.

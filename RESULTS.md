@@ -1,56 +1,56 @@
-# EvidenceReplay 9 · Pilot results
+# Public reconstruction and replay checks
 
-Seven independent modeling sessions completed 14 accepted turns. Python ran 67 fresh PhysX trials and verified every recorded score from scene and solver traces. One watch transfer has missing contact witnesses. Its invalid decision remains in the denominator. This is a repeated benchmark of existing scene adapters with frozen robot inputs. The results do not establish real-world policy transfer.
+These are local development experiments. Each selected replay used the same station, time base, jaw controller, gravity compensation and experimental J2 load model. The three recipes reconstruct scenes from the public recordings. They contain estimated object parameters and starting poses. No trajectory for any object was supplied to PhysX.
 
-## Task 17 · Press by number
+## Selected demonstrations
 
-| Shots | Calibration | All tests | Common seven | Common CRF-v1 | Common CRF-v2 |
-| ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 0/1 | 1/9 | 1/7 | 95.80 | 81.54 |
-| 2 | 2/2 | 5/8 | 5/7 | 96.48 | 89.27 |
-| 3 | 2/3 | 5/7 | 5/7 | 96.48 | 89.27 |
+| Task | Episode | Rows | Physics ticks | Successful checks | Left / right TCP P95, mm | Left / right jaw P95, mm | CRF | Strict acceptance |
+|---|---|---:|---:|---:|---|---|---:|---|
+| Hang mugs | 99 | 984 | 19,680 | 3/3 | 15.20 / 20.43 | 3.29 / 3.59 | 0.6731 | Pass |
+| Count and confirm | 173 | 901 | 18,020 | 12/12 | 14.89 / 12.34 | 4.11 / 5.04 | 0.8523 | Pass |
+| Sort objects | 487 | 1,398 | 27,960 | 12/12 | 18.93 / 20.08 | 4.77 / 4.94 | 0.6649 | Pass |
 
-Use the common seven to compare shot counts. The selected 2-shot and 3-shot models used the same candidate from the second expert. The two masters evaluated alternatives. Neither found a higher-ranked candidate. All state and substep arrays matched byte for byte between independent solves on all seven common recordings.
+All 3,283 rows and 65,660 physics ticks were checked against the recorded 14-channel input. The audit also reconstructed 1,050,560 drive setpoint values. Drive arithmetic uses the logged PhysX gravity terms. Forward kinematics uses the published robot model. This checks internal consistency. It cannot certify the real motor model. Physical task outcome, event checks and the score are different quantities. See [the metric definition](EVALUATION.md).
 
-The only difference from the selected 1-shot model is the base mass, which changed from 0.132 to 0.400 kg at the upper search limit. The latter may compensate for errors in the support or controller. Independent measurements are needed to identify the actual mass. The effective pad friction is dominated by the fixed pad material. The 3-shot winner still missed two attempts on calibration episode 173.
+### Hanging
 
-- Episode 164 illustrates the score difference. Changing the fitted base mass reduced peak drift from 9.40 to 2.04 mm and peak tilt from 13.15 to 3.10 degrees. CRF-v1 increased from 97.47 to 98.58. CRF-v2 increased from 82.50 to 90.14.
-- Episode 157 failed the fourth left-button attempt. The contact occurred near frame 210 at a 13.27 mm estimated offset. Simulated travel reached 2.531 mm, below the 2.70 mm model threshold. There are no measured electrical switch labels.
-- Episode 196 received 95.80 with three shots. The real recording lacks evidence for the final confirmation in the instruction. The instruction gate prevented acceptance. Removing this case after inspection would bias the denominator.
+The public views support a freestanding rack with opposite pegs at three levels. Reusing the initial calibration after changing station response made the white handle miss. A glancing contact then shifted the rack by about 32 mm. Changing the two initial headings from −72° and +8° to −67° and +2° preserved the measured shape hypotheses and recovered the two insertions. An alternative with a wider pink handle also passed. The selected recipe keeps the same dimensions for both cups.
 
-[Press trials and individual checks](examples/v9/task17/report/index.html)
+Both cups were threaded for the complete terminal window. The minimum insertion depths were 33.32 and 36.56 mm on pegs 1 and 5. Relative drift was 1.70 and 0.03 mm. The pink rim projected 11.88 pixels away from its overhead observation. Aperture margins of 0.33 and 0.09 mm are sensitive to geometry. PhysX reported a transient 4.09 mm negative separation at the white rim, with a 99th percentile of 0.010 mm. The reported points were above the rim. A separate original convex hull check found up to 0.14 mm overlap before correction. Cooking can change the collision surface. The warning remains.
 
-## Sensitivity on matched press traces
+### Sorting
 
-For each of seven episodes compute the range of the three scores, then average the seven ranges. This holds the episode fixed. The two generations of candidate worlds are analyzed separately.
+All eight objects were retained in their prescribed containers with support after release. The containment check includes the thirty articulated strap segments. The real yellow watch approach fails once. In the simulation the case rose only 0.43 mm on that attempt. On the retry, the recorded and simulated minimum openings were 36.735 and 36.772 mm. Both pads touched the case for 99.75% of the measured loaded interval. Real tool rise was 310.75 mm and simulated material-point rise was 298.64 mm. Case mass and registration remain estimates. The final adjustment relative to the identified-station scene was +0.9 mm in X, +1.0 mm in Y and +3 g on the yellow case.
 
-| Trace set | v1 mean range | v2 mean range | v1 overall SD | v2 overall SD |
-| --- | ---: | ---: | ---: | ---: |
-| Earlier v8, 21 trials | 0.048 | 0.600 | 2.64 | 6.53 |
-| Fresh v9, 21 trials | 0.679 | 7.729 | 2.54 | 7.18 |
+The red pepper had a 13.12 pixel projection residual at frame 804. The peak negative pad separation was 1.18 mm, with a 99th percentile of 0.026 mm. The hinged bands omit continuous elastic deformation. The event windows tolerate small shifts in slip timing. A separate candidate retained all eight objects but pinched only the strap, with a gap near 13 mm. The evaluator rejected it.
 
-CRF-v2 is more sensitive to these differences. These 21 trials per set are clustered by recording. The new study has two distinct selected models. Score spread is insufficient to validate the metric. Use independent trajectory annotations, known failures, controlled perturbations and repeated model seeds for further validation.
+### Switches
 
-[Earlier matched trials](examples/v9/sensitivity/v8/paired.csv) · [New matched trials](examples/v9/sensitivity/v9/paired.csv)
+The shared recipe uses a base height of 18 mm, 25 mm cap, 5 mm travel, 25 g cap, 270 g base, 1,100 N/m stiffness, 29 N s/m damping and a static friction estimate of 0.65. The detector retains its raw 2.7 mm press and 0.8 mm rearm thresholds at 600 Hz. Colors locate each cap at frame zero. The table and number-card slots share the calibrated camera rig.
 
-## Task 39 · Flexible watch bands
+| Episode | Role | Instructed edges | Simulated edges | Strict result | CRF |
+|---|---|---:|---:|---|---:|
+| 159 | Calibration | 10 | 10 | Pass | 0.853 |
+| 161 | Calibration | 13 | 13 | Pass | 0.855 |
+| 173 | Calibration | 12 | 12 | Pass | 0.852 |
+| 157 | Replay check | 18 | 18 | Pass | 0.864 |
+| 164 | Replay check | 18 | 16 | Fail | 0.278 |
+| 167 | Replay check | 12 | 11 | Fail | 0.309 |
+| 171 | Replay check | 12 | 12 | Pass | 0.847 |
+| 191 | Replay check | 8 | 8 | Pass | 0.855 |
+| 192 | Replay check | 13 | 13 | Pass | 0.858 |
+| 196 | Replay check | 9 | 8 | Fail | 0.364 |
 
-On episode 487, CRF-v2 improved from 84.00 to 88.05. The intended watch cases had bilateral support in the three successful carry windows. The final red span improved from 96.79 to 29.19 mm. Yellow reached 35.71 mm after release and reopened to 78.65 mm, above the approximate 50 mm visual class limit. The red and yellow pepper placements also failed the clearance check. The selected analog lug spring reached the lower search boundary. The winner remains provisional.
+Three of three calibration recordings and four of seven other recordings passed. All ten had been inspected during development, including earlier response experiments. The seven cases are a same-recipe regression check. No blind evaluation or new-layout success rate is claimed. In the archive, the 173 run freezes the physical recipe and transfers it to all nine other episodes, including two calibration episodes.
 
-Episode 486 used the measured follower stream. All four intended carry windows lacked bilateral support. Some normal and surface checks were unavailable. Its 35.33 is diagnostic only. It counts as a failed transfer, with both motion source and recording changed. [Watch trials](examples/v9/task39/report/index.html)
+* Episode 164 contains two real effort peaks at frames 628 and 643 during one continuous right-hand descent. The frozen detector reports 19 attempts. Separately, the simulated left cap failed to return sufficiently between presses around frames 282 and 309. This remains a task failure.
+* Episode 167 has eight simulated left edges for nine required. The second event lacks a distinct rearm cycle.
+* Episode 196 contains one right-hand confirmation. After the last counting motion, the recording ends without a second approach. Action FK, measured FK, overhead and right wrist views support this interpretation. The original task still requires nine events. All eight detected attempts pass individually.
 
-## Task 05 · Mug tree
+## Controlled checks and limitations
 
-All six trials scored 100 under the event-only v1 comparison on these traces. CRF-v2 ranged from 85.37 to 90.37. The nominal world remained the highest ranked. Its independent repeat produced identical state and substep arrays. The white cup remained supported, but wrist-view base excursion reached 8.92 px against 1.60 px observed. Lowering rack friction from 0.60 to 0.20 brought simulated rotation from −14.09 to −17.42 degrees, closer to the observed −18.58. Excursion increased to 10.79 px and extra swing and settling checks failed. No held-out demonstration was available. [Mug trials](examples/v9/task5/report/index.html)
+The reference servo continued to wind up behind a blocked jaw. A force-limited internal target tied to actual jaw feedback changed sorting from 3/8 supported objects and 3/12 event checks to 8/8 and 12/12 with the same identified station and scene. The full identified-station sorting trial still missed the 25 mm tracking limit on both arms at 27.00 / 26.54 mm. Mugs passed with either jaw formulation.
 
-## Reproduction checks
+A separate station study used paired opposing free motions from 99, 159, 161, 173 and 487. Nineteen paired cells gave a shared J2 damping scale near 6.35. We froze 6 for both arms. Simulation with the original props improved arm tracking but missed both handles and the yellow watch retry. The revised starting orientations and watch parameters were calibrated on these same recordings. The final gains and tuned scene results therefore include development feedback. A new benchmark needs new data, explicit split registration, fixed calibration budgets and external checks of material properties.
 
-All 1,232 sensor entries across 154 stage windows were decoded again from original sources. The 78 parameter references were checked against the authorized episode, modality, stage and prior. These checks establish a traceable record. Region measurements have no guarantee of object visibility. Generated explanations have no role in the numerical score.
-
-The full host suite passed 71 tests. Two regressions needing external mug traces are skipped in the portable package. The host rechecked the prior archive and the three new study archives. See [workflow and limitations](V9.md) and [cross-study receipts](examples/v9/crosscheck.json).
-
-    python pipeline.py study review
-    python -m tools.v9_crosscheck examples/v9
-    python -m tools.v9_discrimination examples/v9/task17 outputs/paired
-
-On the original workstation, pass --traces to tools.v9_crosscheck with outputs/validation-v9 as the root for the array comparisons.
+In a separate one-owner test on episode 173, Python launched a single Codex modeling session from an underdamped scene. It inspected the journals and images and proposed a static 2 mm increase in middle cap height and travel, preserving the depth at full compression. A full rerun improved 13 edges to 12, with CRF 0.306 to 0.846. The proposal and both runs are preserved under owner. This experiment tested automatic repair on one example. The three selected recipes also used expert and agent-guided engineering and exploratory simulations.
