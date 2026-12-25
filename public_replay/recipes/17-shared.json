@@ -1,0 +1,23 @@
+{
+  "left_button": {
+    "body_h": 0.018,
+    "stiffness": 1100,
+    "damping": 29.0,
+    "mu": 0.65,
+    "mass": 0.27
+  },
+  "middle_button": {
+    "body_h": 0.018,
+    "stiffness": 1100,
+    "damping": 29.0,
+    "mu": 0.65,
+    "mass": 0.27
+  },
+  "confirm_button": {
+    "body_h": 0.018,
+    "stiffness": 1100,
+    "damping": 29.0,
+    "mu": 0.65,
+    "mass": 0.27
+  }
+}

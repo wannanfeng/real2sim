@@ -1,0 +1,95 @@
+{
+  "figurine_1": {
+    "pose": [
+      0.527,
+      0.217,
+      0,
+      0.001
+    ]
+  },
+  "figurine_2": {
+    "pose": [
+      0.156,
+      0.092,
+      0,
+      0.001
+    ]
+  },
+  "green_bell_pepper": {
+    "radius": 0.0348,
+    "pose": [
+      0.794,
+      0.097,
+      -10,
+      0.001
+    ]
+  },
+  "yellow_bell_pepper": {
+    "radius": 0.034,
+    "pose": [
+      0.772,
+      0.213,
+      -5,
+      0.001
+    ]
+  },
+  "black_smartwatch": {
+    "pose": [
+      0.984,
+      0.265,
+      -4,
+      0.001
+    ],
+    "case_width": 0.039,
+    "thickness": 0.011
+  },
+  "red_band_watch": {
+    "pose": [
+      0.984,
+      0.318,
+      16,
+      0.001
+    ],
+    "case_width": 0.037,
+    "thickness": 0.011
+  },
+  "yellow_band_watch": {
+    "pose": [
+      0.7283,
+      0.301,
+      41,
+      0.001
+    ],
+    "case_width": 0.037,
+    "thickness": 0.009,
+    "mu": 0.35,
+    "strap_width": 0.015,
+    "strap_thickness": 0.002,
+    "strap_mass": 0.01,
+    "lug_ratio": 0.17,
+    "glass_ratio": 0.895,
+    "bend": 0.00079,
+    "lug": 0.00025
+  },
+  "red_bell_pepper": {
+    "radius": 0.0326,
+    "crown_ratio": 1.45,
+    "pose": [
+      1.057,
+      0.11900000000000001,
+      -50,
+      0.001
+    ]
+  },
+  "blue_bin": {
+    "pose": [
+      0.245,
+      0.454,
+      0,
+      0.001
+    ],
+    "sz": 0.103,
+    "sy": 0.195,
+    "sx": 0.294
+  }
+}

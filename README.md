@@ -1,10 +1,27 @@
 # Real2Sim
 
+## AutoReal2Sim · Public command replay
+
+Start in [**public_replay/**](public_replay/README.md) to reconstruct tabletop scenes in Isaac Sim 5 from public YAM teleoperation recordings. The runner preserves all 14 action channels at 30 Hz. PhysX computes arm and object motion at 600 Hz. An optional Codex session can propose changes to the initial scene between full runs.
+
+[Setup and replay](public_replay/README.md) · [Results and failure cases](public_replay/RESULTS.md) · [Evaluation and CRF](public_replay/EVALUATION.md) · [Modeling skill](public_replay/skill/SKILL.md) · [Source notices](NOTICES.md)
+
+The selected mug, button and sorting demonstrations passed the local checks. With shared switch parameters, three calibration recordings and four of seven additional recordings passed. These are development results.
+
+Run the CPU checks from the repository root after installing the [Python dependencies](public_replay/README.md#run-the-selected-scenes).
+
+~~~bash
+cd public_replay
+python -m unittest discover -s tests -v
+~~~
+
+## Archived workflow · EvidenceReplay 16.2
+
 **EvidenceReplay 16.2** reconstructs tabletop interactions from bimanual teleoperation. It keeps every measured arm joint and gripper sample on the original 30 Hz clock. Kinematic robot links contact free PhysX bodies. The search can change a bounded initial scene and declared physical parameters. No prop is moved by a scripted replay path.
 
 [Download ZIP](https://github.com/wannanfeng/real2sim/archive/refs/heads/main.zip) · [Interactive viewer file](examples/v16/arm-contact.html) · [Pipeline guide](V16.md) · [Data and attribution](NOTICES.md)
 
-## Start here
+## Start with the 16.2 examples
 
 **Browser only.** Download and extract the ZIP. Open **examples/v16/arm-contact.html** locally in a browser. GitHub's file viewer displays the HTML source. The page works offline and the robot arms are visible as measured tool paths.
 
@@ -28,7 +45,7 @@ The demo verifies the 488 × 14 measured follower samples, the saved commands an
 
 Expected output includes **Verified 10 press windows**, **CRF 0.900**, **Accepted False** and **24 unresolved tracking windows**. The CRF and scene decision are archived values. Ten verified presses do not establish complete scene fidelity. Real switch readings were unavailable. Effort and proximity provide timing evidence.
 
-## Run a fresh Isaac Sim experiment
+## Run a 16.2 Isaac Sim experiment
 
 The reference setup uses Linux, FFmpeg and a separate Isaac Sim 5.0 Python environment with PyTorch, NumPy, SciPy and a compatible NVIDIA GPU and driver. Use an absolute path to the Isaac Python executable. Follow the applicable runtime terms when installing and launching Isaac. The CPU controller uses its own USD bindings. Keep the two Python environments separate. Run commands from the repository root. The simulator is headless and works over SSH.
 
@@ -84,7 +101,7 @@ The nominal solve, short screening runs and integration-rate checks are addition
 
 For SSH, copy the HTML files to your workstation and open them locally. Open **replay.usdc** in Isaac and play the timeline to view the recorded solution. For new interactions use the construction code and physical controller. The exported animation is a viewing artifact.
 
-## How the pipeline works
+## How the 16.2 pipeline works
 
 1. Verify the source revision, robot state, timestamps, camera data, task windows and asset inventory.
 2. Compute both tool paths, aperture, approach, rotation and load-compatible timing from recorded follower motion.

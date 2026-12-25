@@ -2,11 +2,17 @@
 
 This repository does not grant a project-wide software license. Third-party materials remain under their respective upstream terms. The source code, measurements and attribution are provided for research review.
 
+## AutoReal2Sim public replay
+
+The [standalone runner](public_replay/README.md) includes a pinned subset of the public I2RT YAM model, meshes and configuration under [the upstream MIT license](public_replay/vendor/i2rt/LICENSE). The [source manifest](public_replay/ar2s/robot-source.json) identifies the revision and file checksums. The prop constructors use original analytic geometry. The [physical analogues](public_replay/ar2s/analogues.json) list their individual sources.
+
+The dataset attribution below covers the first-frame annotations, calibration estimates and derived measurements in this directory. The [recording manifest](public_replay/ar2s/dataset.json) identifies the external public source files. This workflow runs independently of the archived SDK-based adapters. Raw recordings, solver traces and simulator binaries are excluded from the new source package.
+
 ## EvidenceReplay 16.2
 
 The dataset attribution below applies to the selected telemetry and the wrist images in the local HTML viewer. This project extracted selected demonstration samples, aligned the cameras and robot clock, derived annotations and compared recorded observations with simulated motion. The Task 05 directory contains derived tracking data, a cropped reference and a calibrated scene. The public camera descriptions omit serial numbers. The modified English annotations and camera files have their own manifest. The press example includes simulated pose, impulse and switch logs and a constant initial scene. The small development records are independent of the external asset download.
 
-The preparation tool obtains the requested recording shards, a pinned subset of the YAM model and the original model license, and the archived SDK wheel. The Task 05 adapter additionally verifies the se3labs-interface 0.0.4 wheel. These downloads remain local. This repository does not distribute SDK geometry, vendor meshes, simulator installations or complete recorded videos. Historical results can refer to unpublished working files.
+The preparation tool obtains the requested recording shards, a pinned subset of the YAM model and the original model license, and the archived SDK wheel. The Task 05 adapter additionally verifies the se3labs-interface 0.0.4 wheel. These downloads remain local. The archived 16.2 workflow does not bundle SDK geometry, vendor meshes, simulator installations or complete recorded videos. Historical results can refer to unpublished working files.
 
 ## Data and attribution
 
@@ -18,9 +24,9 @@ SE3 Labs, [real-robodojo-teleop-500](https://huggingface.co/datasets/se3labs/rea
 - Camera parameters, derived projection maps, registration, task layouts and episode-specific configurations accompany the relevant adapters. Calibration files omit camera serial numbers. Lists of file hashes and shard names describe external inputs.
 - Full video streams, depth frames, original Parquet shards and complete recording archives are excluded. Do not silently apply a future project code license to the upstream dataset.
 
-## External dependencies
+## External dependencies for archived workflows
 
-- [I2RT Robotics](https://github.com/i2rt-robotics/i2rt) YAM model source at revision `efd1e43186abfc5a9659d8d50823dbc900198447`. The upstream repository identifies an MIT license. Task 17 setup verifies and copies the original license along with the locally supplied model. No robot meshes or vendor model files are bundled.
+- [I2RT Robotics](https://github.com/i2rt-robotics/i2rt) YAM model source at revision `efd1e43186abfc5a9659d8d50823dbc900198447`. The upstream repository identifies an MIT license. Task 17 setup verifies and copies the original license along with the locally supplied model. The archived setup obtains its model files separately.
 - [SE3 Labs evaluation SDK 0.0.4](https://pypi.org/project/se3labs/0.0.4/) is supplied separately by the operator. The Task 17 reader opens the pinned wheel as an archive for task geometry. No permission to redistribute the SDK or its task geometry is assumed here. The data license above covers the dataset and does not establish the SDK license.
 - NVIDIA Isaac Sim and PhysX runtime software, graphics drivers and installed Python distributions are external. Follow their applicable licenses and setup requirements. Local installation paths and activation scripts have been left out.
 

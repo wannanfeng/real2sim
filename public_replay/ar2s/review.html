@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoReal2Sim | Replay review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b141e;color:#eff5fa;font:15px/1.48 system-ui,sans-serif;--mint:#55dacc;--border:#26394a;--dim:#afc1d1;--orange:#ffbd76}
+main{width:min(1580px,96%);padding:23px 0 50px;margin:auto}header,.line,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;padding-bottom:18px;border-bottom:1px solid var(--border)}
+.brand{font-weight:750;letter-spacing:.03em;font-size:18px}.mint,a,.good{color:var(--mint)}.warn{color:var(--orange)}nav{display:flex;flex-wrap:wrap;gap:6px}
+button,select{background:#172635;color:#e7eef5;border:1px solid #304458;cursor:pointer;padding:9px 13px;border-radius:6px;font:inherit;font-size:14px}
+button:hover,select:hover,button:focus-visible{border-color:var(--mint)}button[aria-pressed=true]{background:var(--mint);color:#0b141e;font-weight:650;border-color:transparent}
+h1{font-size:clamp(22px,2.4vw,35px);font-weight:680;letter-spacing:-.03em;margin:20px 0 3px}h2{font-size:17px;margin:0 0 12px}p,small,footer,.sub{color:var(--dim)}p{margin:0 0 15px}
+.layout{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(285px,1fr);gap:16px;align-items:start}
+video{background:#101c29;width:100%;aspect-ratio:1.6;display:block;border-radius:8px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--border);border-radius:9px;margin:14px 0}
+.stats div{padding:12px 16px}.stats div+div{border-left:1px solid var(--border)}.stats strong{font-variant-numeric:tabular-nums;display:block;font-size:22px}
+.box{border:1px solid var(--border);border-radius:9px;background:#101c29;padding:16px;overflow:auto}
+#events{display:grid;gap:6px;max-height:min(40vw,610px);overflow-y:auto;margin-top:8px;padding-right:4px}
+#events button{display:grid;grid-template-columns:50px 1fr 18px;gap:5px;align-items:center;text-align:left;padding:8px 6px;font-size:14px}
+#events button.now{border-color:var(--mint);background:#193838}#events time{color:var(--dim);font-variant-numeric:tabular-nums}
+#events small{display:block}#events b{text-align:center}
+.controls{margin:12px 0;gap:6px}#clock{margin-left:auto;font-variant-numeric:tabular-nums}
+.bottom{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(285px,1fr);gap:16px;margin-top:4px}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:7px 9px;border-bottom:1px solid var(--border)}td:first-child,th:first-child{text-align:left}th{font-size:12px;color:var(--dim)}
+#bars div{display:grid;grid-template-columns:90px 1fr 45px;gap:10px;align-items:center;margin:8px 0}progress{width:100%;height:8px;accent-color:var(--mint)}#detail{color:#c2d2e1;margin:8px 0}
+ul{padding-left:17px;overflow-wrap:anywhere}#notes{font-size:14px;color:#c7d4de}footer{font-size:13px;padding:20px 0}
+@media(max-width:880px){.layout,.bottom{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.stats div{border:1px solid var(--border)}#events{max-height:300px}#clock{width:100%}.box{padding:12px}}
+</style>
+<main>
+<header><div class="brand"><span class="mint">AutoReal2Sim</span> &nbsp; / &nbsp; Replay review</div><nav id="switches"></nav></header>
+<h1 id="title"></h1><p id="instruction"></p><div class="stats" id="stats"></div>
+<div class="layout">
+<section>
+<video id="movie" controls playsinline preload="metadata"></video>
+<div class="controls"><button id="prev">−1 frame</button><button id="next">+1 frame</button><select aria-label="Playback speed" id="speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select><span id="clock"></span></div>
+</section>
+<aside class="box"><h2>Interactions</h2><small>Click an event to inspect its contact window.</small><div id="events"></div></aside>
+</div>
+<div class="bottom">
+<div class="box">
+<div class="line"><h2>Object motion</h2><label><select id="stage" aria-label="Object motion window"></select></label></div>
+<div id="detail"></div>
+<table><thead><tr><th>Object</th><th>Peak shift · mm</th><th>Rise · mm</th><th>Turn · °</th><th>Pad impulse · N s</th></tr></thead><tbody id="objects"></tbody></table>
+<p class="sub" style="margin:15px 0 0">Changes are relative to the start of the selected interval. The table includes passive objects. Impulse is the sum of simulated pad contact magnitudes.</p>
+</div>
+<div class="box"><h2>Fidelity components</h2><div id="bars"></div><p id="tracking"></p><details><summary>Review notes and failed checks</summary><ul id="notes"></ul></details></div>
+</div>
+<footer>Public development recordings from <a href="https://huggingface.co/datasets/se3labs/real-robodojo-teleop-500">SE3 Labs</a>, adapted under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Public YAM model by I2RT. The score measures observable replay evidence. It does not certify transfer to real hardware.</footer>
+</main>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), vid=el('movie')
+const names={5:'Hang two mugs',17:'Count and confirm',39:'Sort eight objects'}
+const label=s=>s.replaceAll('_',' '), pad=x=>String(x).padStart(2,'0')
+let v,frames,shown=-1
+function add(parent,kind,str,cls=''){
+ const node=document.createElement(kind)
+ node.textContent=str
+ node.className=cls
+ parent.appendChild(node)
+ return node
+}
+function seek(frame){
+ vid.pause()
+ vid.currentTime=(Math.max(0,Math.min(frames-1,frame))+.12)/30
+}
+function detail(j){
+ const r=v.object_stages[j]
+ if(!r)return
+ shown=j
+ el('stage').value=String(j)
+ el('detail').textContent='Frames '+r.start+' – '+r.end+'   ·   '+((r.end-r.start+1)/30).toFixed(2)+' s'
+ el('objects').replaceChildren()
+ for(const [name,o] of Object.entries(r.objects)){
+   const tr=add(el('objects'),'tr','')
+   add(tr,'td',label(name))
+   for(const x of [o.max_displacement_mm,o.rise_mm,o.peak_rotation_deg,o.finger_impulse_ns.reduce((a,b)=>a+b,0)])add(tr,'td',x.toFixed(2))
+ }
+}
+function change(i){
+ const r=data[i]
+ v=r.report
+ frames=v.input.rows
+ shown=-1
+ Array.from(el('switches').children).forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)))
+ el('title').textContent=names[v.task]+'   ·   #'+v.episode
+ el('instruction').textContent=r.instruction
+ for(const id of ['events','stats','notes','stage','bars'])el(id).replaceChildren()
+ const s=v.coverage
+ for(const [k,t,cls] of [['Task outcome',v.task_success?'Met':'Missed',v.task_success?'good':'warn'],['Full acceptance',v.accepted?'Pass':'Review',v.accepted?'good':'warn'],['Event checks',s.passed_attempts+' / '+s.measured_attempts,''],['CRF',v.score.toFixed(3),'']]){
+   const a=add(el('stats'),'div','')
+   add(a,'small',k)
+   add(a,'strong',t,cls)
+ }
+ for(const e of v.events){
+   const b=add(el('events'),'button','')
+   add(b,'time',(e.start/30).toFixed(1)+'s')
+   const d=add(b,'span',label(e.object))
+   add(d,'small',e.arm+' · '+label(e.kind))
+   add(b,'b',e.passed?'✓':'! ',e.passed?'good':'warn')
+   b.onclick=()=>{seek(e.start);detail(v.object_stages.findIndex(x=>x.stage===e.stage))}
+ }
+ v.object_stages.forEach((e,j)=>add(el('stage'),'option',label(e.stage)).value=j)
+ for(const [k,x] of Object.entries(v.crf.components)){
+   const d=add(el('bars'),'div','')
+   add(d,'span',k)
+   add(d,'progress','').value=x||0
+   add(d,'span',x==null?'—':x.toFixed(3))
+ }
+ const t=v.tracking
+ el('tracking').textContent='TCP P95  '+t.left.tip_p95_mm.toFixed(1)+' / '+t.right.tip_p95_mm.toFixed(1)+' mm (L / R). '+v.input.substeps_checked.toLocaleString('en-US')+' verified ticks. Station profile '+r.mode+'.'
+ for(const s of [...v.failed,...v.warnings])add(el('notes'),'li',label(s))
+ detail(0)
+ vid.src=r.media
+ vid.playbackRate=Number(el('speed').value)
+}
+function tick(){
+ const f=Math.min(frames-1,Math.floor(vid.currentTime*30+1e-5))
+ el('clock').textContent='Frame '+f+' / '+(frames-1)+'     ·     '+(f/30).toFixed(2)+' s'
+ v.events.forEach((e,j)=>el('events').children[j].classList.toggle('now',e.start<=f&&e.end>=f))
+ const now=v.object_stages[shown]
+ if(!now||f<now.start||f>now.end)detail(v.object_stages.findIndex(x=>x.start<=f&&x.end>=f))
+}
+data.forEach((d,i)=>add(el('switches'),'button',pad(d.report.task)+'   /   #'+d.report.episode).onclick=()=>change(i))
+el('speed').onchange=e=>vid.playbackRate=+e.target.value
+el('stage').onchange=e=>{const j=+e.target.value;seek(v.object_stages[j].start);detail(j)}
+el('prev').onclick=()=>seek(Math.floor(vid.currentTime*30+1e-5)-1)
+el('next').onclick=()=>seek(Math.floor(vid.currentTime*30+1e-5)+1)
+vid.ontimeupdate=vid.onseeked=vid.onloadedmetadata=tick
+change(0)
+</script>
+</html>

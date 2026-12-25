@@ -1,0 +1,27 @@
+---
+name: public-action-replay
+description: "Build source-audited manipulation scenes from public recordings with fixed operator inputs and dynamic robot response."
+---
+
+# Public action reconstruction
+
+Use the independent `public_replay` tree for publication work. Keep the source release independent of past working directories. Accept assets with recorded provenance and compatible use terms. Derive missing shapes from public sensor observations, explicit measurements or original geometry. Record assumptions and retain the original upstream notices. Keep private examples, extracted model surfaces, legacy scene parameters and previous result exports outside the data path.
+
+Treat the recording as a controlled input. Keep the exact 14-channel operator signal, timestamp order, source identity and sampled instruction. Obtain the initial joint state from the first follower sample when the declared protocol allows it. Hold during reset separately. Verify every input at both the policy and integration clocks. Never author motion corrections or frame-triggered interventions. A missed grasp stays in the trace.
+
+Use frame-zero images and calibrated intrinsics for an initial reconstruction. Check scale, mask height, yaw ambiguity and disagreement across views. A sampled footprint encodes reset planning and may be too small to model the visible shape. Carry uncertainty forward. Check the object after gravity settling. Preserve the opening of a mug, peg clearance, actual finger contact surfaces, band bending and the internal walls of an open bin.
+
+Treat station calibration as a separate identification experiment. Use source-measured responses before contact. Freeze shared controller estimates and evaluate on another episode. Never tune a controller to an individual press or to an outcome label. Keep the control formulation visible. A physical model can match pose error yet fail a grasp or produce an extra trigger.
+
+Diagnose the first inconsistent interaction. Compare measured and simulated gap, approach and departure, surface identity, actual pad load, contact duration, incidental displacement, release and settling. For a recorded miss, compare load and shape of the failed approach too. A transient closing mismatch can corrupt a later pickup. Retain every accepted and rejected static hypothesis and rerun from the original start after each change.
+
+Report task goals, physical behavior, tracking, input integrity, source coverage and score availability separately. Record missing evidence prominently and withhold strict acceptance when mandatory observations are absent. Preserve the full evidence required to compute a new independently validated metric.
+## Run the public loop
+
+* Name the task and recording. Pin the goal, source samples, assets and one station profile for the study. Use only released inputs with an explicit provenance record. Keep estimates separate from measurements. A warmed solver belongs to one source snapshot. Restart a worker after a code or module change.
+* Register each prop from frame zero. Retain the source pixels for an independent residual check even if a later static proposal moves the prop. Reconstruct cavities, contact patches, passive connections, wall thickness and initial clearance. Use the available physical analogues as weak priors. A manufacturer data sheet for a similar item cannot identify this particular item.
+* Python checks the command and motor journals, runs the event evaluator and emits a report after every solve. When proposing a change, inspect the reported event interval, its predecessor, both wrist views, settled poses and nearby objects. Inspect velocity and effort during the approach and release. Advance past a grip only after verifying the actual contacting parts. Track the object again on transfer and after the hand opens.
+* For a switch, compare individual raw edges, loaded stroke and rearm under the original thresholds. Two effort maxima without upward travel can mark one continuous descent. Preserve both peaks, inspect the video and report the uncertainty. For a hanging object, verify a finite peg inside an open handle and sustained support after release. For a flexible assembly, verify a real case grip, trace every segment, and inspect incidental motion and support in the final container. Preserve observed unsuccessful attempts as explicit events.
+* Use the same persistent owner for one calibration episode. The owner can inspect recordings, compute additional measurements, choose analytic parameter values and revise hypotheses. State the observation, causal hypothesis, static change and falsifiable prediction. Keep the old trial. Do not replace a successful interaction with an improved aggregate at another stage.
+* Keep station identification separate. Compare the load-dependent profile only under a new declared experiment using the same mechanical response on both arms. Inspect command integrity and passive loss when looking at velocity-dependent motion. Do not offset input samples to improve a comparison.
+* Freeze shared parameters before evaluation on other recordings. Re-estimate initial placement from independent frame-zero evidence only. Preserve every failure, unresolved reference and warning. Report task completion, strict acceptance, event coverage and public CRF together. The score cannot establish mass, friction or real-world transfer. A reviewed recording becomes development evidence when it informs any change.

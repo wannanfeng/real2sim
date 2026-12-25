@@ -1,0 +1,23 @@
+{
+  "reference_episode": 159,
+  "source_action_sha256": "d617a7d21aca1439f924c5574522304862ca81a65413d67262bc39379fc2b573",
+  "frames": [
+    0,
+    90
+  ],
+  "station_hashes": [
+    "7da17f8d6734f64f643c678b9bcdb351af32c25b44126d2702314ceb9d482c85",
+    "7132c523f2a073b8f8444e80f089dbc080c5b35f0cb6b08029996c705b9bebb8"
+  ],
+  "gravity_factor": [
+    1.0,
+    0.9572922118554118,
+    0.6090573754380338,
+    0.9715241608163037,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "scope": "Shared per-joint coefficients from one pre-contact prefix. These may absorb model error. Re-evaluate outside the calibration window without refitting."
+}
